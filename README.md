@@ -50,7 +50,7 @@ addon settings, and told in the language you wrote them in.
 ## Options
 
 Language of the legends, `/say` or party, length (45 to 120 s), continue on any
-input or only on the button, and whether to show the button near campfires and the
+input or only on the button, a soft sound when a line is ready, and whether to show the button near campfires and the
 minimap button.
 
 ## Add a legend to the addon

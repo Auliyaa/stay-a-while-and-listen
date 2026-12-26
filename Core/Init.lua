@@ -7,6 +7,7 @@ ns.defaults = {
 	language = "enUS",   -- language the legends are told in
 	channel = "SAY",     -- SAY or PARTY
 	duration = 60,       -- seconds a legend lasts
+	sound = true,        -- soft sound when a line is ready
 	showButton = true,   -- show the button near a campfire
 	showMinimap = true,  -- show the minimap button
 	minimapAngle = 200,  -- where it sits, in degrees

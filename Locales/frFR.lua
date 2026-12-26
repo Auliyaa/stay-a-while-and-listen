@@ -49,6 +49,8 @@ ns:AddLocale("frFR", {
 	["Lines are spread over this time, longer lines staying longer."] = "Les phrases sont réparties sur cette durée, les plus longues restant plus longtemps.",
 	["Continue on any key press or click"] = "Continuer avec n'importe quelle touche ou clic",
 	["When off, only a click on the button says the next line."] = "Si décoché, seul un clic sur le bouton dit la phrase suivante.",
+	["Play a soft sound when a line is ready"] = "Jouer un son doux quand une phrase est prête",
+	["A page turning, when the button starts to glow."] = "Une page qui tourne, quand le bouton se met à briller.",
 	["Show the button near campfires"] = "Afficher le bouton près des feux de camp",
 	["When off, use /sawl test to tell a legend."] = "Si décoché, utilisez /sawl test pour raconter une légende.",
 	["No legend is called \"%s\". Type /sawl list."] = "Aucune légende ne s'appelle « %s ». Tapez /sawl list.",

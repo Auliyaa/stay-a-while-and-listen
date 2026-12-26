@@ -80,6 +80,7 @@ local function onDue()
 		setWaiting(true)
 		schedule(GIVE_UP_SECONDS, function() Narrator:Stop() end)
 		changed()
+		if ns.db.sound then ns.Button:PlayAlert() end
 	end
 end
 

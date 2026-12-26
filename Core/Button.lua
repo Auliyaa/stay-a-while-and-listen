@@ -90,19 +90,12 @@ function Button:Init()
 
 	frame:SetHighlightTexture("Interface\\Buttons\\ButtonHilight-Square", "ADD")
 
-	-- Pulses while a line is waiting for the player
-	local glow = frame:CreateTexture(nil, "OVERLAY")
-	glow:SetTexture("Interface\\Buttons\\CheckButtonHilight")
-	glow:SetBlendMode("ADD")
-	glow:SetAllPoints()
-	glow:Hide()
-	local pulse = glow:CreateAnimationGroup()
-	pulse:SetLooping("BOUNCE")
-	local fade = pulse:CreateAnimation("Alpha")
-	fade:SetFromAlpha(1)
-	fade:SetToAlpha(0.2)
-	fade:SetDuration(0.6)
-	frame.glow, frame.pulse = glow, pulse
+	-- The golden glow of a spell that is ready, while a line waits for the player.
+	-- It is a private copy: sharing the one of the action bars could disturb them.
+	frame.glow = CreateFrame("Frame", nil, frame, "ActionButtonSpellAlertTemplate")
+	frame.glow:SetSize(SIZE * 1.4, SIZE * 1.4)
+	frame.glow:SetPoint("CENTER")
+	frame.glow:Hide()
 
 	frame.count = frame:CreateFontString(nil, "OVERLAY", "NumberFontNormal")
 	frame.count:SetPoint("BOTTOMRIGHT", -3, 4)
@@ -156,19 +149,36 @@ function Button:ResetPosition()
 	restorePosition()
 end
 
+local glowing = false
+
+local function setGlowing(glow)
+	if glow == glowing then return end -- don't restart the animation
+	glowing = glow
+	frame.glow:SetShown(glow)
+	if glow then
+		frame.glow.ProcStartAnim:Play() -- continues with ProcLoop by itself
+	else
+		frame.glow.ProcStartAnim:Stop()
+		frame.glow.ProcLoop:Stop()
+	end
+end
+
+--- A soft page turn, played when a line is ready.
+function Button:PlayAlert()
+	PlaySound(SOUNDKIT.IG_ABILITY_PAGE_TURN)
+end
+
 function Button:Update()
 	local index, count, waiting = ns.Narrator:GetProgress()
 	local atCampfire = ns.Campfire:IsNear() and ns.db.showButton and not dismissed
 	frame:SetShown(not inCombat and (index ~= nil or forced or atCampfire))
 
 	frame.count:SetText(index and (index .. "/" .. count) or "")
-	frame.glow:SetShown(waiting or false)
+	setGlowing(waiting or false)
 	if waiting then
-		frame.pulse:Play()
 		frame.hint:SetText(ns.Narrator:NeedsButton() and ns.L["Click me to continue"]
 			or ns.L["Press any key or click to continue"])
 	else
-		frame.pulse:Stop()
 		frame.hint:SetText("")
 	end
 	if GameTooltip:IsOwned(frame) then showTooltip(frame) end

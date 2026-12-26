@@ -61,10 +61,16 @@ local function newGame(options)
 	function StaticPopup_Show(which, _, _, data) game.popup = { which = which, data = data } end
 	function CreateSettingsButtonInitializer() return {} end
 	Minimap = newFrame()
+	game.sounds = 0
+	SOUNDKIT = { IG_ABILITY_PAGE_TURN = 836 }
+	function PlaySound(id) assert(id == 836) game.sounds = game.sounds + 1 end
 	function CreateFrame(_, name, _, template)
 		local frame = newFrame()
 		if template == "InputScrollFrameTemplate" then
 			frame.EditBox, frame.CharCount = newFrame(), newFrame()
+		elseif template == "ActionButtonSpellAlertTemplate" then
+			frame.ProcStartAnim, frame.ProcLoop = newFrame(), newFrame()
+			game.glow = frame
 		end
 		game.frames[#game.frames + 1] = frame
 		if name then _G[name] = frame end
@@ -266,6 +272,21 @@ check(#saidLines() == 1, "keys don't rush the legend")
 game.advance(200)
 check(not ns.Narrator:IsTelling(), "gives up when nobody is there")
 
+-- Glow and sound while a line waits
+ns = newGame()
+game.slash("test grom")
+check(not game.glow.shown and game.sounds == 0, "quiet until a line is ready")
+game.advance(5)
+check(game.glow.shown and game.sounds == 1, "glows and plays one sound when a line is ready")
+game.advance(20)
+check(game.sounds == 1, "the sound isn't repeated while waiting")
+game.key()
+check(not game.glow.shown, "glow gone once the line is said")
+ns = newGame({ db = { sound = false } })
+game.slash("test grom")
+game.advance(5)
+check(game.glow.shown and game.sounds == 0, "sound can be turned off")
+
 -- Late input: catches up but always leaves reading time
 ns = newGame()
 game.slash("test lothar")
@@ -308,6 +329,7 @@ for _, where in ipairs({ "group", "instance" }) do
 	game.advance(70)
 	said = saidLines()
 	check(#said >= 7 and game.blocked == 0, where .. ": hands-free")
+	check(game.sounds == 0, where .. ": no sound when nothing is asked")
 	check(said[1] and said[1].channel == (where == "group" and "PARTY" or "SAY"), where .. ": channel")
 end
 

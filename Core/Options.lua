@@ -42,6 +42,13 @@ function Options:Init()
 	Settings.CreateCheckbox(category, addSetting("anyInput", L["Continue on any key press or click"]),
 		L["When off, only a click on the button says the next line."])
 
+	local sound = addSetting("sound", L["Play a soft sound when a line is ready"])
+	sound:SetValueChangedCallback(function()
+		if ns.db.sound then ns.Button:PlayAlert() end -- let the player hear it
+	end)
+	Settings.CreateCheckbox(category, sound,
+		L["A page turning, when the button starts to glow."])
+
 	local showButton = addSetting("showButton", L["Show the button near campfires"])
 	showButton:SetValueChangedCallback(function() ns.Button:Update() end)
 	Settings.CreateCheckbox(category, showButton,
