@@ -61,6 +61,31 @@ function ns:GetStory(id)
 	return english.stories[id], english
 end
 
+--- The legends grouped for menus and lists: { { name =, ids = }, ... }.
+-- Empty categories are left out.
+function ns:GetCategories()
+	local L = self.L
+	local categories = {
+		{ name = L["My legends"], ids = self.Custom:IDs() },
+		{ key = "ancient", name = L["Ancient times"], ids = {} },
+		{ key = "wars", name = L["The great wars"], ids = {} },
+		{ key = "tales", name = L["Forgotten tales"], ids = {} },
+		{ key = "prophecies", name = L["Prophecies"], ids = {} },
+	}
+	for _, id in ipairs(self.storyOrder) do
+		local key = self.languages.enUS.stories[id].category
+		for _, category in ipairs(categories) do
+			if category.key and category.key == key then
+				category.ids[#category.ids + 1] = id
+			end
+		end
+	end
+	for i = #categories, 1, -1 do
+		if #categories[i].ids == 0 then table.remove(categories, i) end
+	end
+	return categories
+end
+
 --- Draw legends like cards from a deck, so none repeats until all were told.
 function ns:NextStoryID()
 	local deck = self.db.deck

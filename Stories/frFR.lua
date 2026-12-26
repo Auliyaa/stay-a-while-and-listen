@@ -467,3 +467,216 @@ Rocknot but, leva les yeux, et tous deux filèrent par la porte de derrière.
 Et ils la laissèrent ouverte. C'est ainsi que les héros entrèrent.
 ]],
 })
+
+-- Temps anciens ------------------------------------------------------------------
+
+ns:AddStory(LANG, "galakrond", {
+	title = "La Faim de Galakrond",
+	text = [[
+Avant les dragons, il y eut des bêtes sauvages qui leur ressemblaient, et la plus grande était Galakrond.
+Il était gros comme une montagne, et il avait faim. Alors il se mit à dévorer les siens.
+Plus il mangeait, plus il avait faim, et ceux qu'il mordait ne restaient pas morts.
+Cinq jeunes bêtes, chacune d'une couleur, virent qu'il finirait par avaler le monde.
+Elles ne pouvaient égaler sa force, alors elles se servirent de son appétit.
+L'une poussa un rocher dans sa gueule ouverte, une autre l'enfonça plus loin, et le monstre s'étouffa.
+De ces cinq-là, les serviteurs des titans firent les grands Aspects dragons.
+Loin au nord, ses os gisent encore dans la neige, et de loin, on les prend pour des collines.
+]],
+})
+
+ns:AddStory(LANG, "tyr", {
+	title = "D'où vient le nom de Tirisfal",
+	text = [[
+Tyr était un gardien des titans, et l'une de ses mains était d'argent.
+Un monstre avait mangé la première, et il portait l'autre pour se rappeler que la justice a un prix.
+Quand Loken, gardien comme lui, sombra dans le mal, Tyr lui reprit la véritable histoire du monde, et s'enfuit au sud avec les siens.
+Loken lança deux horreurs à leurs trousses, aussi vieilles que l'Empire noir.
+Dans une vallée verte et calme, Tyr s'arrêta, et dit aux autres de continuer.
+Il tint seul face aux monstres, six jours et six nuits. Puis il libéra toute sa lumière, d'un seul coup.
+Les siens nommèrent ce lieu la Chute de Tyr. Dans l'ancienne langue, cela se dit Tirisfal.
+Oui, ce Tirisfal-là. Nous enterrons nos morts autour d'un héros.
+]],
+})
+
+ns:AddStory(LANG, "thoradin", {
+	title = "Le Premier Roi",
+	text = [[
+Jadis, il n'y avait pas de royaumes humains, rien que des tribus qui se volaient leurs moutons.
+Puis un seigneur de guerre, Thoradin, vit les trolls s'assembler au nord, et comprit que les moutons n'avaient plus d'importance.
+En six ans, il fit d'eux tous un seul peuple. Il épousa les uns, paya les autres, et battit le reste.
+Un chef l'affronta en duel dans la brume des montagnes. Thoradin gagna, le releva, et le fit général.
+Il bâtit la cité de Strom, et avec les elfes, il brisa les armées des trolls.
+Devenu vieux, il fit ce que les rois ne font presque jamais. Il céda sa couronne.
+Puis il prit son épée, et partit chercher d'où viennent les humains.
+Il ne revint pas. Je crois qu'il a trouvé.
+]],
+})
+
+ns:AddStory(LANG, "sunstrider", {
+	title = "Le Voleur qui fonda un royaume",
+	text = [[
+Quand le monde fut brisé, les elfes de la nuit interdirent la magie, et la plupart s'en réjouirent.
+Mais Dath'Remar et ses Bien-nés ne pouvaient vivre sans elle. Ils levèrent une tempête sur Orneval pour montrer qu'ils avaient raison.
+Elle montra le contraire, et on les chassa tous au-delà de la mer.
+Ils accostèrent à Tirisfal, où quelque chose sous terre leur murmura jusqu'à en rendre certains fous. Ils repartirent donc, vers le nord.
+Sur une île au bout du monde, Dath'Remar ouvrit son manteau, et en sortit une petite fiole.
+C'était de l'eau du Puits d'éternité, et il l'avait volée.
+Il la versa dans un lac, qui brilla comme le matin. On l'appela le Puits de soleil.
+Les cités des hauts-elfes furent bâties à la lumière d'un vol.
+]],
+})
+
+ns:AddStory(LANG, "broxigar", {
+	title = "L'Orc qui blessa un dieu",
+	text = [[
+Broxigar et sa troupe avaient tenu un col contre les démons. Quand les secours arrivèrent, lui seul vivait.
+On l'appela héros. Lui pensait qu'il aurait dû mourir avec ses amis.
+Puis la magie se dérégla dans les Serres-Rocheuses, et le jeta dix mille ans en arrière.
+Il tomba en pleine première guerre contre la Légion, parmi des elfes qui n'avaient jamais vu d'orc.
+Ils le mirent en cage. Plus tard, ils lui donnèrent une hache taillée dans le bois vivant.
+Quand le portail s'ouvrit, et que Sargeras lui-même arriva, le vieux Brox sauta dedans, seul, dans l'autre sens.
+Il grimpa sur les démons qu'il avait tués, frappa le titan noir, et le fit saigner.
+Ce n'était qu'une égratignure. Mais personne d'autre ne l'a jamais fait.
+]],
+})
+
+ns:AddStory(LANG, "azshara", {
+	title = "La Reine et le Poisson",
+	text = [[
+Vous savez que la reine Azshara fit entrer les démons, et que la mer vint la prendre. Mais savez-vous ce qu'elle lui dit ?
+Son palais sombrait. Sa magie retenait l'océan, et sa magie s'épuisait.
+Alors un poisson nagea vers elle, un poisson ordinaire, sauf ses étranges yeux rouges.
+Il parlait avec la voix d'un dieu très ancien. Il pouvait la sauver, dit-il, si elle acceptait de servir.
+Elle se noyait, et tout son peuple se noyait autour d'elle.
+Et Azshara lui dit non. Elle ne servirait pas, elle régnerait à ses côtés, ou bien qu'il se trouve une autre reine.
+Et le dieu très ancien céda.
+C'est ainsi que naquirent les nagas. Priez pour ne jamais avoir à marchander avec elle.
+]],
+})
+
+ns:AddStory(LANG, "jarod", {
+	title = "Le Capitaine que nul ne remarquait",
+	text = [[
+Lors de la première invasion des démons, les elfes étaient menés par de grands seigneurs en belles armures.
+Jarod Chantelombre était capitaine de la garde. Son travail était de faire sa ronde, la nuit, dans la cité de Suramar.
+Un seigneur fut assassiné, le suivant était un sot, et il en mourut.
+La ligne cédait. Quelqu'un devait crier, alors Jarod cria, et à sa surprise, l'armée obéit.
+Le lendemain, des taurens, des terrestres et même des demi-dieux lui demandaient ses ordres.
+Il se dressa devant Archimonde avec une simple épée, fut battu presque à mort, et gagna juste assez de temps.
+Quand tout fut fini, on voulut qu'il règne. Il fit son sac, et disparut dans les bois.
+Sa sœur Maiev ne l'a jamais compris. Moi, je crois que si.
+]],
+})
+
+-- Les jeux de stratégie : Warcraft I, II et III -----------------------------------
+
+ns:AddStory(LANG, "griselda", {
+	title = "La Fille du chef de guerre",
+	text = [[
+Le premier chef de guerre de la Horde fut Main-Noire, et l'on se souvient de ses deux fils, Rend et Maim.
+Personne ne parle de sa fille. Elle s'appelait Griselda.
+Des démonistes lui volèrent son enfance par un sort, pour en faire une guerrière en un jour. Elle en eut le corps, mais pas le cœur.
+Son père l'humilia donc devant les clans, et ne lui pardonna jamais.
+Quand la Horde atteignit notre monde, elle s'enfuit avec un ogre nommé Turok, qui était bon pour elle.
+Ils se cachèrent à quelques-uns dans les Mortemines, et un court moment, nul ne lui donna d'ordres.
+Puis Main-Noire envoya ses soldats, et ils n'épargnèrent personne.
+De toutes les vies perdues dans cette guerre, la sienne est celle qu'il choisit.
+]],
+})
+
+ns:AddStory(LANG, "garona", {
+	title = "L'Amie du roi",
+	text = [[
+Durant la Première Guerre vivait une femme qui n'était de nulle part. On l'appelait Garona, et les deux camps la disaient sang-mêlé.
+Elle vint à Karazhan en espionne, et y trouva les premières personnes à lui demander ce qu'elle pensait.
+Le roi Llane de Hurlevent était de ceux-là. Il lui offrit une place à sa table, et sa confiance.
+Mais bien avant, le démoniste Gul'dan avait enfoui un ordre au fond de son esprit.
+Elle l'avait même vu en songe, et avait juré que cela n'arriverait jamais.
+Le jour où les orcs atteignirent les murs, l'ordre s'éveilla.
+On dit qu'elle pleurait en le faisant. Le roi mourut sans comprendre, et Hurlevent brûla.
+Certains couteaux ne savent pas quelle main les tient.
+]],
+})
+
+ns:AddStory(LANG, "perenolde", {
+	title = "Le Roi qui vendit la montagne",
+	text = [[
+Vous avez peut-être vu les ruines d'Alterac, là-haut dans la neige, où ne vivent plus que des ogres.
+Durant la Deuxième Guerre, c'était un fier royaume, et son roi était Aiden Perenolde.
+Il regarda la Horde, il regarda l'Alliance, et il fit ses comptes.
+Puis il rencontra le chef de guerre en secret, et lui donna une carte.
+Il rappela ses gardes des hauts cols, et les orcs franchirent en deux jours ce qui devait prendre des mois.
+Ils fondirent sur la capitale de Lordaeron, et faillirent l'emporter.
+Perenolde disait vouloir seulement qu'Alterac survive, à n'importe quel prix.
+Eh bien, Lordaeron tint bon ce jour-là, et Kul Tiras aussi.
+Des sept royaumes, un seul fut abattu par ses propres amis.
+]],
+})
+
+ns:AddStory(LANG, "guldan", {
+	title = "La Nuit où la Horde perdit",
+	text = [[
+Ce n'est pas l'Alliance qui fit perdre la Deuxième Guerre à la Horde. C'est un vieil homme avide.
+Orgrim Marteau-du-Destin était aux portes de Lordaeron, et la ville allait tomber.
+Mais le démoniste Gul'dan avait reçu une promesse en rêve. Quelque part sous la mer gisait la tombe de Sargeras, et en elle, le pouvoir d'un dieu.
+À la veille de la bataille, il prit donc la mer, avec presque la moitié de l'armée.
+Il fit surgir l'île des flots, brisa le sceau, et se rua à l'intérieur en riant.
+Aucun trône ne l'attendait, ni aucun dieu. Rien que des démons, enfermés dans le noir depuis très longtemps.
+Ils ne lui demandèrent même pas son nom.
+]],
+})
+
+ns:AddStory(LANG, "zuljin", {
+	title = "Le Prix d'un bras",
+	text = [[
+Les trolls des forêts haïssent les hauts-elfes depuis sept mille ans, et l'un d'eux les haïssait mieux que tous les autres.
+Zul'jin fit ce qu'aucun Amani n'avait fait, et rallia toutes les tribus.
+Il rejoignit la Horde pour une seule raison. Orgrim Marteau-du-Destin l'avait tiré d'une prison humaine, et lui promettait des elfes.
+Mais la guerre fut perdue, et les elfes le prirent au bord d'un lac. Ils lui firent tout payer, et il y laissa un œil.
+Puis ses trolls attaquèrent le camp. Un bras encore enchaîné à un pilier, il vit une lance brisée par terre.
+À leur retour, les elfes trouvèrent la chaîne, et le bras.
+On ne l'a plus revu. Dans la forêt du nord, les tambours disent qu'il se repose, voilà tout.
+]],
+})
+
+ns:AddStory(LANG, "anubarak", {
+	title = "Le Roi traître",
+	text = [[
+Sous les glaces de Norfendre s'étendait un empire plus vieux que tous les nôtres, et son peuple était d'araignées.
+Quand le roi-liche leva sa peste, les araignées rirent, car elle ne pouvait rien contre elles.
+Il les combattit donc dans le noir, des années durant, et chacune qui tombait lui faisait un soldat de plus.
+Leur dernier roi, Anub'arak, lutta jusqu'au bout. Le bout ne suffit pas.
+Le roi-liche le releva, et le renvoya chez lui, achever son propre peuple.
+Plus tard, il guida le prince Arthas dans ces mêmes tunnels, parmi les corps de ses sujets, sans jamais se perdre.
+Les siens le nommèrent le Roi traître.
+Mais j'ai entendu dire qu'il était éveillé, là-dedans, du début à la fin.
+]],
+})
+
+ns:AddStory(LANG, "wisps", {
+	title = "Les Plus Petits Soldats",
+	text = [[
+Vous avez vu les feux follets d'Orneval, ces petites lueurs qui flottent entre les arbres.
+Les elfes disent que chacun est l'âme d'un mort.
+Quand le démon Archimonde vint brûler l'Arbre-Monde, orcs, humains et elfes s'unirent sur le mont Hyjal pour le ralentir.
+Ils ne pouvaient l'arrêter. Personne ne le pouvait. Un camp tomba, puis le suivant, et il se mit à grimper.
+Il ne regarda pas les petites lueurs dans les branches. Pourquoi l'aurait-il fait ?
+Alors Malfurion sonna du cor, et par milliers elles sortirent des feuilles, et enveloppèrent le géant.
+Il y eut un grand éclair, et il ne resta que ses os.
+Les elfes renoncèrent ce jour-là à la vie éternelle. Les morts avaient montré l'exemple.
+]],
+})
+
+ns:AddStory(LANG, "naisha", {
+	title = "Celle qui resta",
+	text = [[
+Pendant dix mille ans, Maiev Chantelombre garda un seul prisonnier. Quand on libéra Illidan, elle jura de le reprendre.
+Tout le monde connaît son nom. Personne ne connaît celui de Naisha, sa plus fidèle lieutenante.
+Elle suivit Maiev par-delà l'océan, à travers les îles Brisées, et jusque dans la tombe de Sargeras.
+Illidan les y attendait. Il fit tomber la voûte sur elles, et la mer s'engouffra derrière.
+Maiev pouvait passer le mur de pierre par les ombres, mais pas Naisha.
+Alors Naisha lui dit de partir. Elle ne supplia pas, elle en fit un ordre, pour la première fois de sa vie.
+Maiev partit, et depuis, elle n'a cessé de chasser.
+Je ne crois pas que ce soit seulement Illidan qu'elle ne peut pardonner.
+]],
+})

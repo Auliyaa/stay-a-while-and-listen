@@ -35,12 +35,6 @@ local function showTooltip(self)
 	GameTooltip:Show()
 end
 
-local function addStories(menu, ids)
-	for _, id in ipairs(ids) do
-		menu:CreateButton((ns:GetStory(id).title), function() ns.Narrator:Start(id) end)
-	end
-end
-
 --- The menu shared by the floating button and the minimap button.
 function Button:OpenMenu(owner, fromMinimap)
 	local L = ns.L
@@ -51,10 +45,13 @@ function Button:OpenMenu(owner, fromMinimap)
 		else
 			root:CreateButton(L["Tell a random legend"], function() ns.Narrator:Start() end)
 			local stories = root:CreateButton(L["Choose a legend"])
-			stories:SetScrollMode(500)
-			addStories(stories, ns.Custom:IDs())
-			if #ns.Custom:IDs() > 0 then stories:CreateDivider() end
-			addStories(stories, ns.storyOrder)
+			for _, category in ipairs(ns:GetCategories()) do
+				local submenu = stories:CreateButton(category.name)
+				submenu:SetScrollMode(500)
+				for _, id in ipairs(category.ids) do
+					submenu:CreateButton((ns:GetStory(id).title), function() ns.Narrator:Start(id) end)
+				end
+			end
 			if not fromMinimap then
 				root:CreateButton(L["Hide until the next campfire"], function()
 					dismissed, forced = true, false

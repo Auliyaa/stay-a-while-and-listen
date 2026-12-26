@@ -25,8 +25,9 @@ function commands.stop() ns.Narrator:Stop() end
 
 function commands.list()
 	ns:Print(ns.L["Legends:"])
-	for _, ids in ipairs({ ns.storyOrder, ns.Custom:IDs() }) do
-		for _, id in ipairs(ids) do
+	for _, category in ipairs(ns:GetCategories()) do
+		print("  |cffffa040" .. category.name .. "|r")
+		for _, id in ipairs(category.ids) do
 			print(("  |cffffd100%s|r  %s"):format(id, (ns:GetStory(id).title)))
 		end
 	end
