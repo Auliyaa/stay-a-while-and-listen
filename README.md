@@ -6,7 +6,7 @@ character tells a legend of Azeroth to everyone around, in about a minute.
 ## How it works
 
 1. Come near a campfire: a floating book button appears.
-2. Click it. Your character *beckons you to stay a while, and listen.*
+2. Click it to tell a random legend. Your character *beckons you to stay a while, and listen.*
 3. The legend is told line by line in `/say`, spread over 60 seconds. When the
    button glows, the next line is ready: **press any key or click the world** and
    it is said.
@@ -19,7 +19,7 @@ messages from an addon unless they come from a real key press or click. The addo
 times the lines, and your input releases them. In party chat there is no such
 rule, so a legend told to your party runs hands-free.
 
-Right-click the button to choose a legend, stop it, hide the button or open the
+Right-click the button to choose a legend by category, stop it, hide the button or open the
 options. Drag it to move it.
 
 ## Write your own legends
@@ -29,14 +29,16 @@ Open *Options > AddOns > Stay a while, and listen > My legends*, or type
 the chosen length (one minute by default) and shows the result as you type. If the
 text is too long to be read in that time, it tells you how long it will take.
 
-Your legends come up at random with the others. They are saved with your account's
+Your legends come up at random with the others, and none repeats until all have been
+told. They are saved with your account's
 addon settings, and told in the language you wrote them in.
 
 ## Commands
 
 | Command | |
 |---|---|
-| `/sawl test [id]` | tell a legend right now, even without a campfire |
+| `/sawl random` | tell a random legend, yours included |
+| `/sawl test [id]` | tell the legend with this id, even without a campfire |
 | `/sawl preview [id]` | the same, but only you can see it |
 | `/sawl stop` | stop the legend |
 | `/sawl list` | list the legends and their ids |
@@ -59,6 +61,7 @@ Add it to `Stories/enUS.lua` as plain text:
 
 ```lua
 ns:AddStory(LANG, "my-legend", {
+	category = "tales",
 	title = "My Legend",
 	text = [[
 Once upon a time, in Elwynn Forest...
@@ -66,7 +69,8 @@ Once upon a time, in Elwynn Forest...
 })
 ```
 
-Use lowercase ids. The addon cuts the text into chat lines at the ends of
+Use lowercase ids. The category is `ancient`, `wars`, `tales` or `prophecies`, and is
+only needed in the English file. The addon cuts the text into chat lines at the ends of
 sentences, or at commas when a sentence is long, and gives longer lines more time.
 600 to 850 characters reads well in a minute. A longer text is slowed down so that
 people can still read it.

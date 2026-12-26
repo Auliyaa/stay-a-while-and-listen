@@ -259,6 +259,10 @@ check(join(said, " ") == join(expected, " "), "every line said once, in order")
 local span = said[#said].at - said[1].at + expected[#expected].seconds
 check(math.abs(span - 60) < 1.5, "told in about 60 s, was " .. span)
 
+ns = newGame()
+game.slash("random")
+check(ns.Narrator:IsTelling() and ns:GetStory(ns.db.lastStory), "/sawl random tells a legend")
+
 -- An idle player: lines wait, never spoken without input, then give up
 ns = newGame()
 game.slash("test grom")
@@ -410,6 +414,49 @@ check(ns:NextStoryID() ~= "my1", "a deleted legend is not drawn")
 check(ns.Custom:Save(nil, "", "Another one.") == "my2", "ids are never reused")
 check(ns.Custom:Save(nil, "Empty", " | ") == nil, "an empty legend is not saved")
 
+-- Legends added by an update join the deck in use
+ns = newGame({ db = { deck = { "grom" } } })
+check(#ns.db.deck == 0, "deck from before tracking is started afresh")
+ns:NextStoryID()
+saved = StayAWhileAndListenDB
+saved.known.balloo = nil
+for i = #saved.deck, 1, -1 do if saved.deck[i] == "balloo" then table.remove(saved.deck, i) end end
+local before = #saved.deck
+ns = newGame({ db = saved })
+check(#ns.db.deck == before + 1 and ns.db.deck[#ns.db.deck] == "balloo", "a new legend joins the deck once")
+ns = newGame({ db = saved })
+check(#ns.db.deck == before + 1, "and only once")
+
+-- Categories, and the menu built from them
+ns = newGame()
+local placed = 0
+for _, category in ipairs(ns:GetCategories()) do
+	check(category.name ~= "My legends", "no empty category")
+	placed = placed + #category.ids
+end
+check(placed == #ns.storyOrder, "every legend is in exactly one category")
+ns.Custom:Save(nil, "Mine", "My own tale.")
+check(ns:GetCategories()[1].name == "My legends", "own legends come first")
+
+local function newMenu(text, onClick)
+	local menu = { text = text, click = onClick, children = {} }
+	function menu:CreateTitle() end
+	function menu:SetScrollMode() end
+	function menu:CreateButton(label, callback)
+		self.children[label] = newMenu(label, callback)
+		return self.children[label]
+	end
+	return menu
+end
+local root = newMenu()
+MenuUtil = { CreateContextMenu = function(owner, generator) generator(owner, root) end }
+ns.Button:OpenMenu(StayAWhileAndListenButton)
+local choose = root.children["Choose a legend"].children
+check(choose["My legends"].children["Mine"], "own legend in the menu")
+check(not choose["Prophecies"].children["Mine"], "and only there")
+choose["Ancient times"].children["The Hunger of Galakrond"].click()
+check(ns.db.lastStory == "galakrond", "menu entry tells its legend")
+
 -- Minimap button
 check(StayAWhileAndListenMinimapButton.shown, "minimap button shown by default")
 game.slash("minimap")
@@ -421,7 +468,7 @@ check(StayAWhileAndListenMinimapButton == nil, "and stays removed")
 -- Every interface string used in the code has a French translation, and no more
 ns = newGame({ locale = "frFR" })
 local used = {}
-for _, file in ipairs({ "Narrator", "Campfire", "Button", "Options", "Commands", "Custom", "Editor", "Minimap" }) do
+for _, file in ipairs({ "Init", "Narrator", "Campfire", "Button", "Options", "Commands", "Custom", "Editor", "Minimap" }) do
 	local source = io.open("Core/" .. file .. ".lua"):read("*a")
 	for key in source:gmatch('L%["(.-)"%]') do used[key:gsub('\\"', '"')] = true end
 end
