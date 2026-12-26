@@ -297,3 +297,175 @@ The titans did not build it out of cruelty. They were just careful.
 So be kind to each other tonight, friends. You never know who is keeping count.
 ]],
 })
+
+-- Lesser-known tales, from old quests, graves and wandering ghosts -------------
+
+ns:AddStory(LANG, "balloo", {
+	title = "The Letter Under the Bridge",
+	text = [[
+You may have crossed the Thandol Span, the great bridge between Khaz Modan and Arathi.
+Few people look down. If you did, you might see a dwarf lying in the water below.
+His name was Sully Balloo, and he was sent to hold that bridge against the Dark Irons.
+He knew what might happen, so before the battle he wrote a letter to his wife, Sara.
+The Dark Irons came, and Sully fell, and the letter fell with him.
+For a long time nobody told her. Armies are good at counting soldiers, and bad at counting widows.
+Then a stranger went swimming, and carried the letter all the way to Ironforge.
+Sara did not ask the king for gold. She asked him to remember.
+So next time, look down.
+]],
+})
+
+ns:AddStory(LANG, "franclorn", {
+	title = "The Architect's Ghost",
+	text = [[
+The finest builder who ever lived was a Dark Iron dwarf, and his name was Franclorn Forgewright.
+He raised the great dam of Loch Modan, and it has never let one drop through.
+Then his king told him to build a fortress in the heart of Blackrock Mountain.
+Franclorn gave it everything he had. And while he worked, he watched Ragnaros turn his people into slaves.
+When the last stone was laid, he put down his hammer, and found that he had no reason left to live.
+They buried him at the gates of his own masterpiece.
+He is still there, in the middle of the mountain, above the lava.
+If you die in that place, friends, your ghost can speak with his. He is very polite, and he is ashamed of every wall.
+]],
+})
+
+ns:AddStory(LANG, "trebor", {
+	title = "The Orders That Never Came",
+	text = [[
+At the edge of the Blasted Lands stands an orc who cannot leave, because he is dead.
+His name was Trebor, and he led a company of the Horde to watch the demons there.
+He found their camp, and sent a messenger to Stonard to ask for his orders.
+Murlocs caught the messenger in the swamp. Trebor never knew.
+He waited for days, and then for weeks, and then he decided that silence was an answer, and he marched.
+The demon Razelikh was ready for him. He took eighteen of those soldiers, and locked their souls in stones.
+Their bodies still walk out there, and no blade can end them.
+Trebor asks every traveller for the same thing. Not revenge. He only wants to send his soldiers home.
+]],
+})
+
+ns:AddStory(LANG, "gunther", {
+	title = "The Loneliest Lich",
+	text = [[
+Three young mages of Dalaran once melted their first wands together, to show that they would always be friends.
+Then the plague came. One of them joined the Scourge, and two of them died and rose again.
+One of those two was Gunther Arcanus, and by sheer will he broke the Lich King's grip on his mind.
+He looked around him, and saw only mindless dead. He thought he was the only free one in the world.
+So he went to live on an island in a lake in Tirisfal, and kept everyone away.
+But across the water, in the Undercity, his friend Bethor was awake as well.
+One day Gunther's spellbook was stolen, and when it came back, there was a message in it.
+Somebody else was still here.
+]],
+})
+
+ns:AddStory(LANG, "agamand", {
+	title = "The Door at Agamand Mills",
+	text = [[
+The richest family in Tirisfal were millers, and their name was Agamand.
+When the dead came down the road, everyone fled. But old Gregor Agamand would not leave his home.
+He built walls around his windmills, and his workers stayed to fight beside him.
+And it held. Night after night, those farmers held.
+But Gregor's youngest son, Devlin, had been listening to the other side.
+One night he killed the two guards at the breach, and showed the dead where everyone was sleeping.
+The whole family is still up there on the hill, walking between the mills. The sails still turn, and nobody grinds any flour.
+You can build a wall against anything, friends, except the person who eats at your table.
+]],
+})
+
+ns:AddStory(LANG, "paleth", {
+	title = "The Eye That Saw Too Much",
+	text = [[
+The priests of the Light once made glowing orbs to guide people in the dark, and called them the Eyes of Paleth.
+One of them sailed with the fleet of Kul Tiras, on a ship named the Intrepid.
+Nobody will say what happened on that voyage. Only that the Eye was there, and it saw everything, and something in it turned.
+The ships lie broken now on the shore of the Wetlands.
+Captain Halyndor never left his cabin, and his crew never left their posts, though all of them have drowned.
+They do not guard gold. They guard that light, and they cannot stop looking at it.
+So if you see a glow under the waves near Menethil, let it be.
+It might be looking for someone new.
+]],
+})
+
+ns:AddStory(LANG, "myzrael", {
+	title = "The Princess in the Crystal",
+	text = [[
+In the Arathi Highlands, some crystals will talk to you if you come close enough.
+The voice is sweet, and it is sad. It says that it is Myzrael, a princess of the earth.
+It says that cruel giants locked her under the hills, and only a true hero can set her free.
+People believe her. They break the seals for her, one after another, and they even kill the giant who walks above her prison.
+Nobody asks why the giants went to so much trouble.
+The titans made them to protect the world, and they buried her because the Old Gods had driven her mad.
+There is a lesson here for young heroes.
+When a voice from the ground tells you that you are special, ask who dug the hole.
+]],
+})
+
+ns:AddStory(LANG, "athrikus", {
+	title = "The Man Who Saved Everyone",
+	text = [[
+On the coast of Darkshore stand the ruins of two elven towns, and a tower that looks down on them.
+The lord of that tower was Athrikus Narassin, and he had sworn to protect his people.
+When the world was breaking and the sea was coming in, they ran to him.
+He told them not to be afraid. He put each of their souls into a gem, where no wave could touch them.
+And it worked. Not one of them drowned.
+The storm passed, and they waited for him to let them out.
+But the gems had made him strong, and he had found that he could not die while he kept them.
+That was ten thousand years ago. He still calls it protection.
+Beware of anyone who saves you, and then keeps the key.
+]],
+})
+
+ns:AddStory(LANG, "arikara", {
+	title = "The Egg at Freewind Post",
+	text = [[
+The tauren of Thousand Needles say that the earth keeps accounts.
+If someone does a deed too cruel to forgive, a red serpent comes on the wind, and her name is Arikara. It means that vengeance is awake.
+One day a traveller found a strange egg, guarded by wind serpents, and carried it up to the village on the tall rocks.
+The elders watched it for a while. Then it hatched.
+Nobody cheered. They looked at one another, and each of them was wondering the same thing.
+For Arikara does not come by chance. Somebody nearby had done something terrible, and only the serpent knew who.
+You can fight her, if you are brave. But before you draw your sword, be sure that she did not come for you.
+]],
+})
+
+ns:AddStory(LANG, "kodos", {
+	title = "Where the Kodos Go",
+	text = [[
+In the middle of Desolace there is a valley full of bones, and every one of them is a kodo's.
+Nobody brought them there. When a kodo feels that it is growing old, it leaves the herd, and it walks.
+Some cross the whole of Kalimdor. They do not stop to eat, and nobody has ever turned one back.
+Wise tauren have been asked why, and they all give the same answer. They do not know.
+But they will ask you to leave the bones alone, because the bones are not as empty as they look.
+And they say that if you ever pass through there as a ghost, you will see the herd again.
+All of them, huge and quiet, standing together in the dust.
+Perhaps that is the reason. Nobody wants to be the last to arrive.
+]],
+})
+
+ns:AddStory(LANG, "malown", {
+	title = "The Mail Must Get Through",
+	text = [[
+You all know how Stratholme ended. Let me tell you about its postmaster.
+His name was Malown, and he was a careful man. He loved stamps, and sharp corners, and quiet.
+When the dead broke into the city, people ran for the gates. Malown was still sorting, and he did not get out.
+The city has been burning ever since, and there are still mailboxes on its corners.
+They are locked, of course. But sometimes a visitor finds a key, and opens one, just to see.
+Then the postmen come, and they are not alive either.
+Open a second, and more will come. Open a third, and Malown himself will want a word with you.
+He could forgive the plague, friends. But reading other people's letters? Never.
+]],
+})
+
+ns:AddStory(LANG, "nagmara", {
+	title = "Love at the Grim Guzzler",
+	text = [[
+This one is not sad, so you can put your swords down.
+Deep under Blackrock Mountain, in the city of the Dark Irons, there is a tavern called the Grim Guzzler.
+A demon works there. Her name is Nagmara, she carries the drinks, and she could have any soul in the room.
+But she fell for Private Rocknot, a dwarf who only ever had eyes for his beer.
+She smiled, and he ordered another. She sighed, and he ordered two.
+At last she asked some passing heroes to help her brew a love potion.
+They had come to kill an emperor, but they stopped, and they picked the flowers.
+Rocknot drank it, and he looked up, and the two of them slipped out by the back door.
+And they left it open, which is how the heroes got in.
+]],
+})

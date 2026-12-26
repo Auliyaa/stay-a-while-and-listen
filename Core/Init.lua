@@ -78,6 +78,20 @@ function ns:NextStoryID()
 	return table.remove(deck, math.random(#deck))
 end
 
+--- After an update, shuffle the new legends into the deck already in use.
+function ns:AddNewStoriesToDeck()
+	local known = self.db.known
+	if not known then -- first run, or saved by a version that didn't keep track
+		known = {}
+		self.db.known, self.db.deck = known, {}
+	end
+	for _, id in ipairs(self.storyOrder) do
+		-- An empty deck is refilled with everything anyway
+		if not known[id] and #self.db.deck > 0 then table.insert(self.db.deck, id) end
+		known[id] = true
+	end
+end
+
 -- Helpers ---------------------------------------------------------------------
 
 function ns:Print(message, ...)
@@ -102,6 +116,7 @@ loader:SetScript("OnEvent", function(self, _, name)
 	if not ns.languages[ns.db.language] then ns.db.language = "enUS" end
 
 	ns.Custom:Init()
+	ns:AddNewStoriesToDeck()
 	ns.Narrator:Init()
 	ns.Button:Init()
 	ns.Campfire:Init()

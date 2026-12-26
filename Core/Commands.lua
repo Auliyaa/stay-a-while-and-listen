@@ -14,6 +14,8 @@ function commands.test(id)
 	if ok then ns.Narrator:Start(story) end
 end
 
+function commands.random() ns.Narrator:Start() end
+
 function commands.preview(id)
 	local story, ok = findStory(id)
 	if ok then ns.Narrator:Start(story, true) end
@@ -48,7 +50,8 @@ function commands.help()
 	local L = ns.L
 	ns:Print(L["Commands:"])
 	for _, line in ipairs({
-		{ "test [id]", L["tell a legend right now, even without a campfire"] },
+		{ "random", L["tell a random legend, yours included"] },
+		{ "test [id]", L["tell the legend with this id, even without a campfire"] },
 		{ "preview [id]", L["the same, but only you can see it"] },
 		{ "stop", L["stop the legend"] },
 		{ "list", L["list the legends and their ids"] },

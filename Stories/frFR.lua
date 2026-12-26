@@ -295,3 +295,175 @@ Les titans ne l'ont pas bâtie par cruauté. Ils étaient prudents, voilà tout.
 Alors soyez bons les uns envers les autres ce soir, mes amis. On ne sait jamais qui tient les comptes.
 ]],
 })
+
+-- Récits moins connus, tirés de vieilles quêtes, de tombes et de fantômes ------
+
+ns:AddStory(LANG, "balloo", {
+	title = "La Lettre sous le pont",
+	text = [[
+Vous avez peut-être traversé le viaduc de Thandol, le grand pont entre Khaz Modan et Arathi.
+Peu de gens regardent en bas. Vous y verriez peut-être un nain, couché dans l'eau.
+Il s'appelait Sully Balloo, et on l'avait envoyé tenir ce pont contre les Sombrefer.
+Il savait ce qui pouvait arriver. Avant la bataille, il écrivit donc une lettre à sa femme, Sara.
+Les Sombrefer vinrent, Sully tomba, et la lettre tomba avec lui.
+Longtemps, personne ne la prévint. Les armées savent compter les soldats, et bien mal les veuves.
+Puis un inconnu alla nager, et porta la lettre jusqu'à Forgefer.
+Sara ne demanda pas d'or au roi. Elle lui demanda de se souvenir.
+Alors la prochaine fois, regardez en bas.
+]],
+})
+
+ns:AddStory(LANG, "franclorn", {
+	title = "Le Fantôme de l'architecte",
+	text = [[
+Le plus grand bâtisseur de tous les temps était un nain Sombrefer, et il s'appelait Franclorn.
+Il éleva le grand barrage du Loch Modan, qui n'a jamais laissé passer une goutte.
+Puis son roi lui commanda une forteresse au cœur du mont Rochenoire.
+Franclorn y mit tout son art. Et en travaillant, il vit Ragnaros faire de son peuple des esclaves.
+Une fois la dernière pierre posée, il lâcha son marteau, et ne trouva plus de raison de vivre.
+On l'enterra aux portes de son chef-d'œuvre.
+Il y est toujours, au milieu de la montagne, au-dessus de la lave.
+Si vous mourez là-bas, mes amis, votre fantôme peut parler au sien. Il est très poli, et il a honte de chaque mur.
+]],
+})
+
+ns:AddStory(LANG, "trebor", {
+	title = "Les Ordres jamais venus",
+	text = [[
+Au bord des Terres foudroyées se tient un orc qui ne peut pas partir, car il est mort.
+Il s'appelait Trebor, et il menait une troupe de la Horde pour surveiller les démons.
+Il trouva leur camp, et envoya un messager à Pierrêche pour demander ses ordres.
+Des murlocs prirent le messager dans le marais. Trebor ne le sut jamais.
+Il attendit des jours, puis des semaines, puis il décida que le silence était une réponse, et il marcha.
+Le démon Razelikh l'attendait. Il prit dix-huit de ces soldats, et enferma leurs âmes dans des pierres.
+Leurs corps marchent encore là-bas, et aucune lame n'en vient à bout.
+Trebor demande la même chose à chaque voyageur. Pas la vengeance. Il veut seulement renvoyer ses soldats chez eux.
+]],
+})
+
+ns:AddStory(LANG, "gunther", {
+	title = "La Liche la plus seule",
+	text = [[
+Trois jeunes mages de Dalaran fondirent un jour ensemble leurs premières baguettes, pour rester amis à jamais.
+Puis vint la peste. L'un rejoignit le Fléau, et les deux autres moururent et se relevèrent.
+L'un de ces deux-là était Gunther Arcanus, et par sa seule volonté, il arracha son esprit au roi-liche.
+Il regarda autour de lui, et ne vit que des morts sans pensée. Il se crut le seul être libre au monde.
+Il partit donc vivre sur une île, au milieu d'un lac de Tirisfal, et chassa tous les visiteurs.
+Mais de l'autre côté de l'eau, à Fossoyeuse, son ami Bethor était éveillé, lui aussi.
+Un jour, on vola le grimoire de Gunther, et quand il revint, il portait un message.
+Quelqu'un d'autre était encore là.
+]],
+})
+
+ns:AddStory(LANG, "agamand", {
+	title = "La Porte des Moulins d'Agamand",
+	text = [[
+La plus riche famille de Tirisfal était une famille de meuniers, les Agamand.
+Quand les morts arrivèrent par la route, tout le monde s'enfuit. Mais le vieux Gregor refusa de quitter sa maison.
+Il éleva des murs autour de ses moulins, et ses ouvriers restèrent se battre avec lui.
+Et ils tinrent. Nuit après nuit, ces paysans tinrent.
+Mais Devlin, le plus jeune fils de Gregor, écoutait l'autre camp.
+Une nuit, il tua les deux gardes de la brèche, et montra aux morts où tous dormaient.
+La famille est encore là-haut, à errer entre les moulins. Les ailes tournent toujours, et personne ne moud de farine.
+On peut dresser un mur contre tout, mes amis, sauf contre celui qui mange à sa table.
+]],
+})
+
+ns:AddStory(LANG, "paleth", {
+	title = "L'Œil qui en a trop vu",
+	text = [[
+Les prêtres de la Lumière créaient jadis des orbes pour guider les gens dans le noir, les Yeux de Paleth.
+L'un d'eux partit en mer avec la flotte de Kul Tiras, sur un navire nommé l'Intrépide.
+Nul ne veut dire ce qui se passa durant ce voyage. Seulement que l'Œil était là, qu'il vit tout, et que quelque chose en lui se gâta.
+Les navires gisent brisés sur la côte des Paluns.
+Le capitaine Halyndor n'a jamais quitté sa cabine, ni ses marins leur poste, et pourtant tous sont noyés.
+Ils ne gardent pas d'or. Ils gardent cette lueur, et ne peuvent en détacher les yeux.
+Si vous voyez briller quelque chose sous les vagues, près de Menethil, laissez-le.
+Il cherche peut-être quelqu'un de nouveau.
+]],
+})
+
+ns:AddStory(LANG, "myzrael", {
+	title = "La Princesse dans le cristal",
+	text = [[
+Dans les hautes-terres d'Arathi, certains cristaux vous parlent, si vous approchez assez.
+La voix est douce, et elle est triste. Elle dit être Myzrael, une princesse de la terre.
+Elle dit que des géants cruels l'ont enfermée sous les collines, et que seul un vrai héros peut la délivrer.
+Les gens la croient. Ils brisent les sceaux un par un, et tuent même le géant qui marche sur sa prison.
+Personne ne demande pourquoi les géants se sont donné tant de mal.
+Les titans les ont faits pour protéger le monde, et ils l'ont enterrée parce que les dieux très anciens l'avaient rendue folle.
+Il y a là une leçon pour les jeunes héros.
+Quand une voix sous terre vous dit que vous êtes unique, demandez qui a creusé le trou.
+]],
+})
+
+ns:AddStory(LANG, "athrikus", {
+	title = "L'Homme qui sauva tout le monde",
+	text = [[
+Sur la côte de Sombrivage gisent les ruines de deux cités elfiques, sous une tour qui les domine.
+Le seigneur de cette tour, Athrikus Narassin, avait juré de protéger les siens.
+Quand le monde se brisa et que la mer monta, ils coururent vers lui.
+Il leur dit de ne pas avoir peur. Il plaça l'âme de chacun dans une gemme, hors d'atteinte des vagues.
+Et cela marcha. Pas un seul ne se noya.
+La tempête passa, et ils attendirent qu'il les laisse sortir.
+Mais les gemmes l'avaient rendu puissant, et tant qu'il les gardait, il ne pouvait pas mourir.
+C'était il y a dix mille ans. Il appelle encore cela protéger.
+Méfiez-vous de qui vous sauve, puis garde la clé.
+]],
+})
+
+ns:AddStory(LANG, "arikara", {
+	title = "L'Œuf du poste de Librevent",
+	text = [[
+Les taurens de Mille pointes disent que la terre tient ses comptes.
+Si un acte est trop cruel pour être pardonné, un serpent rouge vient avec le vent, et son nom est Arikara. C'est la vengeance qui s'éveille.
+Un jour, un voyageur trouva un œuf étrange, gardé par des serpents des vents, et le monta au village, en haut des rochers.
+Les anciens l'observèrent un moment. Puis il se mit à éclore.
+Personne ne se réjouit. Ils se regardèrent, et chacun se posait la même question.
+Car Arikara ne vient jamais par hasard. Quelqu'un, tout près, avait fait une chose terrible, et seul le serpent savait qui.
+Affrontez-la, si vous êtes brave. Mais soyez sûr d'abord qu'elle n'est pas venue pour vous.
+]],
+})
+
+ns:AddStory(LANG, "kodos", {
+	title = "Là où vont les kodos",
+	text = [[
+Au milieu de Désolace s'étend une vallée pleine d'os, et tous sont des os de kodos.
+Personne ne les y a portés. Quand un kodo se sent vieillir, il quitte le troupeau, et il marche.
+Certains traversent tout Kalimdor. Ils ne s'arrêtent pas pour manger, et nul n'en a jamais fait revenir un.
+On a demandé pourquoi à de sages taurens, et tous répondent la même chose. Ils ne savent pas.
+Mais ils vous prieront de laisser les os en paix, car ils ne sont pas aussi vides qu'ils en ont l'air.
+Et l'on dit que si vous passez là en fantôme, vous reverrez le troupeau.
+Tous, immenses et silencieux, debout ensemble dans la poussière.
+C'est peut-être la raison. Personne ne veut être le dernier à arriver.
+]],
+})
+
+ns:AddStory(LANG, "malown", {
+	title = "Le Courrier doit passer",
+	text = [[
+Vous savez tous comment finit Stratholme. Laissez-moi vous parler de son maître de poste.
+Il s'appelait Malown, et c'était un homme soigneux. Il aimait les timbres, les coins bien droits, et le calme.
+Quand les morts entrèrent dans la ville, les gens coururent aux portes. Malown triait encore, et il ne sortit pas.
+La ville brûle depuis ce jour, et il reste des boîtes aux lettres à ses carrefours.
+Elles sont fermées, bien sûr. Mais parfois un visiteur trouve une clé, et en ouvre une, juste pour voir.
+Alors viennent les facteurs, et ils ne sont pas vivants non plus.
+Ouvrez-en une troisième, et Malown lui-même voudra vous dire un mot.
+Il aurait pu pardonner la peste, mes amis. Mais lire le courrier des autres ? Jamais.
+]],
+})
+
+ns:AddStory(LANG, "nagmara", {
+	title = "L'Amour à la taverne",
+	text = [[
+Celle-ci n'est pas triste, vous pouvez poser vos épées.
+Loin sous le mont Rochenoire, dans la cité des Sombrefer, il y a une taverne bien sombre.
+Une démone y travaille. Elle s'appelle Nagmara, elle sert à boire, et elle pourrait avoir toutes les âmes de la salle.
+Mais elle s'éprit du soldat Rocknot, un nain qui n'avait d'yeux que pour sa bière.
+Elle souriait, il en commandait une autre. Elle soupirait, il en commandait deux.
+Enfin, elle pria des héros de passage de l'aider à préparer un philtre d'amour.
+Ils venaient tuer un empereur, mais ils s'arrêtèrent, et cueillirent les fleurs.
+Rocknot but, leva les yeux, et tous deux filèrent par la porte de derrière.
+Et ils la laissèrent ouverte. C'est ainsi que les héros entrèrent.
+]],
+})

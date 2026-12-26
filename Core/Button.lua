@@ -29,7 +29,7 @@ local function showTooltip(self)
 	if ns.Narrator:IsTelling() then
 		GameTooltip:AddLine(L["Click when the button glows to say the next line."], 1, 1, 1, true)
 	else
-		GameTooltip:AddLine(L["Click to tell a legend."], 1, 1, 1, true)
+		GameTooltip:AddLine(L["Click to tell a random legend."], 1, 1, 1, true)
 	end
 	GameTooltip:AddLine(L["Right-click for more choices. Drag to move."], 0.7, 0.7, 0.7, true)
 	GameTooltip:Show()
@@ -49,7 +49,8 @@ function Button:OpenMenu(owner, fromMinimap)
 		if ns.Narrator:IsTelling() then
 			root:CreateButton(L["Stop the legend"], function() ns.Narrator:Stop() end)
 		else
-			local stories = root:CreateButton(L["Tell a legend"])
+			root:CreateButton(L["Tell a random legend"], function() ns.Narrator:Start() end)
+			local stories = root:CreateButton(L["Choose a legend"])
 			stories:SetScrollMode(500)
 			addStories(stories, ns.Custom:IDs())
 			if #ns.Custom:IDs() > 0 then stories:CreateDivider() end
