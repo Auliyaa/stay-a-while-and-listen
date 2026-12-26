@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Eighteen new legends, in English and French, all set before the Burning Crusade
+
 ## 1.0.0
 
 - A button appears near campfires to tell a legend in about a minute

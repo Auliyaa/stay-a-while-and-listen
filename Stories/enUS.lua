@@ -731,3 +731,270 @@ Maiev went, and she has been hunting ever since.
 I do not think it is only Illidan that she cannot forgive.
 ]],
 })
+
+-- More tales from before the Dark Portal reopened --------------------------------
+
+ns:AddStory(LANG, "kaldorei", {
+	category = "ancient",
+	title = "The Trolls Who Found the Lake",
+	text = [[
+Long before there were elves, there were trolls everywhere, and nearly all of them were at war.
+One small tribe grew tired of it. They were dark trolls, who lived in caves and came out only at night.
+They walked until they found a lake in the middle of the world, and it shone like the moon had fallen in.
+So they stayed. They drank the water, and they fished in it, and they raised their children on the shore.
+And the children grew tall, and their skin turned violet, and they began to dream of a goddess named Elune.
+They called themselves the kaldorei, the children of the stars.
+That is where the night elves come from.
+Tell this one to a troll, and he will laugh. Tell it to an elf, and you should be ready to run.
+]],
+})
+
+ns:AddStory(LANG, "malorne", {
+	category = "ancient",
+	title = "The White Stag and the Moon",
+	text = [[
+The tauren tell this one better than I do, but there are no tauren holding the cup tonight.
+The first hunters of the world chased many beasts, and there was only one that they could never catch.
+He was a great white stag. The elves call him Malorne, and the tauren call him Apa'ro.
+They hunted him to the very edge of the land, and he had nowhere left to run, so he leapt into the sky.
+The moon saw him there, and she hid him from the hunters. In return, she asked only that he love her.
+He did. And they had a son, Cenarius, who belonged half to the night and half to the forest.
+She could not raise him in the sky, so she gave him to the woods.
+That is why the moon looks down so long on certain trees.
+]],
+})
+
+ns:AddStory(LANG, "xavius", {
+	category = "ancient",
+	title = "The Man Who Chose His Eyes",
+	text = [[
+Queen Azshara had an advisor named Xavius, and he was so proud that his own eyes were not good enough for him.
+He had them taken out, and he put black stones in their place, with streaks of ruby, so that he could see magic itself.
+And he looked further than anyone, and something out there looked back.
+It was Sargeras. Xavius took him for a god, and he told the queen to open the door.
+When the door was broken, Xavius died. That should have been the end of it.
+But his new master does not forgive a failure, and he does not waste one either.
+He sent Xavius back with hooves, and horns, and a curse to share. He was the first of the satyrs.
+They say that he got to keep the eyes.
+]],
+})
+
+ns:AddStory(LANG, "dragonsoul", {
+	category = "ancient",
+	title = "The Golden Disc",
+	text = [[
+When the demons first came, the black dragon Neltharion called the other dragons together. He was their oldest friend.
+He showed them a plain golden disc. If each of you puts a little of your power in this, he said, it will burn the Legion away.
+So they did, one after the other, and only a few of them noticed that he had not added his own.
+On the day of the battle he lifted the disc, and it did burn the demons.
+Then he turned it on the elves, and then on his friends.
+The blue dragons flew at him first, and in a moment nearly all of them were gone.
+The power tore his body open from the inside, and he had to bolt it shut with metal.
+You know him by the name he took afterwards. Deathwing.
+]],
+})
+
+ns:AddStory(LANG, "zinmalor", {
+	category = "ancient",
+	title = "The Lake of Kel'Theril",
+	text = [[
+There is a frozen lake in Winterspring, and if you look through the ice, you can see the tops of columns.
+That was Kel'Theril, a city of the Highborne. They had everything, so of course they wanted one thing more.
+In a temple far away there was a crystal, and they stole it.
+They were told that it was not a toy. They played with it, and it broke, and it cursed every one of them.
+Then the world itself broke, and the city went under the water.
+Thousands of years later, some high elves heard about a wonderful crystal in the north. They were very clever, and they came to look for it.
+You can meet them there too. They are easy to tell from the others.
+They are the ghosts in the newer robes.
+]],
+})
+
+ns:AddStory(LANG, "lordain", {
+	category = "ancient",
+	title = "Five Hundred in the Valley",
+	text = [[
+You have all said the name of Lordaeron. I wonder how many of you know that it was a man.
+Lordain led the people of Tirisfal, in the days of the first human king, and the king was his friend.
+In the great war against the trolls, the army had to fall back to the mountains, and the trolls were faster.
+There was a narrow valley on the way. Lordain looked at it, and he asked who would stay there with him.
+Five hundred did. None of them came home, and the army did.
+His sister Mereldar was with that army. She spent her life caring for the wounded, and one day the Light spoke to her.
+So every priest who ever healed you, my friends, began with those five hundred.
+]],
+})
+
+ns:AddStory(LANG, "theradras", {
+	category = "ancient",
+	title = "How Desolace Got Its Name",
+	text = [[
+Desolace was once the greenest valley in the world. The tauren called it Mashan'she.
+They could hear a voice under the grass, and they believed it was the Earth Mother, asleep.
+So their shamans sang to her for years, until she woke. But it was not the Earth Mother.
+It was Theradras, a princess of stone, and she was hungry. She drank the life from the valley, and it turned to dust.
+Zaetar, the son of Cenarius, came to stop her. He fell in love with her instead.
+Their children were the first centaur. He looked at them with disgust, and they saw it, and they killed him.
+She wept, and they were sorry, and they have guarded his grave in Maraudon ever since.
+Be careful what you wake, and be kind to what you make.
+]],
+})
+
+ns:AddStory(LANG, "daelin", {
+	category = "wars",
+	title = "The Admiral's Daughter",
+	text = [[
+Daelin Proudmoore lost his eldest son to the Horde in the Second War, and he never put that grief down.
+Years later he crossed the ocean to look for his daughter, Jaina, and he found her alive, in Theramore.
+He also found her at peace with the orcs. He thought that she had been bewitched.
+She told him that they had changed. He told her that he had buried too many men to believe it.
+So he took her city, and he started the war again.
+Then Jaina had to choose, and she opened the way for the Horde. She asked them only to spare her people.
+They kept their word. The admiral would not surrender, and he died there, sword in hand.
+He was a hero, friends. He was just a hero of the last war.
+]],
+})
+
+ns:AddStory(LANG, "cairne", {
+	category = "wars",
+	title = "The Chieftain Who Would Not Rise",
+	text = [[
+You know Cairne Bloodhoof, high chieftain of the tauren. He is as strong as the mountain he lives on.
+But there was a time when he sat in his tent, and he would not get up.
+He had led his people through a long war with the centaur, and he had brought them safely to Mulgore.
+And then, in the first days of peace, the centaur took his only son, Baine.
+The Horde came to ask for his help. He told them that his spirit was broken, and that they should leave him alone.
+A half-ogre named Rexxar did not argue. He went out, and he found the camp, and he brought the boy home.
+Cairne stood up. He has been standing ever since.
+Sometimes that is all it takes. Somebody goes, and does not wait to be asked.
+]],
+})
+
+ns:AddStory(LANG, "teldrassil", {
+	category = "wars",
+	title = "The Tree Without a Blessing",
+	text = [[
+To kill the demon Archimonde, the night elves gave up their great tree, and with it they gave up living forever.
+It is one thing to do that in a battle. It is another to wake up the next morning, and find a grey hair.
+Their wisest druid, Malfurion, told them to accept it. Then he fell asleep one night, and no one could wake him.
+Fandral Staghelm took his place, and Fandral had a better idea. They would grow a new tree.
+It rose out of the sea and through the clouds in only a few years, and they called it Teldrassil.
+Then they asked Nozdormu, the lord of time, to bless it. He said no. He told them that it was only pride.
+The beasts in its branches have been going mad ever since. Nobody there likes to ask why.
+]],
+})
+
+ns:AddStory(LANG, "ungoro", {
+	category = "tales",
+	title = "The Land the Qiraji Feared",
+	text = [[
+A thousand years ago, the insects of Silithus poured out of the desert, and nothing could hold them.
+The night elves fell back day after day, across the sand, and down into the jungle of Un'Goro.
+They ran through it to the other side, and they turned around to die.
+But the swarm had stopped. It could take any land that it wanted, and it would not take that one.
+In the language of the qiraji, Un'Goro means the God Lands. That is all that they ever said about it.
+Years later, a man named Marshal led an expedition down there to find out more. The dinosaurs ate his camps.
+He is still there, with the few who are left, and he is still taking notes.
+Bring him some paper, if you go.
+]],
+})
+
+ns:AddStory(LANG, "timbermaw", {
+	category = "tales",
+	title = "The Bears Who Closed the Door",
+	text = [[
+When the demons came to the northern forest, they poisoned the ground, and the water, and then the minds of those who drank it.
+The furbolgs were gentle once. In a single season, tribe after tribe went mad.
+One tribe, the Timbermaw, ran into their tunnels under the mountain, and they shut the door.
+They could hear their cousins outside. They could hear the trees rotting. And then the spirits of the forest stopped talking.
+When they came out again, the land had a new name, Felwood, and everyone they had ever known was an enemy.
+So if you walk through their tunnel, and they growl at you, do not take it badly.
+They are only waiting to see if you are still yourself.
+]],
+})
+
+ns:AddStory(LANG, "velinde", {
+	category = "tales",
+	title = "The Scythe of Elune",
+	text = [[
+Velinde Starsong was given a forest full of demons to clean, and nobody to help her do it.
+So she prayed, and the moon answered, and it led her to an old scythe.
+When she lifted it, wolves came out of the air. They stood up like men, and they tore the demons apart.
+She called more, and it worked. Then one night she did not call, and they came anyway.
+She was honest enough to be afraid. She took the scythe across the sea, to find a wizard who might understand it.
+She only got as far as a mine in Duskwood, and the mine fell in on her.
+A frightened man named Jitters found the scythe there, and he picked it up.
+Now you know why they lock their doors in Duskwood, and why they listen to the dogs.
+]],
+})
+
+ns:AddStory(LANG, "blackfathom", {
+	category = "tales",
+	title = "The Temple Under the Tide",
+	text = [[
+On the shore of Ashenvale there are steps that go down into the sea, and they do not stop there.
+There was a temple of the moon at the bottom of them, long ago, before the land broke and the water took it.
+For ten thousand years it was quiet, and it was dark, and something old found its way in.
+It has three heads, and its name is Aku'mai. Men in purple robes came to worship it.
+Their leader, Kelris, taught them to pray, and then he taught them to walk into the water, one at a time.
+A scout went down to see what was happening. He lived just long enough to warn us.
+The moonwell is still there, friends, and it still glows a little. But that is not the moon looking back at you.
+]],
+})
+
+ns:AddStory(LANG, "zalazane", {
+	category = "tales",
+	title = "The Head Made of Coconuts",
+	text = [[
+The trolls of Sen'jin Village once had an island home, and a clever witch doctor who was the best friend of their chief.
+His name was Zalazane, and one day he decided that friends talk back too much.
+So he put a hex on the whole tribe, and most of them have been fetching his water ever since.
+Vol'jin got away with the few who were left. Every week he sends some brave young fool to bring him Zalazane's head.
+And every week, they do! There is a feast, and there is dancing, and they put the head on a pole.
+After a few days, it starts to look a little strange.
+Then it turns into a bunch of coconuts.
+They say you can hear him laughing about it, all the way across the water.
+]],
+})
+
+ns:AddStory(LANG, "dordanil", {
+	category = "tales",
+	title = "The Druids Who Could Not Wake",
+	text = [[
+The druids of the night elves sleep for years at a time, deep under the hills, while their spirits walk in the Emerald Dream.
+There is one of those places in Ashenvale, and it is called Dor'Danil.
+When the Horde took that part of the forest, the orcs looked inside. They saw people sleeping, and they left them alone.
+Then the Forsaken came, and they looked inside too, and they had questions.
+What would happen, they wondered, if a spirit came home, and it could not get back in?
+They found out. They wrote it all down very carefully.
+The sleepers are still sleeping there. And their spirits are standing beside them, and shouting at them to wake up.
+Orcs do not like that story. They were the ones who left the door open.
+]],
+})
+
+ns:AddStory(LANG, "stalvan", {
+	category = "tales",
+	title = "The Tutor's Letters",
+	text = [[
+This is a story about handwriting.
+A schoolmaster named Stalvan Mistmantle left Moonbrook when the town went bad. He wrote a polite letter, and he asked for work.
+A noble family took him in to teach their children. He kept a journal there, and the first pages are quite happy.
+Then the pages change. The letters lean, and the pen goes through the paper.
+One morning the whole house was found dead, and the tutor was gone. Nobody could prove a thing.
+But he had left a page at an inn, and one in a trunk, and one in the mud. It took years, and then somebody laid them all side by side.
+He was living in the woods outside Darkshire, all that time.
+So be nice to your neighbours. But do read their letters twice.
+]],
+})
+
+ns:AddStory(LANG, "horseman", {
+	category = "tales",
+	title = "The Knight Who Lost His Head",
+	text = [[
+Sir Thomas Thomson was a good knight, and a good father. When the plague came, he sent his family to the harbour, and he stayed to fight.
+He joined the Scarlet Crusade. They told him who was sick, and who had to die, and he stopped asking how they knew.
+One night, in a village full of strangers, he found out that the ship had never sailed.
+He had believed that his family was safe across the sea. They were there, in that village, and he had known them too late.
+His mind broke. On Hallow's End he drew his sword on his own brothers, and they took off his head.
+But the man who buried him was no man at all, and he had a use for such grief.
+When you hear hooves in autumn, look up.
+]],
+})

@@ -680,3 +680,252 @@ Maiev partit, et depuis, elle n'a cessé de chasser.
 Je ne crois pas que ce soit seulement Illidan qu'elle ne peut pardonner.
 ]],
 })
+
+-- D'autres récits d'avant la réouverture de la Porte des ténèbres -----------------
+
+ns:AddStory(LANG, "kaldorei", {
+	title = "Les Trolls qui trouvèrent le lac",
+	text = [[
+Bien avant les elfes, il y avait des trolls partout, et presque tous étaient en guerre.
+Une petite tribu s'en lassa. C'étaient des trolls sombres, qui vivaient dans des grottes et ne sortaient que la nuit.
+Ils marchèrent jusqu'à un lac, au milieu du monde, qui brillait comme si la lune y était tombée.
+Alors ils restèrent. Ils burent son eau, ils y pêchèrent, et élevèrent leurs enfants sur la rive.
+Et les enfants grandirent, leur peau devint violette, et ils se mirent à rêver d'une déesse nommée Élune.
+Ils se donnèrent le nom de kaldorei, les enfants des étoiles.
+Voilà d'où viennent les elfes de la nuit.
+Racontez-la à un troll, il rira. Racontez-la à un elfe, et soyez prêt à courir.
+]],
+})
+
+ns:AddStory(LANG, "malorne", {
+	title = "Le Cerf blanc et la Lune",
+	text = [[
+Les taurens la racontent mieux que moi, mais ce soir, aucun tauren ne tient la coupe.
+Les premiers chasseurs du monde poursuivirent bien des bêtes, et une seule leur échappa toujours.
+C'était un grand cerf blanc. Les elfes l'appellent Malorne, et les taurens, Apa'ro.
+Ils le traquèrent jusqu'au bord de la terre, et n'ayant plus où fuir, il bondit dans le ciel.
+La lune l'y vit, et le cacha aux chasseurs. En échange, elle lui demanda seulement de l'aimer.
+Il l'aima. Et ils eurent un fils, Cénarius, moitié de la nuit, moitié de la forêt.
+Elle ne pouvait l'élever dans le ciel, alors elle le confia aux bois.
+Voilà pourquoi la lune s'attarde si longtemps sur certains arbres.
+]],
+})
+
+ns:AddStory(LANG, "xavius", {
+	title = "L'Homme qui choisit ses yeux",
+	text = [[
+La reine Azshara avait un conseiller, Xavius, si fier que ses propres yeux n'étaient pas assez bons pour lui.
+Il se les fit ôter, et mit à leur place des pierres noires veinées de rubis, pour voir la magie elle-même.
+Il regarda plus loin que quiconque, et là-bas, quelque chose le regarda aussi.
+C'était Sargeras. Xavius le prit pour un dieu, et dit à la reine d'ouvrir la porte.
+Quand la porte fut brisée, Xavius mourut. L'histoire aurait dû finir là.
+Mais son nouveau maître ne pardonne pas un échec, et il ne le gaspille pas non plus.
+Il renvoya Xavius avec des sabots, des cornes, et une malédiction à partager. Il fut le premier des satyres.
+On dit qu'il eut le droit de garder ses yeux.
+]],
+})
+
+ns:AddStory(LANG, "dragonsoul", {
+	title = "Le Disque d'or",
+	text = [[
+À la venue des démons, le dragon noir Neltharion réunit les autres dragons. Il était leur plus vieil ami.
+Il leur montra un simple disque d'or. Que chacun y mette un peu de son pouvoir, dit-il, et il brûlera la Légion.
+Ils le firent, l'un après l'autre, et peu remarquèrent qu'il n'avait pas donné le sien.
+Le jour de la bataille, il leva le disque, et les démons brûlèrent, en effet.
+Puis il le tourna vers les elfes, et ensuite vers ses amis.
+Les dragons bleus fondirent sur lui les premiers, et en un instant, presque tous disparurent.
+Ce pouvoir lui déchira le corps de l'intérieur, et il dut le river avec du métal.
+Vous le connaissez sous le nom qu'il prit ensuite. Aile de mort.
+]],
+})
+
+ns:AddStory(LANG, "zinmalor", {
+	title = "Le Lac de Kel'Theril",
+	text = [[
+Il y a un lac gelé au Berceau-de-l'Hiver, et à travers la glace, on voit le sommet de colonnes.
+C'était Kel'Theril, une cité des Bien-nés. Ils avaient tout, alors bien sûr, il leur fallait une chose de plus.
+Dans un temple lointain se trouvait un cristal, et ils le volèrent.
+On leur avait dit que ce n'était pas un jouet. Ils jouèrent avec, il se brisa, et il les maudit tous.
+Puis le monde lui-même se brisa, et la cité passa sous les eaux.
+Des milliers d'années plus tard, des hauts-elfes entendirent parler d'un merveilleux cristal, dans le nord. Ils étaient très savants, et ils vinrent le chercher.
+Vous pouvez les croiser aussi. On les distingue facilement des autres.
+Ce sont les fantômes aux robes les plus neuves.
+]],
+})
+
+ns:AddStory(LANG, "lordain", {
+	title = "Cinq cents dans la vallée",
+	text = [[
+Vous avez tous prononcé le nom de Lordaeron. Combien d'entre vous savent que c'était un homme ?
+Lordain menait le peuple de Tirisfal, au temps du premier roi humain, et le roi était son ami.
+Dans la grande guerre contre les trolls, l'armée dut se replier vers les montagnes, et les trolls étaient plus rapides.
+Il y avait en chemin une vallée étroite. Lordain la regarda, et demanda qui resterait là avec lui.
+Cinq cents restèrent. Aucun ne rentra, et l'armée rentra.
+Sa sœur Mereldar était dans cette armée. Elle passa sa vie à soigner les blessés, et un jour, la Lumière lui parla.
+Ainsi, mes amis, chaque prêtre qui vous a guéris doit quelque chose à ces cinq cents-là.
+]],
+})
+
+ns:AddStory(LANG, "theradras", {
+	title = "D'où vient le nom de Désolace",
+	text = [[
+Désolace fut jadis la plus verte vallée du monde. Les taurens l'appelaient Mashan'she.
+Ils entendaient une voix sous l'herbe, et croyaient que c'était la Terre-mère, endormie.
+Leurs chamans chantèrent donc pour elle, des années durant, jusqu'à son réveil. Mais ce n'était pas la Terre-mère.
+C'était Theradras, une princesse de pierre, et elle avait faim. Elle but la vie de la vallée, qui tomba en poussière.
+Zaetar, fils de Cénarius, vint l'arrêter. Il tomba amoureux d'elle.
+Leurs enfants furent les premiers centaures. Il les regarda avec dégoût, ils le virent, et ils le tuèrent.
+Elle pleura, ils eurent honte, et depuis, ils gardent sa tombe à Maraudon.
+Prenez garde à ce que vous réveillez, et soyez bons envers ce que vous créez.
+]],
+})
+
+ns:AddStory(LANG, "daelin", {
+	title = "La Fille de l'amiral",
+	text = [[
+Daelin Portvaillant perdit son fils aîné face à la Horde, durant la Deuxième Guerre, et ne déposa jamais ce chagrin.
+Des années plus tard, il traversa l'océan pour chercher sa fille, Jaina, et la trouva vivante, à Theramore.
+Il la trouva aussi en paix avec les orcs. Il la crut ensorcelée.
+Elle lui dit qu'ils avaient changé. Il répondit qu'il avait enterré trop d'hommes pour le croire.
+Il prit donc sa ville, et ralluma la guerre.
+Alors Jaina dut choisir, et elle ouvrit la voie à la Horde. Elle demanda seulement qu'on épargne les siens.
+On tint parole. L'amiral refusa de se rendre, et mourut là, l'épée à la main.
+C'était un héros, mes amis. Mais un héros de la guerre d'avant.
+]],
+})
+
+ns:AddStory(LANG, "cairne", {
+	title = "Le Chef qui ne se levait plus",
+	text = [[
+Vous connaissez Cairne Sabot-de-Sang, grand chef des taurens. Il est aussi solide que la montagne où il vit.
+Mais il fut un temps où il restait assis dans sa tente, et ne voulait plus se lever.
+Il avait guidé son peuple à travers une longue guerre contre les centaures, et l'avait mené sain et sauf à Mulgore.
+Et là, aux premiers jours de paix, les centaures lui prirent son fils unique, Baine.
+La Horde vint lui demander de l'aide. Il répondit que son esprit était brisé, et qu'on le laisse seul.
+Un demi-ogre nommé Rexxar ne discuta pas. Il partit, trouva le camp, et ramena le garçon.
+Cairne se leva. Il est debout depuis ce jour.
+Parfois, il n'en faut pas plus. Quelqu'un y va, sans attendre qu'on le lui demande.
+]],
+})
+
+ns:AddStory(LANG, "teldrassil", {
+	title = "L'Arbre sans bénédiction",
+	text = [[
+Pour tuer le démon Archimonde, les elfes de la nuit sacrifièrent leur grand arbre, et avec lui, la vie éternelle.
+C'est une chose de le faire au combat. C'en est une autre de se réveiller, le lendemain, avec un cheveu gris.
+Leur plus sage druide, Malfurion, leur dit de l'accepter. Puis il s'endormit un soir, et nul ne put le réveiller.
+Fandral Forteramure prit sa place, et Fandral avait une meilleure idée. On ferait pousser un nouvel arbre.
+Il jaillit de la mer et perça les nuages en quelques années, et on le nomma Teldrassil.
+Puis on pria Nozdormu, le seigneur du temps, de le bénir. Il refusa. Ce n'était, dit-il, que de l'orgueil.
+Depuis, les bêtes deviennent folles dans ses branches. Et là-haut, personne n'aime demander pourquoi.
+]],
+})
+
+ns:AddStory(LANG, "ungoro", {
+	title = "La Terre que craignaient les qiraji",
+	text = [[
+Il y a mille ans, les insectes de Silithus déferlèrent du désert, et rien ne pouvait les contenir.
+Les elfes de la nuit reculèrent jour après jour, à travers le sable, et jusque dans la jungle d'Un'Goro.
+Ils la traversèrent en courant, et de l'autre côté, ils se retournèrent pour mourir.
+Mais l'essaim s'était arrêté. Il pouvait prendre toutes les terres qu'il voulait, et de celle-là, il ne voulait pas.
+Dans la langue des qiraji, Un'Goro signifie les Terres des dieux. Ils n'en dirent jamais plus.
+Des années plus tard, un certain Marshal y mena une expédition pour en savoir davantage. Les dinosaures mangèrent ses camps.
+Il y est toujours, avec les rares survivants, et il prend toujours des notes.
+Apportez-lui du papier, si vous y allez.
+]],
+})
+
+ns:AddStory(LANG, "timbermaw", {
+	title = "Les Ours qui fermèrent la porte",
+	text = [[
+Quand les démons vinrent dans la forêt du nord, ils empoisonnèrent la terre, puis l'eau, puis l'esprit de ceux qui la buvaient.
+Les furbolgs étaient doux, autrefois. En une saison, tribu après tribu, ils devinrent fous.
+L'une d'elles, celle des Grumegueules, courut dans ses tunnels, sous la montagne, et ferma la porte.
+Ils entendaient leurs cousins, dehors. Ils entendaient pourrir les arbres. Puis les esprits de la forêt se turent.
+Quand ils ressortirent, la terre avait un nouveau nom, Gangrebois, et tous ceux qu'ils avaient connus étaient des ennemis.
+Alors si vous passez par leur tunnel, et qu'ils grognent, ne le prenez pas mal.
+Ils attendent seulement de voir si vous êtes encore vous-même.
+]],
+})
+
+ns:AddStory(LANG, "velinde", {
+	title = "La Faux d'Élune",
+	text = [[
+On avait donné à Velinde une forêt pleine de démons à nettoyer, et personne pour l'aider.
+Alors elle pria, la lune répondit, et la mena jusqu'à une vieille faux.
+Quand elle la leva, des loups sortirent de l'air. Ils se dressèrent comme des hommes, et mirent les démons en pièces.
+Elle en appela d'autres, et cela marcha. Puis une nuit, elle n'appela pas, et ils vinrent quand même.
+Elle eut l'honnêteté d'avoir peur. Elle emporta la faux par-delà la mer, pour trouver un mage qui la comprendrait.
+Elle n'alla pas plus loin qu'une mine du Bois de la Pénombre, et la mine s'effondra sur elle.
+Un homme craintif trouva la faux, et la ramassa.
+Vous savez maintenant pourquoi, là-bas, on verrouille sa porte, et pourquoi on écoute les chiens.
+]],
+})
+
+ns:AddStory(LANG, "blackfathom", {
+	title = "Le Temple sous la marée",
+	text = [[
+Sur la côte d'Orneval, des marches descendent dans la mer, et elles ne s'arrêtent pas là.
+Tout en bas se dressait un temple de la lune, avant que la terre se brise et que l'eau le prenne.
+Pendant dix mille ans, il resta calme et noir, et quelque chose de vieux y trouva son chemin.
+Cela a trois têtes, et s'appelle Aku'mai. Des hommes en robe pourpre vinrent l'adorer.
+Leur chef, Kelris, leur apprit à prier, puis il leur apprit à entrer dans l'eau, un par un.
+Un éclaireur descendit voir ce qui se passait. Il vécut juste assez pour nous prévenir.
+Le puits de lune est toujours là, mes amis, et il luit encore un peu. Mais ce n'est pas la lune qui vous y regarde.
+]],
+})
+
+ns:AddStory(LANG, "zalazane", {
+	title = "La Tête en noix de coco",
+	text = [[
+Les trolls du village de Sen'jin avaient jadis une île, et un féticheur très malin, le meilleur ami de leur chef.
+Il s'appelait Zalazane, et un jour, il trouva que les amis répondent trop.
+Il jeta donc un maléfice à toute la tribu, et depuis, presque tous lui portent son eau.
+Vol'jin s'échappa avec les derniers. Chaque semaine, il envoie un jeune fou lui rapporter la tête de Zalazane.
+Et chaque semaine, on la lui rapporte ! On festoie, on danse, et on plante la tête sur un pieu.
+Au bout de quelques jours, elle prend un air un peu étrange.
+Puis elle se change en un tas de noix de coco.
+On dit qu'on l'entend en rire, de l'autre côté de l'eau.
+]],
+})
+
+ns:AddStory(LANG, "dordanil", {
+	title = "Les Druides qui ne pouvaient s'éveiller",
+	text = [[
+Les druides elfes dorment des années entières, au fond des collines, pendant que leur esprit marche dans le Rêve d'émeraude.
+Il y a l'un de ces refuges en Orneval, et il s'appelle Dor'Danil.
+Quand la Horde prit cette partie de la forêt, les orcs regardèrent à l'intérieur. Ils virent des gens dormir, et les laissèrent en paix.
+Puis vinrent les Réprouvés. Ils regardèrent aussi, et ils se posèrent des questions.
+Qu'arriverait-il si un esprit rentrait chez lui, et trouvait la porte close ?
+Ils eurent la réponse. Ils notèrent tout, avec grand soin.
+Les dormeurs dorment toujours. Et leurs esprits, debout à côté d'eux, leur crient de se réveiller.
+Les orcs n'aiment pas cette histoire. C'est eux qui avaient laissé la porte ouverte.
+]],
+})
+
+ns:AddStory(LANG, "stalvan", {
+	title = "Les Lettres du précepteur",
+	text = [[
+Ceci est une histoire d'écriture.
+Un maître d'école, Stalvan, quitta Ruisselune quand la ville tourna mal. Il écrivit une lettre polie, et demanda du travail.
+Une famille noble le prit pour instruire ses enfants. Il y tint un journal, dont les premières pages sont plutôt heureuses.
+Puis les pages changent. Les lettres penchent, et la plume perce le papier.
+Un matin, on trouva toute la maison morte, et le précepteur envolé. Nul ne put rien prouver.
+Mais il avait laissé une page dans une auberge, une dans un coffre, une dans la boue. Il fallut des années, puis quelqu'un les posa côte à côte.
+Il vivait dans les bois, tout près de Sombre-Comté, depuis le début.
+Soyez donc gentils avec vos voisins. Mais relisez bien leurs lettres.
+]],
+})
+
+ns:AddStory(LANG, "horseman", {
+	title = "Le Chevalier qui perdit la tête",
+	text = [[
+Messire Thomas Thomson était un bon chevalier, et un bon père. Quand vint la peste, il envoya sa famille au port, et resta se battre.
+Il rejoignit la Croisade écarlate. On lui disait qui était malade, et qui devait mourir, et il cessa de demander comment on le savait.
+Une nuit, dans un village plein d'inconnus, il apprit que le navire n'était jamais parti.
+Il croyait sa famille au-delà des mers. Elle était là, dans ce village, et il l'avait reconnue trop tard.
+Son esprit se brisa. À la Sanssaint, il tira l'épée contre ses propres frères, et ils lui prirent la tête.
+Mais celui qui l'enterra n'avait rien d'un homme, et un tel chagrin pouvait lui servir.
+Quand vous entendez des sabots, en automne, levez les yeux.
+]],
+})
