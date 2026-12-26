@@ -3,6 +3,7 @@
 ## Notes: Tell the legends of Warcraft around the campfire.
 ## Notes-frFR: Racontez les légendes de Warcraft autour du feu de camp.
 ## Version: @project-version@
+## X-Curse-Project-ID: 1905739
 ## Category: Roleplay
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## SavedVariables: StayAWhileAndListenDB
