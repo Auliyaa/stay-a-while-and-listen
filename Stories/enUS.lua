@@ -998,3 +998,339 @@ But the man who buried him was no man at all, and he had a use for such grief.
 When you hear hooves in autumn, look up.
 ]],
 })
+
+-- From the deserts, the jungles, the dark woods and the plaguelands -----------------
+
+ns:AddStory(LANG, "valstann", {
+	category = "ancient",
+	title = "The Archdruid's Son",
+	text = [[
+A thousand years ago, the archdruid Fandral Staghelm sent his son Valstann into the deserts of Silithus to look for water.
+Valstann found a fortress instead, with walls older than the elves, and he went inside.
+Something woke up beneath it. Insects poured out of the sand, the qiraji and their swarms, and the War of the Shifting Sands began.
+Valstann held the village of Southwind for as long as he could. Then they took him alive.
+They carried him to the front, where his father could see, and they tore him apart.
+The dragons came at last, and the druids raised a great wall to lock the swarm away. The dragons gave Fandral a sceptre, the only key to that wall.
+He broke it into pieces with his own hands.
+Now, they say, adventurers are gathering the pieces again. Somebody ought to ask him first.
+]],
+})
+
+ns:AddStory(LANG, "hakkar", {
+	category = "ancient",
+	title = "The Blood God",
+	text = [[
+After the world broke, the jungle trolls of Stranglethorn were starving, and they prayed for help.
+A god answered. His name was Hakkar the Soulflayer, and he gave them strength, and victories, and all the land they wanted.
+He asked only for blood. Then for more blood. Then he asked to be brought into the world himself.
+The Zandalari, the eldest of the trolls, sailed across the sea to stop it. They stormed Zul'Gurub and threw down his avatar.
+His last priests, the Atal'ai, fled into the Swamp of Sorrows, and built him a new temple there.
+The green dragon Ysera heard them chanting, and she sank the whole temple into the marsh.
+Her dragons still guard it, under the water.
+And the chanting has not stopped.
+]],
+})
+
+ns:AddStory(LANG, "shendralar", {
+	category = "ancient",
+	title = "The Prince Who Ran Out of Magic",
+	text = [[
+The ogres call those ruins in Feralas Dire Maul. The elves who built them called the city Eldre'Thalas.
+When the world broke, its prince, Tortheldrin, wrapped it in a spell, and it survived. But the Well of Eternity was gone, and their magic began to fade.
+So the prince found another source. He summoned a demon named Immol'thar, chained it behind crystal pylons, and drank from it.
+It worked. His people grew strong again, and they did not ask where the strength came from.
+But a demon only gives so much, and there was not enough for everyone.
+So Tortheldrin made fewer of everyone. He murdered his own people, until the ones who were left had plenty.
+The ghosts of the others still walk the courtyards. They are very polite. They are waiting for him.
+]],
+})
+
+ns:AddStory(LANG, "uldaman", {
+	category = "ancient",
+	title = "The Last Caretaker",
+	text = [[
+Before there were dwarves or gnomes, the titans made the earthen out of stone, and the mechagnomes out of gears.
+They worked together in a great vault called Uldaman, under what are now the Badlands.
+When the world broke, the earthen were afraid, and they lay down to sleep inside it. The mechagnomes stayed awake to watch over them.
+But a curse was in their making, and slowly their gears turned to flesh. One by one they became gnomes, and they wandered away.
+Only one stayed behind. For five hundred years she kept the vault running, alone.
+At the end she was flesh as well, and dying. With the last of her strength, she woke the sleepers.
+They came out soft and bearded, and they did not remember what they were. They called themselves dwarves.
+Nobody remembers her name. Every dwarf owes her his morning.
+]],
+})
+
+ns:AddStory(LANG, "sargeras", {
+	category = "ancient",
+	title = "The Defender",
+	text = [[
+Before he was the lord of demons, Sargeras was the champion of the titans, and the best of them.
+He hunted demons across the stars, and since they could not truly die, he locked them away on a prison world called Mardum.
+Then one day he found a world where the Old Gods had reached the titan sleeping inside it.
+He destroyed it. The whole world, just to be sure.
+The other titans were horrified. They told him that it could have been saved.
+Sargeras went away alone, and thought about it for a very long time. He decided that the trouble was not the Old Gods. It was everything.
+He broke Mardum open, and the demons he had caught became his army. He called it the Burning Legion.
+Beware of a guard who has seen too much, friends. Sooner or later, he decides to guard us from ourselves.
+]],
+})
+
+ns:AddStory(LANG, "lichking", {
+	category = "wars",
+	title = "The Shaman in the Ice",
+	text = [[
+Ner'zhul was a wise old shaman once, and all the orc clans listened to him.
+He led them to the demons, and he regretted it, and his apprentice Gul'dan took his place.
+Years later, on their dying world, he tried to escape. He opened so many portals that the world tore apart, and he fled through one of them.
+The demon lord Kil'jaeden was waiting on the other side.
+He did not kill the old orc. He had his dreadlords take him apart, slowly, until only his spirit was left.
+They poured that spirit into a suit of armour and a runeblade, and sealed it all inside a block of ice.
+Then they threw it at our world. It fell on the roof of Northrend, and the spirit inside began to whisper.
+That is the Frozen Throne, friends. The Lich King was an old man who was afraid to die.
+]],
+})
+
+ns:AddStory(LANG, "kelthuzad", {
+	category = "wars",
+	title = "The Archmage Who Walked North",
+	text = [[
+Kel'Thuzad was one of the great mages of Dalaran, and he was bored.
+The council forbade necromancy, so of course that is what he studied. Then a voice called to him from the north, and it promised him everything.
+He gave away his fortune, and he walked all the way to Northrend.
+At the Frozen Throne he knelt, and the Lich King sent him home to preach.
+He founded the Cult of the Damned among the poor of Lordaeron, and he handed out the plague with their bread.
+Prince Arthas killed him for it. And then, because his new master asked, Arthas carried his bones to the Sunwell and raised him again.
+Now he floats above the Plaguelands, in a necropolis called Naxxramas.
+I suppose he is not bored anymore.
+]],
+})
+
+ns:AddStory(LANG, "sylvanas", {
+	category = "wars",
+	title = "The Ranger-General",
+	text = [[
+When the Scourge came for Quel'Thalas, the high elves had a great wall of magic, and a woman named Sylvanas Windrunner.
+She was their Ranger-General. She fought Arthas at every gate, and she made him pay for every step.
+When she finally fell, she asked him for a clean death.
+He refused. He tore her spirit back out, and made her a banshee, so that she would serve the one who had killed her.
+For a while she did. Then one day she found that her mind was her own again, and she told no one.
+She waited. She found him in a forest, and shot him with a poisoned arrow, and she very nearly had him.
+Then she gathered the other dead who had woken up, and took the ruins of Lordaeron. They call themselves the Forsaken.
+She never forgave him. I do not think she has forgiven anyone.
+]],
+})
+
+ns:AddStory(LANG, "balnazzar", {
+	category = "wars",
+	title = "The Grand Crusader",
+	text = [[
+After the plague, the paladins who would not give up gathered under a new banner, and it was scarlet.
+Their leader was Saidan Dathrohan, an old hero of the Second War.
+In the fighting at Stratholme he was lost for a while. Then he came back.
+He was sterner after that. The Crusade grew more and more cruel, and he called it purity.
+Nobody asked what had happened to him. Who would doubt a hero?
+But he had not come back. In the ruins of Stratholme, a dreadlord named Balnazzar had killed him, and taken his face.
+Ever since, the Scarlet Crusade has been fighting the undead with a demon at its head.
+He is still there, they say, in that burning city. And his crusaders pray every morning for the strength to obey him.
+]],
+})
+
+ns:AddStory(LANG, "gnomeregan", {
+	category = "wars",
+	title = "The Day Gnomeregan Fell",
+	text = [[
+During the Third War, the gnomes sent the Alliance their finest machines, and almost no soldiers. Nobody understood why.
+The answer was under their feet. Dwarves digging in Uldaman had woken the troggs, and the troggs had tunnelled straight into Gnomeregan.
+The gnomes did not ask for help. Their friends were dying in the north, and they would not take a single sword away from them.
+So they fought alone for years, and they were losing.
+Then an adviser named Thermaplugg had an idea. Flood the lower city with poison, and the troggs would all die.
+Some of the troggs died. So did nearly four gnomes out of every five.
+The rest fled to Ironforge. Thermaplugg stayed below, and he calls himself king of the ruins now.
+Be careful with clever ideas, friends. Especially the ones that come from below.
+]],
+})
+
+ns:AddStory(LANG, "tidebearer", {
+	category = "tales",
+	title = "The Stone of the Tides",
+	text = [[
+Long ago, a troll warrior walking the coast of Stranglethorn found a blue stone in the sand.
+He kept it, and soon he noticed that the sea listened to him. He could call the waves, and the water would rise up and walk beside him.
+He showed the emperor in Zul'Gurub, and he was given a place at court, and a title. He was the Tidebearer.
+He served for many years. But every year he was a little harder to see.
+The stone was taking him, a little at a time, and he told no one.
+One morning he went back down to the beach where he had found it, and he walked into the sea.
+Generations later, the stone washed ashore again, and somebody else picked it up.
+So if you find something pretty on the beach, ask yourself why the sea gave it back.
+]],
+})
+
+ns:AddStory(LANG, "bloodsail", {
+	category = "tales",
+	title = "The Poorest Pirates",
+	text = [[
+The Bloodsail Buccaneers are the most feared pirates of the South Seas, and also the poorest.
+That sounds strange, until you know how they work. They never leave anybody alive, so there is never anybody left to rob a second time.
+In Booty Bay you can meet an old sailor called Dizzy One-Eye. He lost his eyes in a battle long ago, and a wizard made him a glass one that could see.
+Then the Bloodsail raided the docks. Among all the gold and the rum, they took his eye.
+Why would a pirate want a glass eye? Nobody knows. Perhaps it sits on a captain's shelf. Perhaps somebody is wearing it.
+Dizzy asks every traveller to look for it.
+So if you ever meet a pirate who sees you a little too well, you will know why.
+]],
+})
+
+ns:AddStory(LANG, "nesingwary", {
+	category = "tales",
+	title = "The Green Hills of Stranglethorn",
+	text = [[
+Hemet Nesingwary is the greatest hunter in the world, and he will tell you so himself.
+He came down to Stranglethorn with a few friends and a very large rifle, to hunt tigers and panthers and raptors, and to write about it.
+His book was called The Green Hills of Stranglethorn, and it was his masterpiece.
+Then the pages went missing. All of them, scattered across the jungle.
+Nobody knows how. But they keep turning up in the pockets of trolls, and pirates, and of men who went into the trees and did not come out.
+His friend at the camp will pay you for every page you bring back, and he sews the chapters together again.
+The hunters say that the jungle was reading it, and it did not like how it ended.
+]],
+})
+
+ns:AddStory(LANG, "kurzen", {
+	category = "tales",
+	title = "The Colonel in the Jungle",
+	text = [[
+Colonel Kurzen was sent from Stormwind with a company of soldiers to fight the trolls of Stranglethorn.
+He was a good officer, they say. The kind men follow without asking.
+The jungle swallowed them for a long time. When Stormwind heard of them again, the colonel had built a camp of his own, and he took orders from no one.
+His men painted their faces, and learned to move through the trees like the trolls.
+A few of them would not follow him that far. Lieutenant Doren leads them now, from a small rebel camp at the edge of the jungle, and he wants the colonel dead.
+Some say it was a fever. Some say an ogre whispered in his ear.
+Doren says only this. The colonel never stopped giving orders. He only stopped hearing the ones from home.
+]],
+})
+
+ns:AddStory(LANG, "brightwood", {
+	category = "tales",
+	title = "When Duskwood Was Bright",
+	text = [[
+The forest south of Elwynn was not always dark. The old folk still call it by its first name, Brightwood.
+It was a land of farms and sunny glades, and its chief town was called Grand Hamlet.
+Then the wizard Medivh went wrong, in his tower of Karazhan, beyond the eastern hills.
+When he was finally slain, all the darkness that was in him had to go somewhere. It rolled out of the pass like smoke, and settled over the trees.
+The sun never came back. The spiders grew as big as wolves, and the dead stopped staying in the ground.
+After the war, the people came home anyway. They rebuilt Grand Hamlet stone by stone, and gave it an honest name, Darkshire.
+I have always liked those people. They did not pretend. They just lit more lamps.
+]],
+})
+
+ns:AddStory(LANG, "morladim", {
+	category = "tales",
+	title = "The Knight of Raven Hill",
+	text = [[
+Morgan Ladimore was a knight of the Silver Hand, and he went north with Uther to fight the plague.
+When the war was over, he came home to Duskwood, and found his house in ruins.
+In the cemetery at Raven Hill he found the graves of his wife and of two of his children, and grief took his mind.
+He struck at the stones, and at the gravediggers who tried to stop him. When he saw what he had done, he took his own life.
+They buried him in a quiet corner. A week later the grave was empty. Now he walks the woods, and they call him Mor'Ladim.
+He never found a third grave, because there was none. His daughter Sarah had lived, and she stands watch in Darkshire.
+If you ever put him down, take her ring to his grave. It is the only thing that lets him rest.
+]],
+})
+
+ns:AddStory(LANG, "abercrombie", {
+	category = "tales",
+	title = "The Embalmer's Bride",
+	text = [[
+In a hut on the edge of Duskwood lives an old man named Abercrombie, and he will ask for your help in the kindest voice.
+He needs a few things. Some bones, some ichor, a little flesh. He is a gentle soul, he says. He only likes to make things.
+Years ago his wife Eliza died, and he could not bear it. So he turned to the dark arts, and he brought her back.
+She came back hungry. He had to bury her again, and she is still in the grave behind his house. She is not resting.
+After that, for reasons he keeps to himself, he decided that Darkshire needed a visitor.
+With the help of travellers who never asked what it was for, he sewed together a giant, and sent it down the road.
+They called it Stitches. Remember that name, the next time an old man asks you to fetch him a few things.
+]],
+})
+
+ns:AddStory(LANG, "emerald", {
+	category = "tales",
+	title = "The Four at the Great Trees",
+	text = [[
+In Duskwood, in Ashenvale, in Feralas and in the Hinterlands, there is a great tree that seems older than the forest around it.
+Few know where they came from. Long ago, the archdruid who later grew Teldrassil cut branches from the World Tree, and planted them where the ground was sick.
+Beneath each one lies a door into the Emerald Dream.
+Ysera trusted four of her dragons to guard those doors. Ysondre, Lethon, Emeriss and Taerar.
+But something was growing in the Dream, a Nightmare, and it reached them first.
+Now they come out through the trees, one at a time, and they fill the woods with sleep and sickness.
+If you ever come upon a whole camp lying asleep in the grass, friends, do not try to wake them. Run.
+]],
+})
+
+ns:AddStory(LANG, "gordok", {
+	category = "tales",
+	title = "Long Live the King",
+	text = [[
+The ogres of the Gordok live in the ruins of Dire Maul, and their law is very simple. Whoever kills the king is the king.
+This has made for some short reigns.
+Not long ago, a band of travellers fought their way through the courtyards and slew King Gordok. Then they stood there with their swords out, waiting for the guards.
+The guards knelt. A little goblin climbed onto a crate and shouted, long live the king!
+Then the ogres brought tribute. Gold, and drink, and armour that nobody else could lift.
+Since that day, a great many adventurers have been king of the Gordok, some of them for an afternoon.
+So be polite to the ogres of Feralas. You may be one of their kings.
+]],
+})
+
+ns:AddStory(LANG, "felsteed", {
+	category = "tales",
+	title = "The Horses of Desolace",
+	text = [[
+There was once a breed of wild horse on the plains of Desolace, and it was the proudest creature in the land.
+They would let no one ride them. Not the tauren, not the centaurs. Whoever tried got a kick, and a long walk home.
+After the orcs came to our world, a circle of warlocks heard about these horses, and they saw a challenge.
+They did not tame them. They took them, with rituals so cruel that even other warlocks would not watch.
+The horses lived. But their manes turned to fire, their hooves scorch the ground, and their eyes are not their own.
+That is where the warlock's steed comes from. Every one of them was once a horse that said no.
+Look closely the next time one goes by. I am told they still try to throw their riders.
+]],
+})
+
+ns:AddStory(LANG, "redpath", {
+	category = "tales",
+	title = "The Girl Who Waited",
+	text = [[
+In the ruins of Darrowshire, in the plaguelands, a little girl is always playing in her house.
+Her name is Pamela Redpath, and she does not know that she is a ghost.
+Her aunt hid her there when the Scourge came. Her father, Captain Joseph Redpath, went out to hold the square, and he never came back.
+A death knight tore out his soul, and turned him against his own people.
+Pamela only wants her doll, and her father. You can find the doll. It is in three pieces.
+For the rest, you need a bronze dragon who calls herself Chromie, and a little time magic.
+She will send you into that battle as it was, to fight it again and save him this time.
+When the fighting stops, a soldier walks across the square, and a little girl runs into his arms. They are still ghosts. But they are home.
+]],
+})
+
+ns:AddStory(LANG, "moira", {
+	category = "tales",
+	title = "The Princess Who Was Not Rescued",
+	text = [[
+King Magni of Ironforge has one child, a daughter named Moira, and some years ago she vanished.
+Word came that the Dark Irons had taken her, down to the burning city under Blackrock Mountain, to their emperor, Dagran Thaurissan.
+So Magni sent heroes to bring her home. They fought their way through the whole city, and killed the emperor on his throne.
+And Moira screamed at them. She had not been kidnapped. She had married him.
+She would not go home. Her father says that she is under a spell. She says that she has never thought more clearly.
+Most heroes go back and tell the king she was bewitched, because it is easier.
+So before you rescue somebody, friends, ask them.
+]],
+})
+
+ns:AddStory(LANG, "onyxia", {
+	category = "tales",
+	title = "Lady Prestor",
+	text = [[
+When King Varian vanished, his son Anduin was only a boy, and Stormwind needed someone to rule in his place.
+Highlord Bolvar Fordragon took charge, and at his side stood a lovely new noblewoman, Lady Katrana Prestor.
+Everybody adored her, and every one of her ideas sounded right.
+The soldiers were called home from Westfall, and Duskwood, and Redridge. Nobody quite remembered agreeing to it.
+One man was suspicious. Marshal Windsor went looking for the truth, and the Dark Irons threw him in a cell for his trouble.
+When he got free, he marched into the throne room with his proof.
+Lady Prestor laughed, and she was not a woman at all. She was Onyxia, the daughter of Deathwing.
+Windsor did not live through that night. Her lair is in Dustwallow Marsh, if anyone wants to thank her.
+]],
+})

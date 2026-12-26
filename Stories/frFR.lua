@@ -929,3 +929,316 @@ Mais celui qui l'enterra n'avait rien d'un homme, et un tel chagrin pouvait lui 
 Quand vous entendez des sabots, en automne, levez les yeux.
 ]],
 })
+
+-- Des déserts, des jungles, des bois sombres et des maleterres -----------------------
+
+ns:AddStory(LANG, "valstann", {
+	title = "Le fils de l'archidruide",
+	text = [[
+Il y a mille ans, l'archidruide Fandral Forteramure envoya son fils Valstann chercher de l'eau dans les déserts de Silithus.
+Valstann trouva une forteresse à la place, aux murailles plus vieilles que les elfes, et il entra.
+Quelque chose s'éveilla dessous. Des insectes jaillirent du sable, les qiraji et leurs essaims, et la guerre des Sables changeants commença.
+Valstann tint son village aussi longtemps qu'il le put. Puis ils le prirent vivant.
+Ils l'emmenèrent sur le front, là où son père pouvait le voir, et ils le mirent en pièces.
+Les dragons vinrent enfin, et les druides levèrent un grand mur pour enfermer l'essaim. Les dragons donnèrent à Fandral un sceptre, la seule clé de ce mur.
+Il le brisa en morceaux de ses propres mains.
+Aujourd'hui, dit-on, des aventuriers en rassemblent les morceaux. Quelqu'un devrait lui demander son avis.
+]],
+})
+
+ns:AddStory(LANG, "hakkar", {
+	title = "Le dieu du sang",
+	text = [[
+Après la Fracture, les trolls des jungles de Strangleronce mouraient de faim, et ils prièrent pour qu'on les aide.
+Un dieu répondit. Il s'appelait Hakkar l'Écorcheur d'âmes, et il leur donna la force, des victoires, et toutes les terres qu'ils voulaient.
+Il ne demandait que du sang. Puis plus de sang. Puis il demanda qu'on le fasse venir lui-même dans le monde.
+Les Zandalari, les plus anciens des trolls, traversèrent la mer pour l'en empêcher. Ils prirent Zul'Gurub d'assaut et abattirent son avatar.
+Ses derniers prêtres, les Atal'ai, s'enfuirent dans le marais des Chagrins, et lui bâtirent là un nouveau temple.
+La dragonne verte Ysera les entendit chanter, et elle engloutit tout le temple dans le marais.
+Ses dragons le gardent encore, sous l'eau.
+Et les chants ne se sont pas tus.
+]],
+})
+
+ns:AddStory(LANG, "shendralar", {
+	title = "Le prince à court de magie",
+	text = [[
+Les ogres appellent ces ruines de Féralas Hache-Tripes. Les elfes qui les bâtirent appelaient la cité Eldre'Thalas.
+Quand le monde se brisa, son prince, Tortheldrin, l'enveloppa d'un sort, et elle survécut. Mais le Puits d'éternité n'était plus, et leur magie commença à faiblir.
+Alors le prince trouva une autre source. Il invoqua un démon nommé Immol'thar, l'enchaîna derrière des pylônes de cristal, et but sa force.
+Cela marcha. Son peuple redevint puissant, et personne ne demanda d'où venait cette force.
+Mais un démon ne donne pas sans fin, et il n'y en avait pas assez pour tout le monde.
+Alors Tortheldrin fit en sorte qu'il y ait moins de monde. Il assassina son propre peuple, jusqu'à ce que les survivants aient tout ce qu'il leur fallait.
+Les fantômes des autres errent encore dans les cours. Ils sont très polis. Ils l'attendent.
+]],
+})
+
+ns:AddStory(LANG, "uldaman", {
+	title = "La dernière gardienne",
+	text = [[
+Avant les nains et les gnomes, les titans firent les terrestres avec de la pierre, et les mécagnomes avec des rouages.
+Ils travaillaient ensemble dans une grande crypte nommée Uldaman, sous ce qui est aujourd'hui les Terres ingrates.
+Quand le monde se brisa, les terrestres eurent peur, et ils s'y couchèrent pour dormir. Les mécagnomes restèrent éveillés pour veiller sur eux.
+Mais une malédiction était dans leur fabrication, et peu à peu leurs rouages devinrent chair. Un à un, ils devinrent des gnomes, et ils s'en allèrent.
+Une seule resta. Pendant cinq cents ans, elle fit tourner la crypte, seule.
+À la fin, elle était de chair elle aussi, et mourante. De ses dernières forces, elle réveilla les dormeurs.
+Ils sortirent tout mous et barbus, sans se souvenir de ce qu'ils étaient. Ils se nommèrent les nains.
+Personne ne se souvient de son nom. Chaque nain lui doit ses matins.
+]],
+})
+
+ns:AddStory(LANG, "sargeras", {
+	title = "Le défenseur",
+	text = [[
+Avant d'être le seigneur des démons, Sargeras était le champion des titans, et le meilleur d'entre eux.
+Il chassait les démons à travers les étoiles, et comme ils ne pouvaient vraiment mourir, il les enfermait sur un monde-prison nommé Mardum.
+Puis un jour, il trouva un monde où les dieux très anciens avaient atteint le titan qui dormait en son cœur.
+Il le détruisit. Le monde entier, pour être sûr.
+Les autres titans furent horrifiés. Ils lui dirent qu'on aurait pu le sauver.
+Sargeras s'en alla seul, et il y réfléchit très longtemps. Il conclut que le mal, ce n'étaient pas les dieux très anciens. C'était tout.
+Il brisa Mardum, et les démons qu'il avait capturés devinrent son armée. Il l'appela la Légion ardente.
+Méfiez-vous d'un gardien qui en a trop vu, mes amis. Tôt ou tard, il décide de nous garder de nous-mêmes.
+]],
+})
+
+ns:AddStory(LANG, "lichking", {
+	title = "Le chaman dans la glace",
+	text = [[
+Ner'zhul fut jadis un vieux chaman très sage, et tous les clans orcs l'écoutaient.
+Il les mena aux démons, il le regretta, et son apprenti Gul'dan prit sa place.
+Des années plus tard, sur leur monde mourant, il voulut s'enfuir. Il ouvrit tant de portails que le monde se déchira, et il s'échappa par l'un d'eux.
+Le seigneur démon Kil'jaeden l'attendait de l'autre côté.
+Il ne tua pas le vieil orc. Il le fit démonter par ses seigneurs de l'effroi, lentement, jusqu'à ce qu'il ne reste que son esprit.
+Ils versèrent cet esprit dans une armure et une lame runique, et scellèrent le tout dans un bloc de glace.
+Puis ils le jetèrent sur notre monde. Il tomba sur le toit du Norfendre, et l'esprit à l'intérieur se mit à murmurer.
+C'est cela, le Trône de glace, mes amis. Le roi-liche était un vieil homme qui avait peur de mourir.
+]],
+})
+
+ns:AddStory(LANG, "kelthuzad", {
+	title = "L'archimage qui partit vers le nord",
+	text = [[
+Kel'Thuzad était l'un des grands mages de Dalaran, et il s'ennuyait.
+Le conseil interdisait la nécromancie, alors bien sûr, c'est ce qu'il étudia. Puis une voix l'appela depuis le nord, et lui promit tout.
+Il donna sa fortune, et il marcha jusqu'au Norfendre.
+Devant le Trône de glace, il s'agenouilla, et le roi-liche le renvoya chez lui pour prêcher.
+Il fonda le culte des Damnés parmi les pauvres de Lordaeron, et leur distribua la peste avec leur pain.
+Le prince Arthas le tua pour cela. Puis, parce que son nouveau maître le lui demandait, Arthas porta ses os jusqu'au Puits de soleil et le releva.
+Aujourd'hui, il flotte au-dessus des Maleterres, dans une nécropole nommée Naxxramas.
+Je suppose qu'il ne s'ennuie plus.
+]],
+})
+
+ns:AddStory(LANG, "sylvanas", {
+	title = "La générale des forestiers",
+	text = [[
+Quand le Fléau vint pour Quel'Thalas, les hauts-elfes avaient un grand mur de magie, et une femme nommée Sylvanas Coursevent.
+Elle était leur générale des forestiers. Elle combattit Arthas à chaque porte, et lui fit payer chaque pas.
+Quand elle tomba enfin, elle lui demanda une mort propre.
+Il refusa. Il lui arracha l'esprit, et en fit une banshee, pour qu'elle serve celui qui l'avait tuée.
+Un temps, elle le servit. Puis un jour, elle découvrit que son esprit lui appartenait de nouveau, et elle n'en dit rien.
+Elle attendit. Elle le trouva dans une forêt, lui tira une flèche empoisonnée, et faillit bien l'avoir.
+Puis elle rassembla les autres morts qui s'étaient réveillés, et prit les ruines de Lordaeron. Ils se nomment les Réprouvés.
+Elle ne lui a jamais pardonné. Je ne crois pas qu'elle ait jamais pardonné à personne.
+]],
+})
+
+ns:AddStory(LANG, "balnazzar", {
+	title = "Le grand croisé",
+	text = [[
+Après la peste, les paladins qui refusaient d'abandonner se rassemblèrent sous une nouvelle bannière, et elle était écarlate.
+Leur chef était Saidan Dathrohan, un vieux héros de la deuxième guerre.
+Dans les combats de Stratholme, on le perdit un moment. Puis il revint.
+Il fut plus dur après cela. La Croisade devint de plus en plus cruelle, et lui appelait cela la pureté.
+Personne ne demanda ce qui lui était arrivé. Qui douterait d'un héros ?
+Mais il n'était pas revenu. Dans les ruines de Stratholme, un seigneur de l'effroi nommé Balnazzar l'avait tué, et lui avait pris son visage.
+Depuis, la Croisade écarlate combat les morts-vivants avec un démon à sa tête.
+Il est toujours là-bas, dit-on, dans la ville en flammes. Et ses croisés prient chaque matin pour avoir la force de lui obéir.
+]],
+})
+
+ns:AddStory(LANG, "gnomeregan", {
+	title = "Le jour où Gnomeregan tomba",
+	text = [[
+Pendant la troisième guerre, les gnomes envoyèrent à l'Alliance leurs plus belles machines, et presque aucun soldat. Personne ne comprit pourquoi.
+La réponse était sous leurs pieds. Des nains qui creusaient à Uldaman avaient réveillé les troggs, et les troggs avaient creusé tout droit jusqu'à Gnomeregan.
+Les gnomes ne demandèrent pas d'aide. Leurs amis mouraient dans le nord, et ils ne voulaient pas leur retirer une seule épée.
+Alors ils se battirent seuls, pendant des années, et ils perdaient.
+Puis un conseiller nommé Thermojoncteur eut une idée. Inonder la ville basse de poison, et tous les troggs mourraient.
+Certains troggs moururent. Et presque quatre gnomes sur cinq.
+Les autres s'enfuirent à Forgefer. Thermojoncteur resta en bas, et il se dit roi des ruines à présent.
+Méfiez-vous des idées brillantes, mes amis. Surtout de celles qui viennent d'en bas.
+]],
+})
+
+ns:AddStory(LANG, "tidebearer", {
+	title = "La pierre des marées",
+	text = [[
+Il y a longtemps, un guerrier troll qui marchait sur la côte de Strangleronce trouva une pierre bleue dans le sable.
+Il la garda, et bientôt il remarqua que la mer l'écoutait. Il pouvait appeler les vagues, et l'eau se levait et marchait à ses côtés.
+Il le montra à l'empereur de Zul'Gurub, et il reçut une place à la cour, et un titre. Il était le Porteur des marées.
+Il servit de longues années. Mais chaque année, on le voyait un peu moins bien.
+La pierre le prenait, peu à peu, et il n'en dit rien à personne.
+Un matin, il redescendit sur la plage où il l'avait trouvée, et il entra dans la mer.
+Des générations plus tard, la pierre revint sur le rivage, et quelqu'un d'autre la ramassa.
+Alors si vous trouvez un joli caillou sur la plage, demandez-vous pourquoi la mer l'a rendu.
+]],
+})
+
+ns:AddStory(LANG, "bloodsail", {
+	title = "Les pirates les plus pauvres",
+	text = [[
+Les flibustiers de la Voile sanglante sont les pirates les plus redoutés des mers du Sud, et aussi les plus pauvres.
+Cela paraît étrange, jusqu'à ce qu'on sache comment ils travaillent. Ils ne laissent jamais personne en vie, alors il n'y a jamais personne à dévaliser une deuxième fois.
+À Baie-du-Butin, vous pouvez rencontrer un vieux marin nommé Dizzy le Borgne. Il perdit ses yeux dans une bataille, et un sorcier lui en fit un de verre qui voyait.
+Puis la Voile sanglante attaqua les quais. Parmi tout l'or et le rhum, ils emportèrent son œil.
+Que ferait un pirate d'un œil de verre ? Personne ne sait. Peut-être est-il posé sur l'étagère d'un capitaine. Peut-être que quelqu'un le porte.
+Dizzy demande à chaque voyageur de le chercher.
+Alors si un pirate vous voit un peu trop bien, vous saurez pourquoi.
+]],
+})
+
+ns:AddStory(LANG, "nesingwary", {
+	title = "Les vertes collines de Strangleronce",
+	text = [[
+Hemet Nesingwary est le plus grand chasseur du monde, et il vous le dira lui-même.
+Il vint à Strangleronce avec quelques amis et un très gros fusil, pour chasser le tigre, la panthère et le raptor, et pour l'écrire.
+Son livre s'intitulait Les vertes collines de Strangleronce, et c'était son chef-d'œuvre.
+Puis les pages disparurent. Toutes, éparpillées dans la jungle.
+Personne ne sait comment. Mais on en retrouve dans les poches des trolls, des pirates, et de ceux qui sont entrés sous les arbres sans jamais en ressortir.
+Son ami au campement vous paiera pour chaque page rapportée, et il recoud les chapitres.
+Les chasseurs disent que la jungle l'a lu, et qu'elle n'a pas aimé la fin.
+]],
+})
+
+ns:AddStory(LANG, "kurzen", {
+	title = "Le colonel de la jungle",
+	text = [[
+Le colonel Kurzen fut envoyé de Hurlevent avec une compagnie de soldats, pour combattre les trolls de Strangleronce.
+C'était un bon officier, dit-on. Le genre que l'on suit sans poser de questions.
+La jungle les avala longtemps. Quand Hurlevent entendit de nouveau parler d'eux, le colonel avait bâti son propre camp, et il ne recevait d'ordres de personne.
+Ses hommes se peignirent le visage, et apprirent à se glisser entre les arbres comme les trolls.
+Quelques-uns refusèrent de le suivre si loin. Le lieutenant Doren les mène à présent, depuis un petit camp rebelle à l'orée de la jungle, et il veut la mort du colonel.
+Certains parlent d'une fièvre. D'autres disent qu'un ogre lui murmurait à l'oreille.
+Doren dit seulement ceci. Le colonel n'a jamais cessé de donner des ordres. Il a seulement cessé d'entendre ceux qui venaient de chez lui.
+]],
+})
+
+ns:AddStory(LANG, "brightwood", {
+	title = "Quand le Bois de la Pénombre était clair",
+	text = [[
+La forêt au sud d'Elwynn n'a pas toujours été sombre. Les anciens l'appellent encore par son premier nom, le Bois-Clair.
+C'était un pays de fermes et de clairières ensoleillées, et sa ville principale s'appelait le Grand Hameau.
+Puis le sorcier Medivh tourna mal, dans sa tour de Karazhan, au-delà des collines de l'est.
+Quand on le tua enfin, toutes les ténèbres qui étaient en lui durent aller quelque part. Elles roulèrent hors du col comme une fumée, et se posèrent sur les arbres.
+Le soleil ne revint jamais. Les araignées devinrent grosses comme des loups, et les morts cessèrent de rester sous terre.
+Après la guerre, les gens revinrent quand même. Ils rebâtirent le Grand Hameau pierre par pierre, et lui donnèrent un nom honnête, Sombre-Comté.
+J'ai toujours aimé ces gens. Ils ne faisaient pas semblant. Ils allumaient juste plus de lanternes.
+]],
+})
+
+ns:AddStory(LANG, "morladim", {
+	title = "Le chevalier de la Colline-aux-Corbeaux",
+	text = [[
+Morgan Ladimore était un chevalier de la Main d'argent, et il partit vers le nord avec Uther pour combattre la peste.
+Quand la guerre fut finie, il rentra au Bois de la Pénombre, et trouva sa maison en ruine.
+Au cimetière de la Colline-aux-Corbeaux, il trouva les tombes de sa femme et de deux de ses enfants, et le chagrin lui prit la raison.
+Il frappa les pierres, et les fossoyeurs qui voulaient l'arrêter. Quand il vit ce qu'il avait fait, il se donna la mort.
+On l'enterra dans un coin tranquille. Une semaine plus tard, la tombe était vide. Il erre à présent dans les bois, et on l'appelle Mor'Ladim.
+Il n'a jamais trouvé de troisième tombe, parce qu'il n'y en avait pas. Sa fille Sarah avait survécu, et elle monte la garde à Sombre-Comté.
+Si un jour vous l'abattez, portez son anneau à elle sur sa tombe. C'est la seule chose qui le laisse en paix.
+]],
+})
+
+ns:AddStory(LANG, "abercrombie", {
+	title = "La fiancée de l'embaumeur",
+	text = [[
+Dans une cabane à l'orée du Bois de la Pénombre vit un vieil homme nommé Abercrombie, et il vous demandera de l'aide de sa voix la plus douce.
+Il lui faut quelques petites choses. Des os, de l'ichor, un peu de chair. C'est une âme sensible, dit-il. Il aime seulement fabriquer.
+Il y a des années, sa femme Eliza mourut, et il ne put le supporter. Alors il se tourna vers les arts sombres, et il la ramena.
+Elle revint affamée. Il dut l'enterrer de nouveau, et elle est toujours dans la tombe derrière sa maison. Elle ne repose pas.
+Après cela, pour des raisons qu'il garde pour lui, il décida que Sombre-Comté méritait une visite.
+Avec l'aide de voyageurs qui ne demandèrent jamais à quoi cela servait, il cousit un géant, et l'envoya sur la route.
+On l'appela Recousu. Souvenez-vous de ce nom, la prochaine fois qu'un vieil homme vous demandera quelques petites choses.
+]],
+})
+
+ns:AddStory(LANG, "emerald", {
+	title = "Les quatre des grands arbres",
+	text = [[
+Au Bois de la Pénombre, en Orneval, à Féralas et dans les Hinterlands, il y a un grand arbre qui semble plus vieux que la forêt autour.
+Peu de gens savent d'où ils viennent. Il y a longtemps, l'archidruide qui fit plus tard pousser Teldrassil coupa des branches de l'Arbre-Monde, et les planta là où la terre était malade.
+Sous chacun d'eux s'ouvre une porte vers le Rêve d'émeraude.
+Ysera confia la garde de ces portes à quatre de ses dragons. Ysondre, Léthon, Émeriss et Taerar.
+Mais quelque chose poussait dans le Rêve, un Cauchemar, et il les atteignit les premiers.
+À présent, ils sortent par les arbres, un à la fois, et ils emplissent les bois de sommeil et de maladie.
+Si un jour vous trouvez tout un camp endormi dans l'herbe, mes amis, n'essayez pas de les réveiller. Fuyez.
+]],
+})
+
+ns:AddStory(LANG, "gordok", {
+	title = "Vive le roi",
+	text = [[
+Les ogres Gordok vivent dans les ruines de Hache-Tripes, et leur loi est très simple. Qui tue le roi devient le roi.
+Cela a donné quelques règnes très courts.
+Il n'y a pas longtemps, une bande de voyageurs se fraya un chemin à travers les cours et tua le roi Gordok. Puis ils restèrent là, l'épée à la main, à attendre les gardes.
+Les gardes s'agenouillèrent. Un petit gobelin grimpa sur une caisse et cria : vive le roi !
+Puis les ogres apportèrent le tribut. De l'or, à boire, et des armures que personne d'autre n'aurait pu soulever.
+Depuis ce jour, un grand nombre d'aventuriers ont été rois des Gordok, certains pour un après-midi.
+Alors soyez polis avec les ogres de Féralas. Vous êtes peut-être l'un de leurs rois.
+]],
+})
+
+ns:AddStory(LANG, "felsteed", {
+	title = "Les chevaux de Désolace",
+	text = [[
+Il y avait jadis, dans les plaines de Désolace, une race de chevaux sauvages, et c'étaient les créatures les plus fières du pays.
+Ils ne laissaient personne les monter. Ni les taurens, ni les centaures. Ceux qui essayaient y gagnaient un coup de sabot, et une longue marche jusque chez eux.
+Après l'arrivée des orcs dans notre monde, un cercle de démonistes entendit parler de ces chevaux, et y vit un défi.
+Ils ne les domptèrent pas. Ils les prirent, par des rituels si cruels que même d'autres démonistes refusaient de regarder.
+Les chevaux vécurent. Mais leur crinière devint du feu, leurs sabots brûlent le sol, et leurs yeux ne sont plus les leurs.
+Voilà d'où viennent les destriers des démonistes. Chacun d'eux fut un cheval qui avait dit non.
+Regardez bien la prochaine fois qu'il en passe un. On m'a dit qu'ils essaient encore de désarçonner leur cavalier.
+]],
+})
+
+ns:AddStory(LANG, "redpath", {
+	title = "La petite fille qui attendait",
+	text = [[
+Dans les ruines du Comté-de-Darrow, dans les Maleterres, une petite fille joue toujours dans sa maison.
+Elle s'appelle Pamela Redpath, et elle ne sait pas qu'elle est un fantôme.
+Sa tante la cacha là quand le Fléau arriva. Son père, le capitaine Joseph Redpath, sortit tenir la place, et il ne revint jamais.
+Un chevalier de la mort lui arracha l'âme, et le retourna contre son propre peuple.
+Pamela ne veut que sa poupée, et son père. La poupée, vous pouvez la retrouver. Elle est en trois morceaux.
+Pour le reste, il vous faut une dragonne de bronze qui se fait appeler Chromie, et un peu de magie du temps.
+Elle vous enverra dans cette bataille, telle qu'elle fut, pour la livrer à nouveau et le sauver cette fois.
+Quand les combats cessent, un soldat traverse la place, et une petite fille court dans ses bras. Ce sont toujours des fantômes. Mais ils sont chez eux.
+]],
+})
+
+ns:AddStory(LANG, "moira", {
+	title = "La princesse qui ne voulait pas être sauvée",
+	text = [[
+Le roi Magni de Forgefer n'a qu'une enfant, une fille nommée Moira, et il y a quelques années, elle disparut.
+On apprit que les Sombrefer l'avaient emmenée, dans la cité en flammes sous le mont Rochenoire, auprès de leur empereur, Dagran Thaurissan.
+Alors Magni envoya des héros la ramener. Ils traversèrent toute la cité en combattant, et tuèrent l'empereur sur son trône.
+Et Moira hurla contre eux. On ne l'avait pas enlevée. Elle l'avait épousé.
+Elle refusa de rentrer. Son père dit qu'elle est sous l'emprise d'un sort. Elle dit qu'elle n'a jamais eu l'esprit aussi clair.
+La plupart des héros rentrent dire au roi qu'elle était ensorcelée, parce que c'est plus simple.
+Alors avant de sauver quelqu'un, mes amis, demandez-lui.
+]],
+})
+
+ns:AddStory(LANG, "onyxia", {
+	title = "Dame Prestor",
+	text = [[
+Quand le roi Varian disparut, son fils Anduin n'était qu'un enfant, et Hurlevent avait besoin de quelqu'un pour régner à sa place.
+Le généralissime Bolvar Fordragon prit les choses en main, et à ses côtés se tenait une charmante nouvelle venue à la cour, dame Katrana Prestor.
+Tout le monde l'adorait, et chacune de ses idées semblait juste.
+On rappela les soldats de la marche de l'Ouest, du Bois de la Pénombre et des Carmines. Personne ne se souvenait vraiment d'avoir été d'accord.
+Un homme eut des soupçons. Le maréchal Windsor alla chercher la vérité, et les Sombrefer le jetèrent dans une cellule pour sa peine.
+Quand il fut libre, il entra dans la salle du trône avec ses preuves.
+Dame Prestor éclata de rire, et ce n'était pas une femme. C'était Onyxia, la fille d'Aile de mort.
+Windsor ne survécut pas à cette nuit. Son antre est dans le marais d'Âprefange, si quelqu'un veut l'en remercier.
+]],
+})
