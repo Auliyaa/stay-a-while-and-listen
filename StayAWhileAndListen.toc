@@ -1,0 +1,29 @@
+## Interface: 16001
+## Title: Stay a while, and listen
+## Notes: Tell the legends of Warcraft around the campfire.
+## Notes-frFR: Racontez les légendes de Warcraft autour du feu de camp.
+## Version: @project-version@
+## Category: Roleplay
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: StayAWhileAndListenDB
+## AddonCompartmentFunc: StayAWhileAndListen_OnCompartmentClick
+
+Core\Init.lua
+
+# Interface text (follows the game client's language)
+Locales\enUS.lua
+Locales\frFR.lua
+
+# Legends (language chosen in the addon options). English must come first.
+Stories\enUS.lua
+Stories\frFR.lua
+
+Core\Splitter.lua
+Core\Narrator.lua
+Core\Campfire.lua
+Core\Custom.lua
+Core\Editor.lua
+Core\Button.lua
+Core\Minimap.lua
+Core\Options.lua
+Core\Commands.lua
