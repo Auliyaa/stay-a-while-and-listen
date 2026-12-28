@@ -2,7 +2,10 @@
 
 ## 1.1.0
 
-- Eighteen new legends, in English and French, all set before the Burning Crusade
+- Sixty new legends, in English and French, all set before the Burning Crusade (107 in all)
+- The Mograines, the Fordrings and the Scarlet Monastery, from Tirion and Eitrigg to Darion's act of love
+- The Ashbringer, from the orb in the iron chest to the black sword of Naxxramas, and what it does to whoever carries it
+- Luminarian and the Skyborne, with a few hints for one of Forever's secret quests
 
 ## 1.0.0
 

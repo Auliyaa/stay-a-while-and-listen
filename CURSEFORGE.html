@@ -1,0 +1,91 @@
+<!--
+  CurseForge project description for Stay a while, and listen.
+  Paste everything below this comment into the CurseForge description editor, in "code" (HTML) mode.
+  Keep the legend counts in sync with Stories/enUS.lua:
+    grep -c 'ns:AddStory' Stories/enUS.lua
+    grep -o 'category = "[a-z]*"' Stories/enUS.lua | sort | uniq -c
+-->
+<h2>Stay a while, and listen</h2>
+
+<p>Sit by a campfire, click the book, and your character tells a legend of Azeroth to everyone around, in about a minute. Just the time it takes for a buff to come, a group to gather, or a boat to arrive.</p>
+
+<p><strong>107 legends</strong>, in <strong>English</strong> and <strong>French</strong>, all set before the Burning Crusade: the famous ones, the forgotten ones, and a few secrets of World of Warcraft: Forever.</p>
+
+<h3>How it works</h3>
+
+<ol>
+  <li>Come near a campfire: a floating book button appears.</li>
+  <li>Click it to tell a random legend. Your character <em>beckons you to stay a while, and listen.</em></li>
+  <li>The legend is told line by line in <code>/say</code>, spread over 60 seconds. When the button glows, the next line is ready: <strong>press any key or click the world</strong> and it is said.</li>
+</ol>
+
+<p>Playing normally (moving, turning, jumping) is enough to keep the legend going. <strong>The other players don't need the addon.</strong></p>
+
+<p><strong>Why isn't it fully automatic?</strong> Outdoors, the game refuses <code>/say</code> and <code>/me</code> messages from an addon unless they come from a real key press or click. The addon times the lines, and your input releases them. In party chat there is no such rule, so a legend told to your party runs hands-free.</p>
+
+<h3>The legends</h3>
+
+<table>
+  <thead>
+    <tr><th>Category</th><th>Legends</th><th>For example</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Ancient times</td><td>29</td><td>The Sundering, The Hunger of Galakrond, The Elves Who Fled Into the Sky</td></tr>
+    <tr><td>The great wars</td><td>28</td><td>Frostmourne, The Orc in the Tower, An Act of Love</td></tr>
+    <tr><td>Forgotten tales</td><td>47</td><td>The Letter Under the Bridge, The Will of the Ashbringer, The Light Under the Dragon</td></tr>
+    <tr><td>Prophecies</td><td>3</td><td>The Dreamer's Nightmare, The Black Prince, The Shadow Hunter</td></tr>
+  </tbody>
+</table>
+
+<p>New in 1.1.0:</p>
+
+<ul>
+  <li><strong>The Mograines, the Fordrings and the Scarlet Monastery</strong>: Tirion and Eitrigg, Taelan's toy hammer, the inquisitor behind the altar, Whitemane's childhood game, and Darion's act of love.</li>
+  <li><strong>The Ashbringer</strong>: the orb in the iron chest, three days at the Great Anvil, and the black sword of Naxxramas, what it whispers, and what it does to whoever carries it.</li>
+  <li><strong>Luminarian and the Skyborne</strong>: the magesmith of Lathar'Lazal, his twin blades, and a few hints for one of Forever's secret quests. Listen carefully, and bring a torch.</li>
+  <li>Hidden corners of Azeroth: Hemet Nesingwary, Colonel Kurzen, the Bloodsail Buccaneers, Gnomeregan, Moira Bronzebeard, Lady Prestor, and many more.</li>
+</ul>
+
+<p>Right-click the button to choose a legend by category, stop it, hide the button or open the options. Drag it to move it. No legend repeats until all of them have been told.</p>
+
+<h3>Write your own legends</h3>
+
+<p>Open <em>Options &gt; AddOns &gt; Stay a while, and listen &gt; My legends</em>, or type <code>/sawl write</code>. Write or paste a text: the addon splits it into chat lines that fit the chosen length (one minute by default) and shows the result as you type. If the text is too long to be read in that time, it tells you how long it will take.</p>
+
+<p>Your legends come up at random with the others. They are saved with your account's addon settings, and told in the language you wrote them in.</p>
+
+<h3>Options</h3>
+
+<ul>
+  <li>Language of the legends (English or French), whatever the language of your game</li>
+  <li>Tell them in <code>/say</code> or to your party</li>
+  <li>Length, from 45 to 120 seconds</li>
+  <li>Continue on any input, or only on the button</li>
+  <li>A golden glow and a soft page-turning sound (optional) when the next line is ready</li>
+  <li>Show the button near campfires only, or everywhere, and a minimap button that can be removed</li>
+</ul>
+
+<h3>Commands</h3>
+
+<table>
+  <tbody>
+    <tr><td><code>/sawl random</code></td><td>tell a random legend, yours included</td></tr>
+    <tr><td><code>/sawl test [id]</code></td><td>tell the legend with this id, even without a campfire</td></tr>
+    <tr><td><code>/sawl preview [id]</code></td><td>the same, but only you can see it</td></tr>
+    <tr><td><code>/sawl stop</code></td><td>stop the legend</td></tr>
+    <tr><td><code>/sawl list</code></td><td>list the legends and their ids</td></tr>
+    <tr><td><code>/sawl write</code></td><td>write your own legends</td></tr>
+    <tr><td><code>/sawl minimap</code></td><td>show or remove the minimap button</td></tr>
+    <tr><td><code>/sawl button</code></td><td>show the button everywhere, or only near campfires</td></tr>
+    <tr><td><code>/sawl reset</code></td><td>put the button back in its place</td></tr>
+    <tr><td><code>/sawl options</code></td><td>open the options</td></tr>
+  </tbody>
+</table>
+
+<h3>En français</h3>
+
+<p>Asseyez-vous près d'un feu de camp, cliquez sur le livre, et votre personnage raconte une légende d'Azeroth à tous ceux qui l'entourent, en une minute environ. Les <strong>107 légendes</strong> existent en français, et la langue se choisit dans les options, quelle que soit celle du jeu. Les autres joueurs n'ont pas besoin de l'addon.</p>
+
+<hr>
+
+<p><em>Warcraft and its characters belong to Blizzard Entertainment. This is a fan project, not affiliated with Blizzard. Code and texts under the MIT license.</em></p>
