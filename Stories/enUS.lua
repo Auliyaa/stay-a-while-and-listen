@@ -1334,3 +1334,280 @@ Lady Prestor laughed, and she was not a woman at all. She was Onyxia, the daught
 Windsor did not live through that night. Her lair is in Dustwallow Marsh, if anyone wants to thank her.
 ]],
 })
+
+-- The Mograines, the Fordrings and the Scarlet Monastery ------------------------------
+
+ns:AddStory(LANG, "eitrigg", {
+	category = "wars",
+	title = "The Orc in the Tower",
+	text = [[
+Long before the plague, Tirion Fordring was lord of Hearthglen, and one day he tracked an old orc to a ruined tower in the woods.
+They fought. The tower fell in on Tirion, and the orc, whose name was Eitrigg, dug him out.
+Tirion could not kill a man who had saved his life. So he told his lords that the orc had been dealt with.
+His own apprentice told the truth. Soldiers hunted Eitrigg down, and Tirion drew his sword on them.
+They tried him in Stratholme. He would not say what they wanted to hear, and Uther himself cast him out of the Silver Hand.
+Then Tirion rode back, broke Eitrigg out, and healed his wounds with the Light they said he had lost.
+Today Eitrigg stands beside the warchief in Orgrimmar. The two old enemies call each other brother.
+]],
+})
+
+ns:AddStory(LANG, "taelan", {
+	category = "tales",
+	title = "In Dreams",
+	text = [[
+After Tirion Fordring was cast out, his wife told their little boy, Taelan, that his father was dead.
+She took him to an empty grave, and the boy buried his toy hammer there.
+Tirion lived on as a hermit by a river in the plaguelands, and watched his son grow up from far away.
+Taelan became a knight. Then the plague came, and he joined the Scarlet Crusade, and rose high in it.
+So Tirion asked travellers for help. They brought back the toy hammer, and an old family painting, and carried it all into Hearthglen in disguise.
+Taelan opened the box, and he remembered. He agreed to leave the Crusade, and to meet his father on the road.
+His own confessor, Isillien, was waiting there, and cut him down before his father's eyes.
+Tirion killed Isillien. Then he knelt by his son, and swore to build the Silver Hand again.
+]],
+})
+
+ns:AddStory(LANG, "fairbanks", {
+	category = "tales",
+	title = "The Inquisitor Behind the Altar",
+	text = [[
+When Renault Mograine led his father into the trap at Stratholme, they were not alone. High Inquisitor Fairbanks rode with them.
+Fairbanks fell first, and the dead piled up on top of him. He lay there, under the bodies, and he heard everything.
+He heard the Ashbringer fall, and the son pick it up, and the father's last words.
+Then he crawled out, and told the truth to anyone who would listen. Those who believed him left, and they founded the Argent Dawn.
+The others called it blasphemy. They executed him, and threw his body into a hidden room behind the altar of their cathedral.
+He is still there. Pull the right torch, and the wall opens, and he sits up.
+Some truths are not burned, friends. They are only hidden behind the altar.
+]],
+})
+
+ns:AddStory(LANG, "renault", {
+	category = "tales",
+	title = "Forgiven",
+	text = [[
+Renault Mograine was the son who stabbed the Ashbringer in the back, and the Crusade rewarded him with the Scarlet Monastery.
+He commanded it from the cathedral. He prayed there every day, and they say he did not sleep well.
+Then one day someone walked into his chapel, carrying his father's sword. It had turned black, and it was whispering.
+Renault drew his blade. And the sword opened, and his father stepped out of it, in the armour of the dead.
+Renault fell to his knees, and he begged his father to forgive him.
+The ghost told him that he was forgiven.
+Then it struck off his head.
+The monks say that is the difference between forgiveness and mercy. I have never been sure which one he was asking for.
+]],
+})
+
+ns:AddStory(LANG, "whitemane", {
+	category = "tales",
+	title = "Arise, My Champion",
+	text = [[
+In Southshore, long before the plague, three children used to play at war. A girl named Sally, a boy named Renault, and a little one they called Jimmy.
+Sally was always the queen, and Renault was always her champion. When he fell down dead in the game, she would shout, arise, my champion! And he would get up again.
+Then the plague took Sally's family. They rose again as Scourge, and she was the one who had to put them down.
+All three of them joined the Scarlet Crusade. Sally became High Inquisitor Whitemane, Renault the Scarlet Commander, and Jimmy Interrogator Vishas.
+They still play the same game, in the cathedral of the Scarlet Monastery.
+When the Commander falls, she kneels beside him, and he gets up again. Unless, they say, his father is there.
+]],
+})
+
+ns:AddStory(LANG, "vishas", {
+	category = "tales",
+	title = "The Interrogator's Gift",
+	text = [[
+Interrogator Vishas works in the Chamber of Atonement, under the Scarlet Monastery, and he loves his work.
+His favourite guests are the Forsaken. They do not die easily, so he can take his time.
+One of them was a man named Vorrel Sengutz. Vishas kept him for weeks, and asked him the same questions every night.
+When he was done, he took the wedding ring from Vorrel's finger, and sent it home to his own wife.
+Her name is Nancy. She lives in a cottage by Lordamere Lake, with an old man they call Grandpa Vishas, and she is very proud of her ring.
+Vorrel asks travellers to fetch it back. He does not say how polite they need to be.
+Some husbands bring home flowers, friends. Be careful whom you marry.
+]],
+})
+
+ns:AddStory(LANG, "lightswrath", {
+	category = "tales",
+	title = "Light's Wrath",
+	text = [[
+At Hearthglen, ten priests of the Crusade once gathered to make a weapon. They meant to bind a dark jewel to a staff, and fill it with holy light.
+Someone disturbed the ritual. They never learned that it was a demon, wearing a crusader's face.
+A storm of holy fire tore through the room, and all ten of them died. The staff survived, and it has never been steady since.
+They called it Light's Wrath. At Tyr's Hand it killed the man who held it, and burned a whole village square.
+Then it came to the Scarlet Monastery, to an inquisitor named Halbin, who used it to question the Forsaken.
+One night, in the middle of his work, his grip slipped.
+They say he took days to die, and that his screams filled the monastery.
+Holy or not, fire does not care whose hand it is in.
+]],
+})
+
+ns:AddStory(LANG, "zabra", {
+	category = "tales",
+	title = "The Troll in the Library",
+	text = [[
+Before it was scarlet, the monastery in Tirisfal was a church of the Light, where young paladins came to pray. Alexandros Mograine trained there as a boy.
+After the plague, the last knights of the Silver Hand came back to use it as a fortress. Someone was already inside.
+It was a jungle troll named Zabra Hexx, who had learned the Light from the monastery's books.
+Brigitte Abbendis wanted the troll dead. A troll who prayed? Impossible.
+Alexandros did not argue with her. He asked the Light instead, and the Light answered, and the troll lived.
+Years later, when Alexandros had fallen, it was Zabra Hexx who told his son where to find him.
+A library never knows who will read it, friends. Sometimes it gets better readers than it deserves.
+]],
+})
+
+ns:AddStory(LANG, "darion", {
+	category = "wars",
+	title = "An Act of Love",
+	text = [[
+Darion was the younger son of Alexandros Mograine, the one who did not betray him.
+When his father fell, Darion learned that he was not at rest. He served the Scourge, in a fortress floating above a burning city.
+So Darion went into Naxxramas with a handful of volunteers. He alone came out, and he carried his father's sword.
+The blade was black now. His father's soul was trapped inside it, and nearly gone.
+Tirion Fordring told him that only an act of love stronger than the act of treachery could set it free.
+At Light's Hope Chapel, with the Scourge all around, Darion understood. He said, I love you, dad, and drove the sword into his own heart.
+A thousand dead champions rose from under the chapel in pillars of light, and the hills were clean.
+Kel'Thuzad raised Darion anyway, and asked him whom he loved now. Darion said, no one.
+]],
+})
+
+-- The Ashbringer -------------------------------------------------------------------
+
+ns:AddStory(LANG, "ironchest", {
+	category = "wars",
+	title = "The Orb in the Iron Chest",
+	text = [[
+At the siege of Blackrock Spire, young Tirion Fordring cut down an ogre that was about to crush his friend Alexandros Mograine. He never let him forget it.
+That same day, Alexandros found a dying orc warlock, clutching an orb of pure shadow.
+He seized it, and called the Light into it to destroy it. The orb drank the Light, and it ruined his hand.
+A dwarf priest told him that nothing in the world could heal that hand.
+Alexandros took the orb home anyway. He locked it in an iron chest, and told his two little boys never to touch it.
+Years later his friends purified it, and the moment it shone, his hand was whole again.
+It became the heart of the Ashbringer. I have always wondered what it heard in that chest, all those years, while two brothers argued outside.
+]],
+})
+
+ns:AddStory(LANG, "greatanvil", {
+	category = "wars",
+	title = "Three Days at the Great Anvil",
+	text = [[
+When Alexandros Mograine brought his crystal to Ironforge, King Magni was in mourning. His brother Muradin had died in the north, they told him, beside Prince Arthas.
+Magni would hear no doubts. He took the crystal to the Great Anvil, worked three days without rest, and hammered all of his rage into the blade.
+When he came out, a messenger was waiting. Prince Arthas had come home and murdered his father, the king. Lordaeron was falling.
+Alexandros rode north at once. At Hearthglen he found his sons alive, and the Scourge at the gates.
+He drew the new sword for the first time, and the dead fell to ashes before it. That is how it got its name.
+Some say the brother Magni wept for is not dead at all. The dwarves do not like to talk about it.
+]],
+})
+
+ns:AddStory(LANG, "corrupted", {
+	category = "tales",
+	title = "The Will of the Ashbringer",
+	text = [[
+In the floating fortress of Naxxramas, the dead Highlord Mograine carries a black sword, and now and then a hero takes it from him.
+Then a strange thing happens. The sword begins to decide things.
+Ride past Hearthglen with it on your back, and the scarlet guards lower their spears. They think you are one of them.
+Ride to Light's Hope, and your old friends of the Argent Dawn draw steel on you. Even your face looks a little darker in the water.
+That is the will of the Ashbringer. It does not care what you believe. It remembers whom it served last.
+Walk into the Scarlet cathedral with it, and the crusaders kneel, and their commander comes down the aisle to welcome you home.
+He should have stayed where he was.
+]],
+})
+
+ns:AddStory(LANG, "whispers", {
+	category = "tales",
+	title = "What the Black Sword Says",
+	text = [[
+Those who have carried the black sword out of Naxxramas say that it talks, but only to the one who holds it.
+It speaks slowly, one word at a time, like a man who has forgotten how.
+It says that it was pure once. That it fought for righteousness, and that it was once called Ashbringer.
+It says that it was betrayed by its order, and destroyed by Kel'Thuzad, and made to serve. It says that its son watched it die.
+It names the demon Balnazzar, and says the Scarlet Crusade is pure no longer, and that the boy never knew the truth.
+And sometimes it says one more thing. Kill them all.
+Those who heard it say there were two voices that time. One of them was very cold, and it came from the north.
+]],
+})
+
+ns:AddStory(LANG, "whatbringer", {
+	category = "tales",
+	title = "The What-Bringer",
+	text = [[
+In every tavern of Azeroth there is one rumour that never dies. The true Ashbringer, they say, is hidden somewhere, waiting for a worthy hand.
+Ask the old caretaker at Light's Hope, and he will squint at you. The what-bringer? Never heard of it. Stop bothering me!
+The hidden elves of Dire Maul love that tale more than any other, and they keep asking whether their prince has told it yet.
+Some swear that the very last page of Nat Pagle's fishing guide tells where the sword lies.
+Hundreds have searched the lakes and the libraries since.
+But old Eligor Dawnbringer only shakes his head. The Ashbringer is dead, he says, and there will never be another like him.
+He means the man, friends, not the sword. Nobody ever listens to that part.
+]],
+})
+
+-- Luminarian, the Skyborne and the twin blades ---------------------------------------
+
+ns:AddStory(LANG, "luminarian", {
+	category = "ancient",
+	title = "The Magesmith of Lathar'Lazal",
+	text = [[
+Before the world broke, the finest blades of the Highborne came from one forge, in a city by the sea called Lathar'Lazal. Its ruins lie at the bottom of Blackfathom Deeps.
+The smith was named Luminarian. He did not just hammer steel. He sang magic into it, and hid his mark in everything he made.
+Queen Azshara's own guard carried his swords. Quel'Serrar, the dragonslayer's blade, came from his anvil too.
+But the work he loved best was a pair of twins. A hilt called Eluvi'tor, and a blade called Eluvi'ana, made to become one sword.
+When the world broke, Luminarian survived, and lived on in Eldre'Thalas. When that city turned on its own people, he fled again, with the rebels.
+Somewhere on the road, the twins were lost.
+A sword does not forget its smith, friends. Somewhere, those two are still waiting to be one.
+]],
+})
+
+ns:AddStory(LANG, "skyborne", {
+	category = "ancient",
+	title = "The Elves Who Fled Into the Sky",
+	text = [[
+After the Sundering, the prince of Eldre'Thalas fed his people on a chained demon. Not every family agreed. They said it would bring the Legion back.
+The quarrel festered for years, until one night the prince sent his killers to every door that had said no. The elves still call it the Night of Blood.
+A few families escaped, and ran west, with the prince's hunters close behind.
+On the way they met the spirits of the wind, and made a pact with them.
+The elementals lifted the island where the exiles hid, and carried it up into the sky, where no hunter could follow.
+They have lived up there ever since. They call themselves the Skyborne.
+But lately the winds have gone quiet, and the old magic that holds their islands up is fading.
+So the Skyborne are coming down to meet us, friends. Let us be better hosts than their prince was.
+]],
+})
+
+ns:AddStory(LANG, "ancienthilt", {
+	category = "tales",
+	title = "The Light Under the Dragon",
+	text = [[
+High above the clouds, at the northern end of Zephras Isle, lie the ruins of Ban'aethal, the darkest place the Skyborne know.
+A great dragon of the north wind sleeps there. His name is Altairus, and no hero of Azeroth would survive his breath for long.
+Something lies in the shadows around him, but no ordinary light will find it.
+The night watchmen of Duskwood carry torches that have known darker woods than this. Bring one with you, friends.
+Hold it high, and walk as close to the sleeping dragon as you dare.
+If the light finds it, you will see an old hilt, made by a master's hand, with no blade.
+Take it to Ealaane Nimbuswalker, in the south of the island. She knows old swords.
+And keep your eyes open on the way. Somewhere on that island, a blade has been waiting ten thousand years for its hilt.
+]],
+})
+
+ns:AddStory(LANG, "flamesofair", {
+	category = "tales",
+	title = "Flames Born of Air",
+	text = [[
+Those who found the twin blades of Luminarian soon learned that a hilt and a blade do not make a sword.
+The road runs across half of Kalimdor. A fouled water globe from Darkshore, a traitor's tome, a moonstar, a grain from the abyss, and the tears of ghosts who cannot forgive themselves.
+At the end of it, the prince of Eldre'Thalas recites the smith's last riddle. The blade must be cast into flames born of air, and only the pure of heart may wield it.
+So the heroes went back to the dragon of the north wind, planted the hilt, and survived until he breathed.
+Farewell, disciple of the magesmith, he said, and flew away. The sword lay there, whole. And still it would not wake.
+The riddle spoke of a pair, you see. Not the two halves, but their brother, Quel'Serrar.
+Bring a friend who carries it out of Onyxia's lair, and watch the dawn wake.
+]],
+})
+
+ns:AddStory(LANG, "heirloom", {
+	category = "tales",
+	title = "With My Eternal Love",
+	text = [[
+Early in their journey, every young Skyborne is given an old ring, the Ancient Heirloom. It has no power that anyone can see.
+Inside it, very small, someone engraved a few words. With my eternal love, K.G.
+Nobody knows who K.G. was. It was not Luminarian, though the ring came from his forge.
+But wear it near something else he made, and it wakes, and whatever was hidden nearby comes to light.
+That is how his twin blades were found, ring by ring, across half the world.
+Those who woke the blades came home with a little wisp at their side. Sometimes it stops, in places that mean nothing to anyone, and it flickers.
+Nobody knows why. Some say it is waiting for spring.
+I say someone loved someone very much, friends, and has not finished saying so.
+]],
+})

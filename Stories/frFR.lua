@@ -1242,3 +1242,261 @@ Dame Prestor éclata de rire, et ce n'était pas une femme. C'était Onyxia, la 
 Windsor ne survécut pas à cette nuit. Son antre est dans le marais d'Âprefange, si quelqu'un veut l'en remercier.
 ]],
 })
+
+-- Les Mograine, les Fordring et le Monastère écarlate --------------------------------
+
+ns:AddStory(LANG, "eitrigg", {
+	title = "L'orc de la tour",
+	text = [[
+Bien avant la peste, Tirion Fordring était seigneur d'Âtreval, et un jour il suivit un vieil orc jusqu'à une tour en ruine, dans les bois.
+Ils se battirent. La tour s'effondra sur Tirion, et l'orc, qui s'appelait Eitrigg, le dégagea.
+Tirion ne pouvait pas tuer celui qui lui avait sauvé la vie. Alors il dit à ses seigneurs qu'on s'était occupé de l'orc.
+Son propre apprenti dit la vérité. Des soldats traquèrent Eitrigg, et Tirion tira l'épée contre eux.
+On le jugea à Stratholme. Il refusa de dire ce qu'on voulait entendre, et Uther en personne le chassa de la Main d'argent.
+Alors Tirion revint, fit évader Eitrigg, et soigna ses blessures avec la Lumière qu'on disait qu'il avait perdue.
+Aujourd'hui, Eitrigg se tient aux côtés du chef de guerre, à Orgrimmar. Les deux vieux ennemis s'appellent frères.
+]],
+})
+
+ns:AddStory(LANG, "taelan", {
+	title = "En rêve",
+	text = [[
+Quand Tirion Fordring fut chassé, sa femme dit à leur petit garçon, Taelan, que son père était mort.
+Elle l'emmena devant une tombe vide, et l'enfant y enterra son marteau de bois.
+Tirion vécut en ermite au bord d'une rivière des Maleterres, et regarda son fils grandir de loin.
+Taelan devint chevalier. Puis la peste vint, il rejoignit la Croisade écarlate, et y monta très haut.
+Alors Tirion demanda de l'aide à des voyageurs. Ils rapportèrent le petit marteau, et un vieux tableau de famille, et portèrent le tout à Âtreval, déguisés.
+Taelan ouvrit la boîte, et il se souvint. Il accepta de quitter la Croisade, et de retrouver son père sur la route.
+Son propre confesseur, Isillien, l'y attendait, et l'abattit sous les yeux de son père.
+Tirion tua Isillien. Puis il s'agenouilla près de son fils, et jura de refonder la Main d'argent.
+]],
+})
+
+ns:AddStory(LANG, "fairbanks", {
+	title = "L'inquisiteur derrière l'autel",
+	text = [[
+Quand Renault Mograine attira son père dans le piège de Stratholme, ils n'étaient pas seuls. Le grand inquisiteur Fairbanks chevauchait avec eux.
+Fairbanks tomba le premier, et les morts s'entassèrent sur lui. Il resta là, sous les corps, et il entendit tout.
+Il entendit Porte-cendres tomber, le fils la ramasser, et les derniers mots du père.
+Puis il sortit en rampant, et dit la vérité à qui voulait l'entendre. Ceux qui le crurent partirent, et fondèrent l'Aube d'argent.
+Les autres parlèrent de blasphème. Ils l'exécutèrent, et jetèrent son corps dans une salle cachée, derrière l'autel de leur cathédrale.
+Il y est encore. Tirez la bonne torche, le mur s'ouvre, et il se redresse.
+Certaines vérités ne brûlent pas, mes amis. On les cache seulement derrière l'autel.
+]],
+})
+
+ns:AddStory(LANG, "renault", {
+	title = "Pardonné",
+	text = [[
+Renault Mograine était le fils qui avait poignardé Porte-cendres dans le dos, et la Croisade l'en récompensa avec le Monastère écarlate.
+Il le commandait depuis la cathédrale. Il y priait chaque jour, et l'on dit qu'il dormait mal.
+Puis un jour, quelqu'un entra dans sa chapelle avec l'épée de son père. Elle était devenue noire, et elle murmurait.
+Renault tira sa lame. Alors l'épée s'ouvrit, et son père en sortit, dans l'armure des morts.
+Renault tomba à genoux, et supplia son père de lui pardonner.
+Le fantôme lui dit qu'il était pardonné.
+Puis il lui trancha la tête.
+Les moines disent que c'est toute la différence entre le pardon et la pitié. Je n'ai jamais su lequel des deux il demandait.
+]],
+})
+
+ns:AddStory(LANG, "whitemane", {
+	title = "Relève-toi, mon champion",
+	text = [[
+À Austrivage, bien avant la peste, trois enfants jouaient à la guerre. Une fille nommée Sally, un garçon nommé Renault, et un petit qu'on appelait Jimmy.
+Sally était toujours la reine, et Renault toujours son champion. Quand il tombait mort dans le jeu, elle criait : relève-toi, mon champion ! Et il se relevait.
+Puis la peste emporta la famille de Sally. Ils revinrent dans le Fléau, et ce fut à elle de les abattre.
+Tous trois rejoignirent la Croisade écarlate. Sally devint la grande inquisitrice Blanchetête, Renault le commandant écarlate, et Jimmy l'interrogateur Vishas.
+Ils jouent toujours au même jeu, dans la cathédrale du Monastère écarlate.
+Quand le commandant tombe, elle s'agenouille près de lui, et il se relève. Sauf, dit-on, quand son père est là.
+]],
+})
+
+ns:AddStory(LANG, "vishas", {
+	title = "Le cadeau de l'interrogateur",
+	text = [[
+L'interrogateur Vishas travaille dans la chambre d'Expiation, sous le Monastère écarlate, et il aime son travail.
+Ses invités préférés sont les Réprouvés. Ils ne meurent pas facilement, alors il peut prendre son temps.
+L'un d'eux s'appelait Vorrel Sengutz. Vishas le garda des semaines, et lui posa les mêmes questions chaque nuit.
+Quand il en eut fini, il lui ôta son alliance du doigt, et l'envoya chez lui, à sa propre femme.
+Elle s'appelle Nancy. Elle vit dans une maisonnette au bord du lac Lordamere, avec un vieil homme qu'on appelle grand-père Vishas, et elle est très fière de sa bague.
+Vorrel demande aux voyageurs d'aller la reprendre. Il ne dit pas s'il faut être poli.
+Certains maris rapportent des fleurs, mes amis. Choisissez bien qui vous épousez.
+]],
+})
+
+ns:AddStory(LANG, "lightswrath", {
+	title = "Le Courroux de la Lumière",
+	text = [[
+À Âtreval, dix prêtres de la Croisade se réunirent un jour pour forger une arme. Ils voulaient lier une gemme noire à un bâton, et l'emplir de lumière sacrée.
+Quelqu'un troubla le rituel. Ils ne surent jamais que c'était un démon, sous le visage d'un croisé.
+Une tempête de feu sacré balaya la salle, et tous les dix périrent. Le bâton survécut, et il n'a jamais été stable depuis.
+On l'appela le Courroux de la Lumière. À la Main de Tyr, il tua l'homme qui le tenait, et brûla toute une place de village.
+Puis il arriva au Monastère écarlate, chez un inquisiteur nommé Halbin, qui s'en servait pour interroger les Réprouvés.
+Une nuit, en plein travail, sa main glissa.
+On dit qu'il mit des jours à mourir, et que ses cris emplirent le monastère.
+Sacré ou non, le feu se moque de la main qui le tient.
+]],
+})
+
+ns:AddStory(LANG, "zabra", {
+	title = "Le troll de la bibliothèque",
+	text = [[
+Avant d'être écarlate, le monastère de Tirisfal était une église de la Lumière, où les jeunes paladins venaient prier. Alexandros Mograine y fut formé, enfant.
+Après la peste, les derniers chevaliers de la Main d'argent revinrent en faire une forteresse. Quelqu'un était déjà là.
+C'était un troll des jungles nommé Zabra Hexx, qui avait appris la Lumière dans les livres du monastère.
+Brigitte Abbendis voulait la mort du troll. Un troll qui prie ? Impossible.
+Alexandros ne discuta pas avec elle. Il interrogea plutôt la Lumière, la Lumière répondit, et le troll vécut.
+Des années plus tard, quand Alexandros fut tombé, c'est Zabra Hexx qui dit à son fils où le trouver.
+Une bibliothèque ne sait jamais qui la lira, mes amis. Parfois, elle a de meilleurs lecteurs qu'elle n'en mérite.
+]],
+})
+
+ns:AddStory(LANG, "darion", {
+	title = "Un acte d'amour",
+	text = [[
+Darion était le fils cadet d'Alexandros Mograine, celui qui ne l'avait pas trahi.
+Quand son père tomba, Darion apprit qu'il ne reposait pas. Il servait le Fléau, dans une forteresse qui flotte au-dessus d'une ville en flammes.
+Alors Darion entra dans Naxxramas avec une poignée de volontaires. Lui seul en ressortit, et il portait l'épée de son père.
+La lame était noire à présent. L'âme de son père y était prisonnière, et presque éteinte.
+Tirion Fordring lui dit que seul un acte d'amour plus fort que l'acte de trahison pourrait la libérer.
+À la chapelle de l'Espoir de la Lumière, cerné par le Fléau, Darion comprit. Il dit : je t'aime, papa, et il se planta l'épée dans le cœur.
+Mille champions morts jaillirent de sous la chapelle en colonnes de lumière, et les collines furent purifiées.
+Kel'Thuzad releva quand même Darion, et lui demanda qui il aimait à présent. Darion répondit : personne.
+]],
+})
+
+-- Porte-cendres ----------------------------------------------------------------------
+
+ns:AddStory(LANG, "ironchest", {
+	title = "L'orbe dans le coffre de fer",
+	text = [[
+Au siège du pic Rochenoire, le jeune Tirion Fordring abattit un ogre qui allait écraser son ami Alexandros Mograine. Il ne le laissa jamais l'oublier.
+Ce même jour, Alexandros trouva un démoniste orc mourant, qui serrait un orbe d'ombre pure.
+Il s'en saisit, et y appela la Lumière pour le détruire. L'orbe but la Lumière, et lui ravagea la main.
+Un prêtre nain lui dit que rien au monde ne pourrait guérir cette main.
+Alexandros rapporta l'orbe chez lui quand même. Il l'enferma dans un coffre de fer, et défendit à ses deux petits garçons d'y toucher.
+Des années plus tard, ses amis le purifièrent, et dès qu'il brilla, sa main redevint entière.
+Il devint le cœur de Porte-cendres. Je me suis toujours demandé ce qu'il avait entendu dans ce coffre, toutes ces années, pendant que deux frères se disputaient dehors.
+]],
+})
+
+ns:AddStory(LANG, "greatanvil", {
+	title = "Trois jours sur la Grande enclume",
+	text = [[
+Quand Alexandros Mograine apporta son cristal à Forgefer, le roi Magni était en deuil. Son frère Muradin était mort dans le nord, lui avait-on dit, aux côtés du prince Arthas.
+Magni ne voulut entendre aucun doute. Il porta le cristal sur la Grande enclume, travailla trois jours sans repos, et martela toute sa rage dans la lame.
+Quand il sortit, un messager l'attendait. Le prince Arthas était rentré et avait assassiné son père, le roi. Lordaeron tombait.
+Alexandros partit aussitôt vers le nord. À Âtreval, il trouva ses fils vivants, et le Fléau aux portes.
+Il tira la nouvelle épée pour la première fois, et les morts tombèrent en cendres devant elle. Voilà d'où lui vient son nom.
+Certains disent que le frère que Magni pleurait n'est pas mort du tout. Les nains n'aiment pas en parler.
+]],
+})
+
+ns:AddStory(LANG, "corrupted", {
+	title = "La volonté de Porte-cendres",
+	text = [[
+Dans la forteresse flottante de Naxxramas, le défunt généralissime Mograine porte une épée noire, et de temps en temps, un héros la lui prend.
+Alors il se passe une chose étrange. L'épée commence à décider.
+Passez devant Âtreval avec elle dans le dos, et les gardes écarlates baissent leurs lances. Ils vous croient des leurs.
+Allez à l'Espoir de la Lumière, et vos vieux amis de l'Aube d'argent tirent l'épée contre vous. Même votre visage paraît un peu plus sombre dans l'eau.
+C'est la volonté de Porte-cendres. Elle se moque de ce que vous croyez. Elle se souvient de qui elle a servi en dernier.
+Entrez avec elle dans la cathédrale écarlate, et les croisés s'agenouillent, et leur commandant descend l'allée pour vous souhaiter la bienvenue.
+Il aurait mieux fait de rester à sa place.
+]],
+})
+
+ns:AddStory(LANG, "whispers", {
+	title = "Ce que dit l'épée noire",
+	text = [[
+Ceux qui ont rapporté l'épée noire de Naxxramas disent qu'elle parle, mais seulement à celui qui la tient.
+Elle parle lentement, un mot à la fois, comme un homme qui aurait oublié comment on fait.
+Elle dit qu'elle fut pure, jadis. Qu'elle s'est battue pour la justice, et qu'on l'appelait autrefois Porte-cendres.
+Elle dit qu'elle fut trahie par son ordre, détruite par Kel'Thuzad, et forcée à servir. Elle dit que son fils l'a regardée mourir.
+Elle nomme le démon Balnazzar, dit que la Croisade écarlate n'est plus pure, et que le garçon n'a jamais su la vérité.
+Et parfois, elle dit encore une chose. Tuez-les tous.
+Ceux qui l'ont entendue disent qu'il y avait deux voix, cette fois-là. L'une d'elles était très froide, et elle venait du nord.
+]],
+})
+
+ns:AddStory(LANG, "whatbringer", {
+	title = "Le porte-quoi ?",
+	text = [[
+Dans chaque taverne d'Azeroth court une rumeur qui ne meurt jamais. Le vrai Porte-cendres, dit-on, est caché quelque part, et attend une main digne de lui.
+Demandez au vieux gardien de l'Espoir de la Lumière, et il plissera les yeux. Le porte-quoi ? Jamais entendu parler. Laissez-moi tranquille !
+Les elfes cachés de Hache-Tripes aiment cette histoire plus que toute autre, et ils demandent sans cesse si leur prince l'a déjà racontée.
+Certains jurent que la toute dernière page du guide de pêche de Nat Pagle dit où repose l'épée.
+Des centaines de gens ont fouillé depuis les lacs et les bibliothèques.
+Mais le vieil Eligor Aubeclair se contente de secouer la tête. Porte-cendres est mort, dit-il, et il n'y en aura jamais d'autre comme lui.
+Il parle de l'homme, mes amis, pas de l'épée. Personne n'écoute jamais ce passage-là.
+]],
+})
+
+-- Luminarian, les Éolides et les lames jumelles --------------------------------------
+
+ns:AddStory(LANG, "luminarian", {
+	title = "Le fèvre-mage de Lathar'Lazal",
+	text = [[
+Avant que le monde ne se brise, les plus belles lames des Bien-nés sortaient d'une seule forge, dans une cité au bord de la mer nommée Lathar'Lazal. Ses ruines dorment dans les profondeurs de Brassenoire.
+Le forgeron s'appelait Luminarian. Il ne se contentait pas de battre l'acier. Il y chantait la magie, et cachait sa marque dans tout ce qu'il créait.
+La garde même de la reine Azshara portait ses épées. Quel'Serrar, la lame des tueurs de dragons, sortit aussi de son enclume.
+Mais l'œuvre qu'il préférait était une paire de jumelles. Une garde nommée Eluvi'tor, et une lame nommée Eluvi'ana, faites pour ne former qu'une épée.
+Quand le monde se brisa, Luminarian survécut, et vécut à Eldre'Thalas. Quand la cité se retourna contre les siens, il s'enfuit encore, avec les rebelles.
+Quelque part sur la route, les jumelles furent perdues.
+Une épée n'oublie pas son forgeron, mes amis. Quelque part, ces deux-là attendent encore de ne faire qu'une.
+]],
+})
+
+ns:AddStory(LANG, "skyborne", {
+	title = "Les elfes qui fuirent dans le ciel",
+	text = [[
+Après la Fracture, le prince d'Eldre'Thalas nourrit son peuple d'un démon enchaîné. Toutes les familles n'étaient pas d'accord. Elles disaient que cela ramènerait la Légion.
+La querelle couva des années, jusqu'à la nuit où le prince envoya ses tueurs à chaque porte qui avait dit non. Les elfes l'appellent encore la Nuit sanglante.
+Quelques familles s'échappèrent, et coururent vers l'ouest, les chasseurs du prince sur les talons.
+En chemin, elles rencontrèrent les esprits du vent, et firent un pacte avec eux.
+Les élémentaires soulevèrent l'île où se cachaient les exilés, et la portèrent dans le ciel, là où aucun chasseur ne pouvait suivre.
+Ils vivent là-haut depuis. Ils se nomment les Éolides.
+Mais depuis peu, les vents se sont tus, et la vieille magie qui porte leurs îles s'affaiblit.
+Alors les Éolides descendent à notre rencontre, mes amis. Soyons de meilleurs hôtes que leur prince.
+]],
+})
+
+ns:AddStory(LANG, "ancienthilt", {
+	title = "La lumière sous le dragon",
+	text = [[
+Très haut au-dessus des nuages, tout au nord de l'île Zephras, s'étendent les ruines de Ban'aethal, le lieu le plus sombre que connaissent les Éolides.
+Un grand dragon du vent du nord y dort. Il s'appelle Altairus, et aucun héros d'Azeroth ne survivrait longtemps à son souffle.
+Quelque chose gît dans l'ombre autour de lui, mais aucune lumière ordinaire ne le trouvera.
+Les veilleurs de nuit du bois de la Pénombre portent des torches qui ont connu des forêts plus noires encore. Emportez-en une, mes amis.
+Levez-la bien haut, et approchez-vous du dragon endormi autant que vous l'osez.
+Si la lumière le trouve, vous verrez une garde antique, œuvre d'un maître, sans sa lame.
+Portez-la à Ealaane, au sud de l'île. Elle connaît les vieilles épées.
+Et gardez les yeux ouverts en chemin. Quelque part sur cette île, une lame attend sa garde depuis dix mille ans.
+]],
+})
+
+ns:AddStory(LANG, "flamesofair", {
+	title = "Les flammes nées de l'air",
+	text = [[
+Ceux qui trouvèrent les lames jumelles de Luminarian apprirent vite qu'une garde et une lame ne font pas une épée.
+La route traverse la moitié de Kalimdor. Un globe d'eau trouble de Sombrivage, le tome d'un traître, une étoile des lunes, un grain venu des abysses, et les larmes de fantômes qui ne se pardonnent pas.
+Au bout, le prince d'Eldre'Thalas récite la dernière énigme du forgeron. La lame doit être jetée dans les flammes nées de l'air, et seul un cœur pur pourra la brandir.
+Alors les héros retournèrent voir le dragon du vent du nord, plantèrent la garde, et survécurent jusqu'à son souffle.
+Adieu, disciple du fèvre-mage, dit-il, et il s'envola. L'épée gisait là, entière. Et pourtant, elle ne s'éveillait pas.
+L'énigme parlait d'une paire, voyez-vous. Pas des deux moitiés, mais de leur sœur, Quel'Serrar.
+Venez avec un ami qui l'a rapportée du repaire d'Onyxia, et regardez l'aube s'éveiller.
+]],
+})
+
+ns:AddStory(LANG, "heirloom", {
+	title = "Avec mon amour éternel",
+	text = [[
+Au début de leur voyage, chaque jeune Éolide reçoit un vieil anneau, l'Héritage antique. Personne ne lui connaît le moindre pouvoir.
+À l'intérieur, en tout petit, quelqu'un a gravé quelques mots. Avec mon amour éternel, K.G.
+Personne ne sait qui était K.G. Ce n'était pas Luminarian, même si l'anneau sort de sa forge.
+Mais portez-le près d'une autre de ses œuvres, et il s'éveille, et ce qui était caché alentour vient à la lumière.
+C'est ainsi qu'on retrouva ses lames jumelles, anneau après anneau, à travers la moitié du monde.
+Ceux qui éveillèrent l'épée revinrent avec un petit feu follet à leurs côtés. Parfois, il s'arrête, en des lieux qui ne disent rien à personne, et il vacille.
+Personne ne sait pourquoi. Certains disent qu'il attend le printemps.
+Moi, je dis que quelqu'un a beaucoup aimé quelqu'un, mes amis, et n'a pas fini de le dire.
+]],
+})
