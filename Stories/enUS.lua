@@ -8,6 +8,21 @@ local LANG = "enUS"
 ns:AddLanguage(LANG, {
 	name = "English",
 	beckon = "beckons you to stay a while, and listen.",
+	-- One of these ends each legend. They must suit any character and any legend.
+	closings = {
+		"falls silent, and gazes into the fire.",
+		"stirs the embers, and watches the sparks climb toward the stars.",
+		"lets the crackle of the fire have the last word.",
+		"closes the old book, and brushes the ash from its cover.",
+		"adds a log to the fire, and says no more.",
+		"stares into the flames, as if someone were looking back.",
+		"warms both hands over the fire, lost in thought.",
+		"looks up at the sky, and sighs softly.",
+		"raises a cup to those who are no longer here to tell it.",
+		"smiles faintly, and lets the silence settle around the fire.",
+		"listens to the wind for a moment, then turns back to the fire.",
+		"bows to those who stayed a while, and listened.",
+	},
 })
 
 ns:AddStory(LANG, "sundering", {

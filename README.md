@@ -10,6 +10,8 @@ character tells a legend of Azeroth to everyone around, in about a minute.
 3. The legend is told line by line in `/say`, spread over 60 seconds. When the
    button glows, the next line is ready: **press any key or click the world** and
    it is said.
+4. A last emote closes the legend, picked at random: your character *falls silent,
+   and gazes into the fire*, or *stirs the embers*...
 
 Playing normally (moving, turning, jumping) is enough to keep the legend going.
 The other players don't need the addon.
@@ -17,7 +19,8 @@ The other players don't need the addon.
 **Why isn't it fully automatic?** Outdoors, the game refuses `/say` and `/me`
 messages from an addon unless they come from a real key press or click. The addon
 times the lines, and your input releases them. In party chat there is no such
-rule, so a legend told to your party runs hands-free.
+rule, so a legend told to your party runs hands-free; only
+the closing emote waits for your next key press or click.
 
 Right-click the button to choose a legend by category, stop it, hide the button or open the
 options. Drag it to move it.
@@ -78,7 +81,7 @@ people can still read it.
 ## Add a language
 
 1. Copy `Stories/frFR.lua` to, say, `Stories/deDE.lua`.
-2. Change `LANG`, `name` and `beckon`, and translate the legends. Keep the ids.
+2. Change `LANG`, `name`, `beckon` and `closings`, and translate the legends. Keep the ids.
 3. Add the file to `StayAWhileAndListen.toc`, after `Stories\enUS.lua`.
 
 It then shows up in the options. Legends you haven't translated are told in

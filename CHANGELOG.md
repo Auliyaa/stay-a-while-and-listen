@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Each legend now ends with an emote picked at random, in English and French: gazing into the fire, stirring the embers, closing the old book...
+
 ## 1.1.0
 
 - Sixty new legends, in English and French, all set before the Burning Crusade (107 in all)

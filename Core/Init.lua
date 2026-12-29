@@ -28,13 +28,14 @@ end
 
 -- Legends ---------------------------------------------------------------------
 
-ns.languages = {}      -- [code] = { name =, beckon =, stories = { [id] = { title =, text = } } }
+ns.languages = {}      -- [code] = { name =, beckon =, closings =, stories = { [id] = { title =, text = } } }
 ns.languageOrder = {}  -- codes, in load order
 ns.storyOrder = {}     -- story ids, in the order of the English file
 
 --- Declare a language legends can be told in.
 -- info.name:   how the language is listed in the options
 -- info.beckon: the opening emote; the game puts the character's name before it
+-- info.closings: emotes that end a legend, one is picked at random
 function ns:AddLanguage(code, info)
 	info.stories = {}
 	self.languages[code] = info

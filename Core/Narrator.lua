@@ -31,7 +31,7 @@ function Narrator:IsTelling() return current ~= nil end
 --- line shown, number of lines, waiting for input?
 function Narrator:GetProgress()
 	if not current then return end
-	return current.index, #current.lines, current.waiting
+	return math.min(current.index, #current.lines), #current.lines, current.waiting
 end
 
 function Narrator:NeedsButton()
@@ -62,10 +62,16 @@ end
 
 -- Telling ---------------------------------------------------------------------
 
+-- Every line was said, only the closing emote is left.
+local function isClosing()
+	return current.index >= #current.lines
+end
+
 local function canSendFreely()
 	if current.preview then return true end
 	if directBlocked then return false end
-	return current.channel == "PARTY" or (IsInInstance())
+	-- The closing emote is never sent to the party channel
+	return (current.channel == "PARTY" and not isClosing()) or (IsInInstance())
 end
 
 local function schedule(delay, callback)
@@ -80,11 +86,12 @@ local function onDue()
 		setWaiting(true)
 		schedule(GIVE_UP_SECONDS, function() Narrator:Stop() end)
 		changed()
-		if ns.db.sound then ns.Button:PlayAlert() end
+		if ns.db.sound and not isClosing() then ns.Button:PlayAlert() end
 	end
 end
 
---- Say the next line. `source` is what triggered it: timer, input or button.
+--- Say the next line, or the closing emote after the last one.
+-- `source` is what triggered it: timer, input or button.
 function Narrator:Speak(source)
 	local story = current
 	local now = GetTime()
@@ -93,6 +100,13 @@ function Narrator:Speak(source)
 	local index = story.index
 	local line = story.lines[index]
 	setWaiting(false)
+
+	if not line then
+		send(story.closing, "EMOTE")
+		-- Unless the game refused it, see OnBlocked
+		if current == story and story.index == index then Narrator:Stop() end
+		return
+	end
 
 	if story.preview then
 		ns:Print("|cffffffff%s|r", (line.text:gsub("%%", "%%%%")))
@@ -106,7 +120,7 @@ function Narrator:Speak(source)
 	-- but always leave the others time to read.
 	story.planned = (story.planned or now) + line.seconds
 	local nextAt = math.max(story.planned, now + line.seconds * CATCH_UP)
-	if index < #story.lines then
+	if index < #story.lines or not story.preview then
 		schedule(nextAt - now, onDue)
 	else
 		schedule(nextAt - now, function() Narrator:Stop() end)
@@ -150,7 +164,8 @@ function Narrator:Start(id, preview)
 
 	local lines, duration = ns.Splitter.Split(story.text, ns.db.duration)
 	if #lines == 0 then return end
-	current = { lines = lines, index = 0, channel = channel, preview = preview }
+	current = { lines = lines, index = 0, channel = channel, preview = preview,
+		closing = language.closings[math.random(#language.closings)] }
 	if preview then
 		ns:Print(L["Preview of \"%s\": %d lines in %d seconds. Only you can see it."],
 			story.title, #lines, duration)

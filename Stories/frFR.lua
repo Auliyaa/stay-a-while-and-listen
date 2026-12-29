@@ -4,6 +4,20 @@ local LANG = "frFR"
 ns:AddLanguage(LANG, {
 	name = "Français",
 	beckon = "vous invite à rester un moment, et à écouter.",
+	closings = {
+		"se tait, et plonge son regard dans le feu.",
+		"remue les braises, et regarde les étincelles monter vers les étoiles.",
+		"laisse le dernier mot au crépitement du feu.",
+		"referme le vieux livre, et en essuie la cendre.",
+		"ajoute une bûche au feu, et n'en dit pas plus.",
+		"fixe les flammes, comme si quelqu'un lui rendait son regard.",
+		"se réchauffe les mains au-dessus du feu, l'esprit ailleurs.",
+		"lève les yeux vers le ciel, et soupire doucement.",
+		"lève son verre à ceux qui ne sont plus là pour raconter.",
+		"esquisse un sourire, et laisse le silence retomber autour du feu.",
+		"écoute le vent un instant, puis se tourne de nouveau vers le feu.",
+		"s'incline devant ceux qui sont restés un moment, et ont écouté.",
+	},
 })
 
 ns:AddStory(LANG, "sundering", {

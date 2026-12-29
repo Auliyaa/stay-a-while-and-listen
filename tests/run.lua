@@ -243,6 +243,24 @@ check(not button.shown, "button hidden after leaving the fire")
 game.setAura(1229741, {})
 check(not button.shown, "the hour-long Camp Benefits buff is not a campfire")
 
+-- The closing emote, right after the legend and only once
+local function closedWell(name)
+	local closings, emotes = {}, 0
+	for _, text in ipairs(ns.languages[ns.db.language].closings) do closings[text] = true end
+	for _, message in ipairs(game.chat) do
+		if message.channel == "EMOTE" then emotes = emotes + 1 end
+	end
+	local last = game.chat[#game.chat]
+	check(emotes == 2 and last.channel == "EMOTE" and closings[last.text], name .. ": ends with one closing emote")
+	check(not ns.Narrator:IsTelling(), name .. ": over after the closing emote")
+end
+
+for _, code in ipairs(ns.languageOrder) do
+	local closings = ns.languages[code].closings
+	check(closings and #closings > 0, code .. ": no closing emotes")
+	for _, text in ipairs(closings or {}) do check(#text <= 240, code .. ": closing emote too long") end
+end
+
 -- Telling in SAY, outdoors, by an active player ---------------------------------
 
 ns = newGame()
@@ -254,6 +272,7 @@ local said = saidLines()
 check(game.blocked == 0, "no message refused by the game")
 check(not ns.Narrator:IsTelling(), "legend finished")
 check(#said >= 7, "legend told")
+closedWell("say")
 local expected = Split(ns:GetStory(ns.db.lastStory).text, 60)
 check(join(said, " ") == join(expected, " "), "every line said once, in order")
 local span = said[#said].at - said[1].at + expected[#expected].seconds
@@ -324,6 +343,7 @@ check(#saidLines() == 0 and ns.Narrator:IsTelling(), "refused key press doesn't 
 while ns.Narrator:IsTelling() do game.key() game.click() game.advance(0.5) end
 check(game.blocked == 1, "a refused way is not tried twice")
 check(join(saidLines(), " ") == squash(ns:GetStory("medivh").text), "legend still complete with the button")
+closedWell("button")
 
 -- Party and instances need no input
 for _, where in ipairs({ "group", "instance" }) do
@@ -334,6 +354,11 @@ for _, where in ipairs({ "group", "instance" }) do
 	said = saidLines()
 	check(#said >= 7 and game.blocked == 0, where .. ": hands-free")
 	check(game.sounds == 0, where .. ": no sound when nothing is asked")
+	if where == "group" then
+		check(ns.Narrator:IsTelling(), "group: the closing emote waits for input")
+		game.key()
+	end
+	closedWell(where)
 	check(said[1] and said[1].channel == (where == "group" and "PARTY" or "SAY"), where .. ": channel")
 end
 
