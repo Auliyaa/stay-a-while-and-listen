@@ -22,8 +22,14 @@ times the lines, and your input releases them. In party chat there is no such
 rule, so a legend told to your party runs hands-free; only
 the closing emote waits for your next key press or click.
 
-Right-click the button to choose a legend by category, stop it, hide the button or open the
+Right-click the button to choose a legend, stop it, hide the button or open the
 options. Drag it to move it.
+
+## Choose a legend
+
+*Choose a legend* in that menu, or `/sawl library`, opens a window with all the
+legends. Pick a category, search for a word in the titles and the texts (accents and
+capitals don't matter), read the legend, then tell it or preview it.
 
 ## Write your own legends
 
@@ -45,6 +51,7 @@ addon settings, and told in the language you wrote them in.
 | `/sawl preview [id]` | the same, but only you can see it |
 | `/sawl stop` | stop the legend |
 | `/sawl list` | list the legends and their ids |
+| `/sawl library` | browse and search the legends |
 | `/sawl write` | write your own legends |
 | `/sawl minimap` | show or remove the minimap button |
 | `/sawl button` | show the button everywhere, or only near campfires |

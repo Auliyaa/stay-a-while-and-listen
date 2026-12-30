@@ -23,8 +23,12 @@ local function newFrame()
 	function methods:RegisterEvent(name) self.events[name] = true end
 	function methods:RegisterUnitEvent(name) self.events[name] = true end
 	function methods:UnregisterEvent(name) self.events[name] = nil end
-	function methods:SetShown(shown) self.shown = shown and true or false end
-	function methods:Show() self.shown = true end
+	function methods:SetShown(shown)
+		local was = self.shown
+		self.shown = shown and true or false
+		if self.shown and not was and self.scripts.OnShow then self.scripts.OnShow(self) end
+	end
+	function methods:Show() self:SetShown(true) end
 	function methods:Hide() self.shown = false end
 	function methods:SetText(text)
 		self.text = text
@@ -35,6 +39,7 @@ local function newFrame()
 	function methods:GetWidth() return 140 end
 	function methods:SetEnabled(enabled) self.enabled = enabled end
 	function methods:SetupMenu(generator) self.generator = generator end
+	function methods:IsShown() return self.shown end
 	function methods:IsOwned() return false end
 	function methods:SetPropagateKeyboardInput(value)
 		assert(not game.combat, "SetPropagateKeyboardInput is refused in combat")
@@ -44,7 +49,8 @@ local function newFrame()
 		methods[name] = function() return newFrame() end
 	end
 	return setmetatable(frame, { __index = function(_, key)
-		return methods[key] or function() end
+		-- Any other method does nothing; fields, in lower case, are really missing
+		return methods[key] or (key:match("^%u") and function() end or nil)
 	end })
 end
 
@@ -55,7 +61,7 @@ local function newGame(options)
 
 	StayAWhileAndListenDB = options.db
 	UIParent, WorldFrame, GameTooltip = newFrame(), newFrame(), newFrame()
-	SlashCmdList = {}
+	SlashCmdList, UISpecialFrames = {}, {}
 	LE_PARTY_CATEGORY_HOME = 1
 	StaticPopupDialogs = {}
 	function StaticPopup_Show(which, _, _, data) game.popup = { which = which, data = data } end
@@ -439,6 +445,64 @@ check(ns:NextStoryID() ~= "my1", "a deleted legend is not drawn")
 check(ns.Custom:Save(nil, "", "Another one.") == "my2", "ids are never reused")
 check(ns.Custom:Save(nil, "Empty", " | ") == nil, "an empty legend is not saved")
 
+-- The library window
+ns = newGame()
+local function idsFound(query)
+	local ids, count = {}, 0
+	for _, group in ipairs(ns.Library:Search(query)) do
+		for _, id in ipairs(group.ids) do ids[id] = true count = count + 1 end
+	end
+	return ids, count
+end
+check(select(2, idsFound("")) == #ns.storyOrder, "an empty search finds every legend")
+check(idsFound("FROSTMOURNE muradin").frostmourne, "all words are looked for, in any case")
+check(select(2, idsFound("frostmourne qwertz")) == 0, "every word must be found")
+check(select(2, idsFound("%s [")) == 0, "a search is plain text, not a pattern")
+ns.db.language = "frFR"
+check(idsFound("epee").anasterian and idsFound("ÉPÉE").anasterian, "accents don't matter")
+ns.db.language = "enUS"
+
+local function shownRows(parent)
+	local rows = {}
+	for _, row in ipairs(parent.rows) do if row.shown then rows[#rows + 1] = row end end
+	return rows
+end
+local function rowOf(parent, value)
+	for _, row in ipairs(shownRows(parent)) do if row.value == value then return row end end
+end
+game.slash("library")
+local library = StayAWhileAndListenLibrary
+check(library.shown and #shownRows(library.list) == #ns.storyOrder, "the window lists every legend")
+rowOf(library.categories, "prophecies").scripts.OnClick(rowOf(library.categories, "prophecies"))
+check(#shownRows(library.list) < 20 and rowOf(library.list, "voljin") and not rowOf(library.list, "grom"), "a category filters the list")
+rowOf(library.list, "voljin").scripts.OnClick(rowOf(library.list, "voljin"))
+check(library.title.text == "The Shadow Hunter", "a legend can be read")
+library.search:SetText("frostmourne")
+rowOf(library.categories, "all").scripts.OnClick(rowOf(library.categories, "all"))
+check(rowOf(library.list, "frostmourne") and library.title.text ~= "The Shadow Hunter", "the page follows the search")
+library.search:SetText("qwertz")
+check(#shownRows(library.list) == 0 and not library.tell.enabled, "nothing to tell when nothing is found")
+library.search:SetText("")
+rowOf(library.list, "grom").scripts.OnClick(rowOf(library.list, "grom"))
+library.preview.scripts.OnClick()
+check(library.shown and #game.chat == 0, "a preview leaves the window open")
+ns.Narrator:Stop()
+game.hardware = true
+library.tell.scripts.OnClick()
+game.hardware = false
+check(ns.db.lastStory == "grom" and ns.Narrator:IsTelling() and not library.shown, "telling a legend closes the window")
+
+-- Own legends in the library, until the last one is deleted
+ns.Narrator:Stop()
+local mine = ns.Custom:Save(nil, "Mine", "A short legend of my own.")
+game.slash("library")
+rowOf(library.categories, "custom").scripts.OnClick(rowOf(library.categories, "custom"))
+check(#shownRows(library.list) == 1 and library.title.text == "Mine", "own legends have their category")
+game.slash("library")
+ns.Custom:Delete(mine)
+game.slash("library")
+check(#shownRows(library.list) == #ns.storyOrder, "back to all legends when the category is gone")
+
 -- Legends added by an update join the deck in use
 ns = newGame({ db = { deck = { "grom" } } })
 check(#ns.db.deck == 0, "deck from before tracking is started afresh")
@@ -476,10 +540,14 @@ end
 local root = newMenu()
 MenuUtil = { CreateContextMenu = function(owner, generator) generator(owner, root) end }
 ns.Button:OpenMenu(StayAWhileAndListenButton)
-local choose = root.children["Choose a legend"].children
-check(choose["My legends"].children["Mine"], "own legend in the menu")
-check(not choose["Prophecies"].children["Mine"], "and only there")
-choose["Ancient times"].children["The Hunger of Galakrond"].click()
+root.children["Choose a legend"].click()
+library = StayAWhileAndListenLibrary
+check(library.shown, "the menu opens the library")
+check(library.list.rows[1].label.text == "Mine", "own legends come first there too")
+rowOf(library.list, "galakrond").scripts.OnClick(rowOf(library.list, "galakrond"))
+game.hardware = true
+library.tell.scripts.OnClick()
+game.hardware = false
 check(ns.db.lastStory == "galakrond", "menu entry tells its legend")
 
 -- Minimap button
@@ -493,14 +561,14 @@ check(StayAWhileAndListenMinimapButton == nil, "and stays removed")
 -- Every interface string used in the code has a French translation, and no more
 ns = newGame({ locale = "frFR" })
 local used = {}
-for _, file in ipairs({ "Init", "Narrator", "Campfire", "Button", "Options", "Commands", "Custom", "Editor", "Minimap" }) do
+for _, file in ipairs({ "Init", "Narrator", "Campfire", "Button", "Options", "Commands", "Custom", "Editor", "Library", "Minimap" }) do
 	local source = io.open("Core/" .. file .. ".lua"):read("*a")
 	for key in source:gmatch('L%["(.-)"%]') do used[key:gsub('\\"', '"')] = true end
 end
 for key in pairs(used) do check(rawget(ns.L, key), "no French for: " .. key) end
 for key in pairs(ns.L) do check(used[key], "unused translation: " .. key) end
 
-for _, command in ipairs({ "", "write", "list", "help", "button", "reset", "stop", "options", "test nope", "nonsense" }) do
+for _, command in ipairs({ "", "write", "library", "list", "help", "button", "reset", "stop", "options", "test nope", "nonsense" }) do
 	check(pcall(game.slash, command), "/sawl " .. command .. " fails")
 end
 

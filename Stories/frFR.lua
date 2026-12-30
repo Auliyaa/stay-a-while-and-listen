@@ -1514,3 +1514,691 @@ Personne ne sait pourquoi. Certains disent qu'il attend le printemps.
 Moi, je dis que quelqu'un a beaucoup aimé quelqu'un, mes amis, et n'a pas fini de le dire.
 ]],
 })
+
+ns:AddStory(LANG, "boar", {
+	title = "Le Sanglier qui brisa la ligne",
+	text = [[
+Quand la Légion vint pour la première fois, les mortels tinrent aussi longtemps qu'ils purent. Puis les vieux dieux sauvages sortirent des arbres.
+Devant eux courait Agamaggan, un sanglier haut comme une tour, au pelage d'épines.
+Il ne ralentit pas devant les démons. Il les traversa, et en emporta quelques-uns sur son dos.
+Un moment, on crut qu'il courrait jusqu'au palais de la reine.
+Mais il en venait toujours. Ils grimpèrent sur lui comme des chiens, par centaines, et ses pattes cédèrent.
+Là où son sang coula, dit-on, de grandes ronces sortirent de terre, et ses enfants, les hurans, y vivent encore.
+Vous les avez vues dans les Tarides, ces ronces épaisses comme des maisons. N'en coupez pas pour votre feu.
+]],
+})
+
+ns:AddStory(LANG, "goldrinn", {
+	title = "Le Loup blanc",
+	text = [[
+Goldrinn était le plus grand des loups, blanc comme la lune, et il ne s'inclinait devant personne. La lune elle-même le lui avait demandé deux fois.
+Mais quand les démons vinrent, il accourut sans qu'on l'appelle, et tous les loups du monde coururent derrière lui.
+Ils abattirent des monstres dix fois plus gros qu'eux. Et il en venait encore.
+Enfin un démon grimpa sur le dos du loup blanc, et le frappa à l'échine.
+Les elfes parlent d'un petit loup brun qui sauta plus haut qu'aucun loup ne peut sauter, pour arracher ce démon. Il était trop tard, et il le fit quand même.
+Goldrinn tomba. Mais une telle colère ne se couche pas avec le corps.
+Des druides voulurent un jour l'emprunter, et ils ne surent plus la rendre. Alors si un loup vous regarde un peu trop longtemps, soyez poli.
+]],
+})
+
+ns:AddStory(LANG, "aviana", {
+	title = "La Graine de l'Arbre mère",
+	text = [[
+Il y avait autrefois un arbre si haut que nul n'en avait jamais vu le pied. Il s'appelait G'Hanir, et tous les oiseaux du monde y étaient nés.
+Sa dame était Aviana. Elle avait des ailes, elle aussi, et connaissait chaque oiseau par son nom.
+Quand les démons vinrent, elle fondit sur eux avec tous ses enfants. Il y avait des aigles, des hiboux, et même les moineaux.
+Aviana mourut dans cette bataille. Et au loin, sur sa montagne, le grand arbre mourut à la même heure.
+Mais un tel arbre ne part pas sans un mot. Il laissa une graine.
+La guerre finie, un dragon la planta sur le mont Hyjal, près d'un lac tout neuf.
+Vous savez ce qui en sortit. Ce fut l'Arbre-Monde. Les elfes ont vécu dix mille ans à l'ombre d'un nid d'oiseaux.
+]],
+})
+
+ns:AddStory(LANG, "shandris", {
+	title = "La Fille d'Ara-Hinam",
+	text = [[
+Pendant la première guerre contre la Légion, une jeune prêtresse soignait les réfugiés, et elle trouva une fillette assise toute seule.
+Elle s'appelait Shandris Pennelune, et venait d'un village nommé Ara-Hinam.
+Elle était chez une amie quand les démons arrivèrent. Elle voulut rentrer, mais quelqu'un la prit par le bras et la fit courir de l'autre côté.
+J'aurais dû y retourner, répétait-elle. J'aurais dû y retourner.
+La prêtresse savait ce qu'était devenu Ara-Hinam. Elle ne le dit pas. Elle demanda seulement si quelqu'un s'occupait d'elle, et il n'y avait personne.
+Alors elle s'en occupa. C'était Tyrande Murmevent.
+Aujourd'hui, la fillette commande les Sentinelles. Et chaque fois qu'un village brûle, c'est vers lui qu'elle court.
+]],
+})
+
+ns:AddStory(LANG, "blueeggs", {
+	title = "Les Œufs de la grotte froide",
+	text = [[
+Quand Neltharion trahit les dragons, il tua presque tous les bleus en un seul instant.
+Ils laissaient leurs œufs, dans une grotte pleine d'une lumière pâle. Il y en avait des centaines, et plus personne pour les tenir au chaud.
+Quelques jours plus tard, un étranger au capuchon gris entra, seul. Il posa la main sur le premier œuf : il était mort. Le deuxième aussi.
+Il aurait pu s'arrêter là. Il continua, un œuf après l'autre, dans toute la grotte.
+Et çà et là, très faiblement, quelque chose bougeait sous sa paume. Il marquait ceux-là d'une petite lueur dorée.
+Il n'y en avait pas beaucoup. À la fin, il resta longtemps à les regarder.
+Nul ne sait vraiment où il les emporta. Mais il y a encore des dragons bleus dans le ciel, mes amis. Quelqu'un a compté jusqu'au bout.
+]],
+})
+
+ns:AddStory(LANG, "meklo", {
+	title = "Le Gobelin qui habilla un dragon",
+	text = [[
+On vous a dit que la peau d'Aile de mort tient avec des plaques de métal. Vous êtes-vous demandé qui les a posées ?
+Au fond de sa montagne, le dragon noir gardait des gobelins, et des fours grands comme des maisons. Leur contremaître s'appelait Meklo.
+Son propre pouvoir déchirait le dragon, alors il ordonna à Meklo de le refermer.
+Meklo regarda les plaies et fit claquer sa langue, comme un tailleur devant un client difficile.
+Il dit que les premières plaques s'étaient fendues, et qu'il l'avait bien prévenu. Le dragon lui dit de se presser, ou d'être mangé.
+Ils chauffèrent donc le métal à blanc, et le clouèrent dans le cuir de la plus terrible créature qui soit.
+On ne sait pas si Meklo fut payé. Mais ces plaques tiennent depuis dix mille ans. Voilà du travail bien fait.
+]],
+})
+
+ns:AddStory(LANG, "twofriends", {
+	title = "Deux amis",
+	text = [[
+Avant que les dragons soient des dragons, quand ils n'étaient que des bêtes affamées dans le nord, il y en avait un bleu, très malin, nommé Malygos.
+Un jour, trois autres lui tombèrent dessus, et il perdait.
+Alors une masse grise descendit du ciel comme un rocher, en riant, et percuta le plus gros.
+Tu veux te battre ? dit-elle. Bats-toi avec moi ! C'était Neltharion. On ne lui avait rien demandé, et il ignorait le motif de la querelle. Le nombre lui plaisait.
+Ils furent amis dès ce jour. Ensemble ils abattirent Galakrond, et ensemble ils devinrent des Aspects.
+Vous savez ce que devint Neltharion. Et vous savez quelle famille il brûla la première.
+Malygos ne parla plus pendant des siècles. On dit qu'il pleurait ses enfants. Je crois qu'il pleurait aussi celui qui riait.
+]],
+})
+
+ns:AddStory(LANG, "talonixa", {
+	title = "La Charge de Talonixa",
+	text = [[
+Vous savez que cinq jeunes bêtes tuèrent Galakrond. Peu se souviennent qu'on avait essayé avant elles, avec une armée.
+Elle s'appelait Talonixa. Elle était dorée, immense, elle soufflait la foudre, et n'avait jamais perdu un combat.
+Elle rassembla tous les chasseurs du nord. Un petit bleu nommé Malygos lui dit de voler haut, et d'attendre. Elle lui dit qu'il avait peur.
+Les morts leur tendirent une embuscade, et trois sur quatre y restèrent. Elle appela cela une victoire.
+Puis Galakrond se leva. Elle vola droit vers sa face, et le frappa de toute sa foudre. Il cligna des yeux.
+Il referma sa gueule sur elle, et ne prit même pas la peine de mâcher.
+Ceux qui avaient écouté le petit bleu vivaient encore. La fois suivante, ils partirent sans armée, mais avec un plan.
+]],
+})
+
+ns:AddStory(LANG, "amber", {
+	title = "Les Yeux d'ambre",
+	text = [[
+Autrefois, tous les elfes de la nuit avaient les yeux d'argent. Très rarement, un enfant naissait avec des yeux d'ambre, et il était promis à de grandes choses.
+Il y avait des jumeaux à Suramar, et un seul avait ces yeux. Il s'appelait Illidan.
+Tout le monde lui disait qu'il avait un destin. Personne ne lui disait lequel.
+Il alla donc apprendre auprès du dieu de la forêt, Cénarius, avec son frère Malfurion.
+Malfurion s'assit dans l'herbe, il écouta, et l'herbe lui répondit. Illidan s'assit à côté, et ce n'était que de l'herbe.
+Il essaya, mes amis, de toutes ses forces. On oublie toujours de le dire. Le dieu avoua doucement à son frère que ce n'était pas sa voie.
+Et Illidan partit chercher une route à la taille de ses yeux. Si vous avez un enfant, prenez garde à ce que vous lui promettez.
+]],
+})
+
+ns:AddStory(LANG, "huln", {
+	title = "La Lance qui racontait son histoire",
+	text = [[
+Quand les elfes de la nuit perdaient la guerre contre les démons, un tauren vint à leur camp, et les seigneurs se bouchèrent le nez.
+C'était Huln Haut-Roc, et il parlait pour toutes les tribus. Sa barbe portait beaucoup de tresses, une par ennemi vaincu.
+Sa lance avait une pointe en bec d'aigle, et sa hampe était gainée de peau, d'un bout à l'autre, et couverte d'écriture.
+C'était l'histoire de la lance. Qui l'avait faite, qui l'avait portée, et ce que chacun avait accompli.
+Un seigneur elfe lui dit qu'on n'avait pas besoin des taurens. Huln ne se fâcha pas. Il resta là, comme une colline, en attendant qu'on ait besoin de lui.
+Ce ne fut pas long.
+Retenez la leçon de cette lance. Chacun de nous reçoit un petit bout de la peau. Tâchez d'y écrire quelque chose que le suivant aura plaisir à lire.
+]],
+})
+
+ns:AddStory(LANG, "caged", {
+	title = "De la soupe pour un monstre",
+	text = [[
+À Suramar, il y a dix mille ans, il y avait une cage sur la grand-place, et dedans, un monstre vert que nul ne savait nommer.
+La foule venait le voir. Un riche le piquait du bout de sa canne dorée.
+Une novice du temple vit deux bols vides, et demanda au garde pourquoi on ne les remplissait pas. Il n'avait pas d'ordres, dit-il.
+Elle répondit qu'on n'a pas besoin d'ordres pour cela. Elle alla acheter de la soupe, de la viande, et une cruche d'eau.
+Le garde dit que la bête lui arracherait le bras. Elle s'agenouilla, et tendit le bol.
+Le monstre le prit de ses doigts, très doucement. Quand il eut bu, il s'essuya la bouche, et dit un seul mot. Bon.
+Elle, c'était Tyrande. Lui, Broxigar, et un jour il bondirait sur un dieu pour des gens comme elle. Tout a commencé par une soupe.
+]],
+})
+
+ns:AddStory(LANG, "ninepaces", {
+	title = "Neuf pas",
+	text = [[
+Dix mille ans, c'est grand comment ? Je peux vous le dire. C'est long de neuf pas.
+C'était la cellule d'Illidan, au fond de la terre. Neuf pas, puis un mur. Puis neuf pas dans l'autre sens.
+Il n'y voyait rien, et n'en avait pas besoin. Il connaissait chaque pierre au bruit que son pied y faisait.
+Seules ses geôlières lui parlaient, Maiev surtout, et jamais avec bonté. Il passait les siècles à imaginer ce qu'il leur ferait.
+Puis une nuit, il y eut un pas dehors, et quelqu'un dit son nom. C'était Tyrande, qu'il avait aimée dans leur jeunesse.
+Et tous ces beaux projets lui sortirent de la tête d'un coup. Il en eut honte, après.
+Elle venait parce qu'il lui fallait une arme. Mais j'ai toujours pensé qu'il avait entendu autre chose, le temps de faire neuf pas.
+]],
+})
+
+ns:AddStory(LANG, "tyranastrasz", {
+	title = "Le Plus Vieux Dragon",
+	text = [[
+Quand les orcs tenaient les dragons rouges à Grim Batol, il restait à la reine un vieux consort. Les geôliers l'appelaient Tyran, car son nom entier prenait trop de temps.
+Il avait des siècles de plus qu'elle, et il en mourait. Chaque matin, on venait voir s'il respirait encore.
+Un jour, les orcs mirent leurs prisonniers sur la route. Et Aile de mort descendit des nuages, pour voler les œufs de la reine.
+Personne ne pouvait l'arrêter. Il prit un chariot, et revint chercher le suivant.
+Alors il vit quelque chose de rouge qui montait vers lui, très lentement.
+Tu n'es pas encore mort ? dit Aile de mort. Rends les œufs, dit Tyran.
+Il ne pouvait pas gagner. Mais il lui fit perdre du temps, et ce jour-là, le temps était tout. Il s'appelait Tyranastrasz, mes amis. Nous, nous pouvons prendre le temps de le dire.
+]],
+})
+
+ns:AddStory(LANG, "lifebinder", {
+	title = "La Reine sous la montagne",
+	text = [[
+Pendant des années, la Horde alla au combat sur des dragons rouges. Ils naissaient esclaves, et leur mère était prisonnière à Grim Batol.
+C'était Alexstrasza, et tout ce qui vit est un peu son enfant.
+Un orc à la jambe de bois, Nekros, la gardait avec un disque d'or qui mettait n'importe quel dragon à genoux. Il ignorait qui l'avait forgé.
+Une fois, elle refusa de manger, pour qu'il n'y ait plus d'œufs. Il en brisa un devant elle. Elle mangea.
+Puis un mage humain, Rhonin, entra dans la montagne avec une elfe et un nain. Ils prirent le disque, et aucune hache ne pouvait l'entamer.
+Mais Rhonin avait une écaille noire, celle du dragon qui l'avait créé. Elle entra dans l'or comme dans du beurre.
+Tous les dragons du monde le sentirent. Nekros aussi, un instant. La reine le regardait.
+]],
+})
+
+ns:AddStory(LANG, "blackarmor", {
+	title = "L'Armure noire",
+	text = [[
+Orgrim Marteau-du-Destin avait perdu sa guerre, sa Horde et sa liberté. Il s'évada, et vécut seul des années, sans quitter son armure noire.
+Puis il entendit parler d'un jeune orc élevé par les humains, qui voulait libérer les camps. Il alla le voir sans dire son nom, et l'insulta jusqu'à ce qu'ils se battent.
+Le jeune gagna. Alors Orgrim se releva, rit, et lui dit qui il était.
+Ensemble, ils ouvrirent les camps, l'un après l'autre. Au dernier, un chevalier lui planta sa lance dans le dos.
+Il dit au jeune orc de prendre l'armure. Thrall répondit qu'il n'en était pas digne, et qu'il avait peur. Nul n'en est plus digne, dit le vieux guerrier.
+Il y avait un trou dans le dos de la cuirasse. Thrall la mit telle quelle.
+Tout le monde voit l'armure. Ceux qui le suivent ont vu le trou.
+]],
+})
+
+ns:AddStory(LANG, "child", {
+	title = "L'Enfant dans le sac",
+	text = [[
+Quand Thrall n'était qu'un esclave en fuite, il chercha Grom Hurlenfer, et les guerriers de Grom voulurent l'éprouver.
+Ils le firent combattre, encore et encore, et il gagna. Puis ils jetèrent un sac par terre. C'était un petit humain, pieds et poings liés.
+Il grandira pour tuer des orcs, dirent-ils. Tue-le d'abord.
+Thrall avait toutes les raisons de haïr les humains. Il en portait les cicatrices. Il regarda l'enfant, et posa sa hache.
+S'il vient un jour contre moi avec une arme, dit-il, je l'affronterai. Je ne tue pas les enfants. Et il attendit la mort.
+Alors un cri terrible retentit, et Grom sortit de l'ombre. Il ne posa qu'une question. Où as-tu appris la pitié ?
+On ramena l'enfant près de chez lui. Je me demande ce qu'il raconte des orcs, aujourd'hui, à ses enfants.
+]],
+})
+
+ns:AddStory(LANG, "thirdfleet", {
+	title = "La Troisième Flotte",
+	text = [[
+Pendant la Deuxième Guerre, les navires de Kul Tiras étaient invaincus, et le fils aîné de l'amiral Portvaillant servait dans la troisième flotte.
+Il s'appelait Derek. Un jour la vigie, un vieil ami, cessa de répondre. Derek grimpa au mât pour voir s'il était malade.
+Il n'était pas malade. Il avait trop peur pour parler. Il ne put que montrer le nord.
+Des points sortaient des nuages. Derek avait de bons yeux. Il fut le premier marin du monde à voir un dragon rouge avec un orc sur le dos.
+Il y avait six navires dans la troisième flotte, et six dragons. Un seul passage leur suffit.
+L'amiral vit tout dans sa longue-vue, de très loin. Il donna l'ordre suivant d'une voix ferme.
+On dit qu'il devint un homme dur. On devrait dire quel jour.
+]],
+})
+
+ns:AddStory(LANG, "urn", {
+	title = "Les Cendres du roi",
+	text = [[
+Quand Arthas eut tué son père, des paladins recueillirent les cendres du vieux roi dans une urne, et Uther le Porteur de Lumière monta la garde auprès d'elle.
+Puis Arthas vint la prendre, avec une armée de morts.
+Uther crut qu'il venait insulter son père une dernière fois. C'était pire. Les cendres ne l'intéressaient pas du tout.
+Il ne voulait que le pot. Son maître cherchait un bon récipient pour les os d'un nécromancien.
+Uther lui avait appris à tenir un marteau, et l'avait aimé comme un fils. Ils se battirent, la Lumière brûla autour du vieil homme, et un instant, il gagnait.
+Puis ce fut fini, et Arthas vida son père par terre.
+On a bâti à Uther un beau tombeau, près d'Andorhal. Des gens des deux camps y laissent des fleurs. Certains l'auraient bien surpris.
+]],
+})
+
+ns:AddStory(LANG, "darkhan", {
+	title = "La Clef des trois lunes",
+	text = [[
+On ne pouvait pas briser la porte de Quel'Thalas. On pouvait seulement l'ouvrir, avec une clef faite de trois lunes de cristal, cachées dans trois temples.
+Nul ne le savait hors du royaume. Alors, quand Arthas alla droit au premier temple, les elfes comprirent que l'un d'eux avait parlé.
+Il s'appelait Dar'Khan Drathir. C'était un mage habile, et il trouvait qu'on ne le remarquait pas assez.
+Le Fléau lui avait promis le pouvoir du Puits de soleil. Pour cela, il vendit les lunes, la porte, et tous ceux qui étaient derrière.
+Il attendait près du Puits, souriant, quand Arthas arriva. Il avait les mains très propres.
+Puis il voulut tromper Arthas aussi, et mourut par la même épée que les autres.
+Neuf elfes sur dix furent tués parce que l'un d'eux voulait être admiré. Quand un ami brillant se tait, demandez-lui comment il va.
+]],
+})
+
+ns:AddStory(LANG, "anasterian", {
+	title = "Le Vieux Roi sur la glace",
+	text = [[
+Anasterian Haut-Soleil régnait sur les hauts-elfes depuis près de trois mille ans, et ses cheveux blancs lui tombaient jusqu'aux pieds.
+Quand Arthas gela la mer pour atteindre le Puits de soleil, le vieux roi marcha seul à sa rencontre, sur la glace.
+Il portait Felo'melorn, l'épée de ses pères. Il se savait trop vieux. Il brûla quand même le pont de glace.
+Arthas chargea. Le roi s'agenouilla, plus vite que l'œil, et trancha les jambes de ce cheval mort.
+Et le prince, qui avait tué son propre père sans une larme, hurla de douleur. Pour un cheval.
+Le roi ne put rien de plus. La vieille épée se brisa sur Deuillegivre, et il tomba avec elle.
+Mais il avait appris ce qu'ignoraient toutes les armées des vivants. Il restait là-dedans quelque chose qui pouvait souffrir.
+]],
+})
+
+ns:AddStory(LANG, "firstpaladins", {
+	title = "Les Cinq Premiers",
+	text = [[
+Au début de la Deuxième Guerre, un vieil archevêque présenta quatre hommes en armure, fier comme un père. Un cinquième les rejoignit bientôt.
+C'étaient les premiers paladins, les chevaliers de la Main d'argent. Voici ce qu'ils sont devenus.
+Uther apprit à un prince à tenir la Lumière, et le prince le tua.
+Gavinrad croisa ce même prince, lui dit ce qu'il pensait de lui, et ce furent ses derniers mots.
+Turalyon mena une armée à travers la Porte des ténèbres, et ne revint jamais.
+Saidan Dathrohan vit à Stratholme. Du moins, quelque chose y porte son visage.
+Le cinquième fut chassé pour avoir tenu parole envers un orc. C'est un vieil homme, qui pêche au bord d'une rivière, dans les maleterres. C'est Tirion Fordring. Surveillez cette rivière, mes amis. Il en reste un.
+]],
+})
+
+ns:AddStory(LANG, "gorefiend", {
+	title = "L'Armure des morts",
+	text = [[
+Après la chute de Hurlevent, Orgrim Marteau-du-Destin tua les démonistes qui avaient empoisonné son peuple. Puis il s'aperçut qu'il n'avait plus de magie pour gagner sa guerre.
+Gul'dan s'inclina très bas, et lui promit de nouveaux guerriers.
+Il ramassa sur le champ de bataille les chevaliers de Hurlevent, encore en armure. Puis il rappela les démonistes morts, et les mit dedans.
+Le premier à se lever fut Teron Fielsang. Je t'ai tué de mes mains, dit Marteau-du-Destin. Oui, dit Fielsang, et nous pouvons tous servir la Horde.
+Ils chevauchaient en tête, le visage enveloppé, pour qu'on ne demande pas à qui il était.
+Mais en face, une veuve a bien dû reconnaître un bouclier, ou une façon de se tenir à cheval.
+Ce furent les premiers chevaliers de la mort. Le roi-liche n'a fait que voler l'idée.
+]],
+})
+
+ns:AddStory(LANG, "thoras", {
+	title = "L'Homme qui ferma le col",
+	text = [[
+Vous savez que le roi d'Alterac vendit ses montagnes à la Horde. Vous ne savez peut-être pas qui les reprit.
+Thoras Trollemort régnait à côté, à Stromgarde. Il avait une grosse voix, un sale caractère, et n'avait jamais aimé son voisin.
+Un messager lui apprit que les orcs déferlaient sur Lordaeron. Il réfléchit une minute. Puis il comprit, et fendit sa propre table en deux.
+Il n'écrivit pas aux autres rois, et n'attendit pas qu'on l'appelle. Il mena ses hommes dans la neige, à pied, par le chemin des chèvres.
+Ils tombèrent sur les orcs dans les cols, et les fermèrent un par un, la moitié de la Horde encore du mauvais côté.
+La ville fut sauvée par un mur et quelques héros. Et par un homme en colère qui connaissait les sentiers.
+Soyez bons avec vos voisins. Mais apprenez où sont leurs portes.
+]],
+})
+
+ns:AddStory(LANG, "refugee", {
+	title = "Le Prince sans ville",
+	text = [[
+Quand Hurlevent brûla, on mit son petit prince sur un bateau, avec les autres. On avait tué son père, et personne n'avait le temps de lui expliquer.
+Il chevaucha des jours près du seigneur Lothar, sans dire un mot. Les gens s'inclinaient sur son passage, et il ne semblait pas savoir pourquoi.
+À Lordaeron vivait un autre prince, un peu plus jeune, aux cheveux blonds. En apprenant la nouvelle, il pleura pour un garçon qu'il n'avait jamais vu.
+Il lui montra où l'on rangeait les épées de bois, et ils se tapèrent dessus jusqu'à avoir moins mal.
+Un jour l'aîné rentra chez lui, et rebâtit sa ville. Le plus jeune promit qu'ils seraient toujours amis.
+Le premier était Varian Wrynn. Le second, Arthas Menethil.
+L'un avait tout perdu, et l'autre avait encore tout à perdre. Auriez-vous su lequel surveiller ?
+]],
+})
+
+ns:AddStory(LANG, "lirath", {
+	title = "La Danse de Lirath",
+	text = [[
+Tout le monde connaît les trois sœurs Coursevent, Alleria, Sylvanas et Vereesa. Elles avaient un petit frère, et il s'appelait Lirath.
+Il voulait être forestier, comme elles. Mais Alleria se rappelait surtout un jour où quelqu'un jouait de la flûte, et où il dansait sous les feuilles d'or.
+Puis la Horde passa par cette forêt, en la brûlant. Lirath y mourut, avec des tantes, des oncles, des cousins, trop pour les nommer.
+Après la guerre, Alleria continua à chasser les orcs. Quand il n'y en eut plus dans les plaines, elle alla les chercher dans les montagnes.
+Un homme l'aimait, et elle le repoussait. Il mit deux ans à trouver la bonne question. Est-ce que Lirath aurait voulu cela ?
+Elle s'assit dans l'herbe, et enfin elle pleura.
+Si vous portez quelqu'un avec vous, voici mon conseil. Portez la danse.
+]],
+})
+
+ns:AddStory(LANG, "lastgryphon", {
+	title = "Le Dernier Griffon",
+	text = [[
+À la porte de Hurlevent, il y a cinq grandes statues. Les enfants grimpent dessus. Ce sont des gens qui ont franchi la Porte des ténèbres, et qui ne sont pas rentrés.
+Ils voulaient empêcher les orcs d'ouvrir d'autres portes. Ils arrivèrent trop tard, et ce monde-là commença à se déchirer.
+Si la Porte restait ouverte, le nôtre se déchirerait aussi. Et il n'y avait plus le temps de revenir.
+Alors le mage Khadgar la ferma de l'autre côté, et Turalyon, Alleria et les autres tinrent les marches pour lui.
+Au tout dernier moment, ils mirent une besace dans les mains d'un jeune nain, et lui dirent de voler.
+Son griffon passa sous l'arche pendant qu'elle tombait. Puis il n'y eut derrière lui qu'une colline.
+Personne ne les a vus mourir, mes amis. Je tenais juste à le signaler.
+]],
+})
+
+ns:AddStory(LANG, "skyree", {
+	title = "Le Griffon qui pleurait",
+	text = [[
+Kurdran Marteau-Hardi franchit la Porte des ténèbres sur le dos de Ciel'ree, la plus belle des griffons.
+Là-bas, dans une bataille, il fut jeté à bas de sa selle, et tomba parmi les orcs. Le soir, ses amis le tenaient pour mort.
+Mais Ciel'ree revint seule au camp, et elle avait son marteau. Elle était descendue le chercher, sous les flèches.
+Cette nuit-là, les soldats entendirent quelqu'un pleurer, et allèrent voir. C'était elle.
+Un étranger demanda ce qu'avait cette bête. Un nain lui répondit, d'un ton très bourru, que ce n'était pas une bête, et qu'elle avait un nom.
+On finit par retrouver Kurdran, dans les tunnels où les orcs l'avaient enchaîné, blessé, et d'une humeur de chien.
+Il réclama d'abord son marteau. Mais ce n'est pas au marteau, dit-on, qu'il parla toute la soirée.
+]],
+})
+
+ns:AddStory(LANG, "kilrogg", {
+	title = "L'Œil qui vit la fin",
+	text = [[
+Les orcs de l'Orbite-Sanglante ont une étrange coutume. Le guerrier qui veut être chef doit donner un de ses yeux.
+En échange, cet œil lui montre sa propre mort. Après cela, il n'a plus à craindre les autres.
+Kilrogg Œil-Mort donna le sien très jeune, et ne dit à personne ce qu'il avait vu. Il fit deux guerres, sans jamais se presser.
+Il était vieux quand vint sa dernière bataille. Il devait garder une porte, dans un tombeau, pendant que les autres s'enfuyaient.
+Il avait devant lui un capitaine humain, un bon. Kilrogg lui dit son nom, très poliment, et ils commencèrent.
+Quand l'épée l'atteignit enfin, il tomba à genoux, et sourit. Le capitaine le salua.
+Je ne voudrais pas connaître ma fin. Mais j'aimerais l'accueillir comme lui, comme quelqu'un qui arrive à l'heure.
+]],
+})
+
+ns:AddStory(LANG, "danath", {
+	title = "Les Garçons de Danath",
+	text = [[
+Quand la Porte des ténèbres s'ouvrit pour la deuxième fois, un capitaine nommé Danath partit devant l'armée, avec les plus jeunes soldats de Hurlevent.
+Ils étaient à moitié entraînés, et très joyeux. Il les appelait ses garçons.
+Les orcs les attendaient dans la vallée. En quelques minutes, il fut clair que personne n'y gagnerait rien.
+Il fallait prévenir la forteresse, et un seul d'entre eux avait un cheval assez rapide. Alors les garçons se resserrèrent derrière lui, et dirent à leur capitaine de partir.
+Il partit. Il les entendit tout le long de la route.
+Grâce à lui, on ferma les portes à temps. On lui dit qu'il avait bien fait, et c'était vrai.
+Plus tard, il traversa un lieu où marchent les morts, et ils vinrent lui toucher le front. Il leur demanda pardon. On dit qu'ils souriaient.
+]],
+})
+
+ns:AddStory(LANG, "unwanted", {
+	title = "Le Prophète dont personne ne voulait",
+	text = [[
+Peu avant la peste, un homme en haillons, au manteau de plumes, alla voir le roi de Lordaeron. Emmenez votre peuple vers l'ouest, lui dit-il. Le roi le fit mettre dehors.
+Il alla donc à Dalaran, où vivent les plus grands sages du monde. L'archimage Antonidas lui dit qu'il était très occupé.
+L'étranger soupira, et dit qu'il avait perdu son temps. Puis il se changea en corbeau, et s'envola.
+Mais il ne l'avait pas perdu. Une apprentie écoutait, et elle n'en avait pas le droit. Elle s'était rendue invisible, derrière un arbre.
+Quand il la retrouva, elle fit son sac. Elle emmena tous ceux qui voulurent la suivre.
+Le roi est mort, l'archimage aussi. L'apprentie, c'était Jaina Portvaillant.
+Si vous avez un jour un message pour le monde, assurez-vous qu'il y ait une apprentie derrière l'arbre.
+]],
+})
+
+ns:AddStory(LANG, "oldman", {
+	title = "Le Vieil Homme sous le ciel rouge",
+	text = [[
+Peu après son arrivée à Karazhan, le jeune Khadgar se trompa de porte, et entra dans une bataille.
+Le ciel était rouge. Il y avait autour de lui quelques soldats, et des créatures vertes franchissaient la colline. Dans cette tour, voyez-vous, le passé et l'avenir fuient à travers les murs.
+À la tête des soldats se tenait un vieux mage à barbe blanche, et il regardait le garçon, comme s'il le voyait.
+Ce qui effraya Khadgar, ce ne furent pas les monstres. C'est que le vieil homme avait ses yeux.
+Peu de temps après, il combattit son propre maître, et un sort lui vola sa jeunesse. Il avait dix-sept ans, et une barbe blanche.
+Il sut alors ce qui l'attendait. Il connaissait la colline, et la couleur du ciel.
+Et le jour venu, il aurait pu rester chez lui. Il franchit la Porte, regarda ce ciel rouge, et alla prendre sa place.
+]],
+})
+
+ns:AddStory(LANG, "crescent", {
+	title = "Le Croissant d'argent",
+	text = [[
+À Fort-de-Durn, la fille d'un serviteur cachait des lettres dans les livres qu'on envoyait à un jeune gladiateur. C'était un orc, et il s'appelait Thrall.
+Elle s'appelait Taretha. Ils furent amis des années avant de se parler.
+La nuit où elle l'aida à s'enfuir, elle lui donna son collier, une petite lune d'argent. Il y a un vieil arbre fendu par la foudre, lui dit-elle. Si tu as besoin de moi, mets ceci dans le tronc, et je viendrai.
+Longtemps après, il revint avec une armée, et mit la lune d'argent dans l'arbre. Elle vint.
+Il la supplia de partir avec lui. Elle dit que son maître se vengerait sur sa famille, et elle rentra.
+Son maître l'avait fait suivre. Elle ne vit pas le matin.
+Le château est en ruine. Mais on m'a dit que l'arbre est toujours là, et qu'on y trouve parfois des fleurs.
+]],
+})
+
+ns:AddStory(LANG, "blanket", {
+	title = "Ce dont la couverture se souvenait",
+	text = [[
+Longtemps, les Loups-de-givre ignorèrent le sort de leur chef. Durotan était parti dans la neige avec sa femme et son bébé, et ils n'étaient pas revenus.
+Puis les loups trouvèrent un jeune étranger, à moitié gelé, et le ramenèrent. De son enfance, il n'avait qu'un bout de tissu bleu, avec un loup blanc dessus.
+Le chaman du clan était le vieux Drek'Thar, et il était aveugle. Il prit le tissu dans ses mains, et se tut un moment.
+Il était tissé avec la laine des chèvres de montagne. Cela avait vécu, et ce qui a vécu se souvient.
+Il se souvenait du sang. Il se souvenait d'avoir été soulevé par des mains qui n'étaient pas vertes.
+Drek'Thar ne voyait pas le visage du garçon. Tu es le fils de Durotan, dit-il.
+Gardez les vieilles choses que les vôtres vous laissent. Elles savent peut-être avant vous qui vous êtes.
+]],
+})
+
+ns:AddStory(LANG, "byrok", {
+	title = "L'orc qui allait à la pêche",
+	text = [[
+Un orc nommé Byrok a combattu les démons, et y a laissé un œil. La guerre finie, il demanda une faveur à Thrall. Il voulait aller à la pêche.
+Ce n'est pas très glorieux. Il n'y a pas d'ennemi, à part le poisson. Mais il avait été esclave, et personne ne l'avait jamais laissé s'asseoir tranquille.
+Un matin, il trouva six hommes à son coin de pêche. Ils portaient le signe d'une lame ardente, et parlaient de tuer le chef de guerre.
+Il aurait pu filer sans bruit. Mais c'était son coin de pêche.
+Ils étaient trop nombreux, et il dut fuir, un couteau dans la jambe. Il courut jusqu'à tomber.
+Rexxar le trouva, et l'ourse Misha le porta jusqu'à Orgrimmar. Il donna l'alerte avant de laisser voir sa jambe.
+Il paraît qu'il est guéri. Et il tient à faire savoir que c'est toujours son coin de pêche.
+]],
+})
+
+ns:AddStory(LANG, "magna", {
+	title = "La Femme du puits",
+	text = [[
+Très haut dans les montagnes de Durotar, là où s'arrêtent les nuages, il y avait une cabane et un potager. Une vieille femme y vivait, très grande, et toujours pieds nus.
+Dame Jaina la découvrit par hasard, et se cacha derrière un sort pour l'observer. La vieille continua à tirer son eau. On n'apprend plus rien aux jeunes mages, dit-elle.
+C'était Aegwynn, la dernière grande Gardienne, la mère de Medivh. Elle avait combattu les démons huit cents ans. Tout le monde la croyait morte.
+Dans l'eau de son puits, elle avait vu mourir son fils. Elle passa des années à rassembler ses dernières forces, et les donna toutes pour le ramener.
+Il partit sauver le monde. Et elle retourna à ses choux.
+Si vous passez par là, et que quelqu'un critique votre magie, dites merci. Elle l'a bien mérité.
+]],
+})
+
+ns:AddStory(LANG, "jortas", {
+	title = "L'École de Jortas",
+	text = [[
+Bien avant les guerres, une jeune femme fut nommée Gardienne du monde. Ses maîtres n'en étaient pas ravis. Elle était seulement la meilleure, et ils auraient préféré un homme.
+Un jour, elle sentit une magie démoniaque dans un village nommé Jortas. Une créature, Zmodlor, s'était emparée de l'école, et il y avait des enfants dedans.
+La règle était claire. Observer, prendre des notes, demander conseil. Elle enfonça la porte.
+Ce soir-là, tous les enfants rentrèrent chez eux. Et le conseil la convoqua pour la gronder.
+Ce démon aurait pu nous apprendre beaucoup, dirent-ils. Le risque ne concernait que quelques enfants.
+C'était Aegwynn. Elle commit plus tard de terribles erreurs, et le monde entier les paya.
+Mais des familles n'existent que parce qu'un jour, elle n'a pas pris de notes. Il faudrait écrire les deux.
+]],
+})
+
+ns:AddStory(LANG, "invincible", {
+	title = "Le Poulain né en hiver",
+	text = [[
+Un jour de neige, un garçon sécha ses leçons pour voir naître un poulain, dans une ferme de Tirisfal. Il était gris, trempé, tout en jambes. Il le trouva beau.
+On le lui donna, et il le nomma Invincible. Ils ne se quittaient plus.
+Des années après, il le sortit en pleine tempête, sans bonne raison. Il y avait un muret qu'ils avaient sauté cent fois, et ce jour-là, il était couvert de glace.
+Le cheval se brisa les deux jambes avant. Le garçon lui tint la tête, et fit la seule chose qui restait à faire. Il ne se le pardonna jamais.
+On enterra Invincible à la ferme, et le garçon grandit. C'était Arthas.
+Et quand il eut vendu son âme, et put relever tous les morts qu'il voulait, il alla d'abord à cette petite tombe.
+C'est cela qui me fait frissonner, mes amis. Il n'a pas commencé par la haine.
+]],
+})
+
+ns:AddStory(LANG, "wicker", {
+	title = "Le Dernier Bel Automne",
+	text = [[
+Chaque automne, les gens de Lordaeron bâtissaient un géant d'osier. Ils lui confiaient tous leurs soucis de l'année, et y mettaient le feu.
+Une année, on demanda au prince de l'allumer. Il se tint devant la foule, sourit, et dit qu'il connaissait quelqu'un de mieux.
+Il tendit la main à une jeune femme blonde, qui étudiait la magie, et qu'il n'avait pas prévenue.
+Donne-leur du spectacle, souffla-t-il. Elle ferma les yeux, et le fit. Tout le champ cria de joie, et l'on acclama leurs deux noms.
+C'étaient Arthas et Jaina. Au milieu de l'hiver, il lui dit qu'il n'était pas prêt.
+Tous ceux qui étaient là sont morts, ou pire, sauf elle.
+Les Réprouvés brûlent encore l'homme d'osier. Quelques-uns restent un peu à l'écart, comme s'ils cherchaient à retrouver un air de musique.
+]],
+})
+
+ns:AddStory(LANG, "moroes", {
+	title = "Le Serviteur aux œillères",
+	text = [[
+L'intendant de Karazhan était un très vieil homme nommé Moroes, et il portait des œillères, comme un cheval de trait. Il en offrait à chaque invité.
+C'est que la tour était pleine de visions. Au détour d'un couloir, on croisait un roi qui n'était pas encore né. Un elfe repartit sans même finir l'escalier.
+Est-ce que les visions se réalisent ? lui demanda un jour un garçon.
+Moroes réfléchit. Un jour, dit-il, la cuisinière m'a vu casser un plat de cristal. Alors elle les a tous cachés.
+Des mois après, le maître en a réclamé un. Elle l'a sorti de sa cachette, et deux minutes plus tard je l'avais cassé. Tout à fait par accident.
+Et il alla mettre la table.
+Si vous passez à la tour, il vous conduira encore à votre place. À votre place, je ne resterais pas dîner.
+]],
+})
+
+ns:AddStory(LANG, "dice", {
+	title = "La Partie de dés",
+	text = [[
+Quand les orcs prirent Grim Batol, tous les nains ne partirent pas. Quelques-uns restèrent dans les tunnels, des années, sans soleil.
+Ils mangeaient des champignons, et quand le tabac manqua, ils les fumèrent aussi. Leur chef s'appelait Rom.
+Un jour, des étrangers eurent besoin d'un guide jusqu'au cœur de la montagne. C'était aller vers les trolls, les orcs, et sans doute la mort.
+Rom dit qu'il irait seul. Tous ses nains dirent qu'ils venaient. Il discuta, mais on ne discute pas avec un nain, et il en était un.
+Alors il demanda qui avait les dés.
+Il y avait là une elfe, et elle n'y comprenait rien. Ils lançaient, ils criaient, et les perdants maudissaient leur sort.
+Il lui fallut un moment pour voir que les perdants étaient ceux qui devaient rentrer, et rester en vie.
+]],
+})
+
+ns:AddStory(LANG, "eranikus", {
+	title = "Le Dragon qui avait honte",
+	text = [[
+Ysera, la reine des dragons verts, avait un compagnon qu'elle aimait, nommé Eranikus. Quand elle engloutit le temple du dieu du sang dans le marais, elle lui demanda de le surveiller.
+C'était un mauvais endroit pour rester assis si longtemps. Quelque chose monta du noir, et entra dans ses rêves.
+Ceux qui descendaient là rencontraient une chose cruelle qui avait sa forme, et la combattaient. Ils ignoraient que ce n'était que son cauchemar, qui marchait sans lui.
+On dit qu'une nuit il se réveillera à Reflet-de-Lune, fou furieux. Une prêtresse se tiendra devant lui, et ne frappera pas.
+Elle dira son nom, encore et encore, jusqu'à ce qu'il l'entende.
+Il redeviendra lui-même, et ce sera le plus dur, car il se souviendra.
+Pardonner à un dragon, c'est facile, mes amis. Le difficile, c'est qu'il y croie.
+]],
+})
+
+ns:AddStory(LANG, "skardyn", {
+	title = "Les Nains à écailles",
+	text = [[
+Vous savez que les Sombrefers attaquèrent Grim Batol, et que leur reine, en tombant, y laissa une malédiction. Les Marteaux-hardis quittèrent les lieux.
+Mais quelques Sombrefers ne purent sortir. Les portes se fermèrent derrière eux, et les lampes s'éteignirent.
+Ils étaient solides et têtus, alors ils survécurent. Ce fut leur malheur.
+Année après année, la montagne les travailla. Leur barbe tomba, et des écailles poussèrent à la place. Leurs dents s'allongèrent, et ils oublièrent comment se tenir droit.
+Les nains qui épient encore la montagne les appellent les skardyns. Ils portent des haches de la guerre des Trois Marteaux, bien aiguisées.
+Quelqu'un en captura un. La chose siffla et claqua des mâchoires. Et il vit qu'elle tenait sa hache à l'ancienne, comme son grand-père le lui avait appris.
+Il ne racontait jamais cela à jeun.
+]],
+})
+
+ns:AddStory(LANG, "stranger", {
+	title = "L'homme qui ne but qu'un verre",
+	text = [[
+Il y a à Theramore une auberge, la Plaie-du-Démon, avec un crâne de démon au-dessus du comptoir. C'est un bon endroit, et l'on y riait beaucoup.
+Un soir, un étranger entra. Il prit un whisky, et dit qu'il était pêcheur, et que la pêche était mauvaise.
+C'est que les orcs prennent les bonnes eaux, dit-il. Il soupira. Il n'éleva pas la voix.
+Un marchand avait entendu quelque chose de ce genre. Un soldat n'était pas d'accord. Quelqu'un tapa sur le comptoir.
+Une heure après, toute la salle hurlait contre les orcs, et personne ne vit que l'étranger était parti. Sans même un pourboire.
+Il ne pêchait guère, en vérité. Il travaillait pour un démon, et cela n'avait coûté qu'un whisky.
+Buvez donc avec les étrangers. Mais si la colère vous prend d'un coup, regardez qui vient de sortir.
+]],
+})
+
+ns:AddStory(LANG, "lostforest", {
+	title = "La Forêt partie dans la nuit",
+	text = [[
+En Durotar, il y a des falaises où vivent les lézards-tonnerre, et une forêt épaisse les y retenait.
+Un matin, un fermier nommé Tulk entendit une débandade. Avec ses fils, il détourna les bêtes des cultures, puis il monta voir la forêt. Il n'y avait plus de forêt.
+Rien que des souches, à perte de vue, coupées à la même hauteur. Ni sciure, ni trace de chariot.
+Les orcs dirent que c'étaient les humains, qui voulaient ce bois pour leurs navires. À Theramore, on dit que les orcs cherchaient la guerre.
+On en fut tout près. Puis dame Jaina alla voir elle-même, et sentit la magie.
+Un démon avait volé tous ces arbres. Il n'avait pas besoin de bois. Il voulait seulement que chacun regarde les souches, puis l'autre.
+La paix est comme une forêt, mes amis. On ne voit ce qu'elle retenait que lorsqu'elle n'est plus là.
+]],
+})
+
+ns:AddStory(LANG, "silverleaf", {
+	title = "La Feuille d'argent",
+	text = [[
+En Orneval, vous croiserez peut-être un elfe de la nuit qui ne dort pas. Il a deux dagues, et une petite feuille d'argent au bout d'une chaîne. Il s'appelle Vandel.
+Cette feuille, il l'avait offerte à son fils, pour ses trois ans. Il n'y eut pas de quatrième anniversaire.
+La Légion passa par son village. Un gangrechien trouva l'enfant avant lui. Il ne restait que la feuille.
+Les prêtresses et les druides lui ont dit que la douleur passerait. Il ne veut pas qu'elle passe. Il veut qu'on lui apprenne.
+Alors il cherche le seul qui ait jamais retourné le feu des démons contre eux. Il cherche le Traître.
+Certains ont voulu l'en dissuader. Je l'ai croisé une fois, et je n'ai pas essayé. Je lui ai demandé de me parler du petit.
+Il s'est assis, et il a parlé jusqu'à ce que le feu s'éteigne. J'espère qu'il s'en souvient, où qu'il soit.
+]],
+})
+
+ns:AddStory(LANG, "seerdream", {
+	title = "Le Rêve du voyant aveugle",
+	text = [[
+Le vieux Drek'Thar, des Loups-de-givre, a perdu ses yeux depuis longtemps. Mais il voit encore quand il dort, et il n'aime pas cela.
+On dit qu'un rêve lui viendra, vers la fin de sa vie. Il sera seul sur une montagne, sous un soleil trop proche, rouge comme une plaie.
+Il s'éveillera en hurlant. La terre pleurera, et le monde se brisera !
+Et le jeune orc qui veille sur lui remontera sa couverture, et lui dira que ce n'était qu'un cauchemar.
+Il le redira, encore et encore, et on lui sourira gentiment.
+Puis la mer se lèvera. Les Tarides se fendront en deux, et un dragon noir à la mâchoire de métal sortira de terre.
+Personne n'aura été cruel avec le vieil orc, mes amis. On aura seulement été gentil, et cela suffira. Quand vos anciens crient, levez-vous, et regardez dehors.
+]],
+})
+
+ns:AddStory(LANG, "theramore", {
+	title = "La Lumière violette",
+	text = [[
+Les dragons de bronze n'aiment pas qu'on leur parle de Theramore. Si vous insistez, ils détournent les yeux, et vous conseillent d'y aller bientôt.
+Un jour, disent-ils, un chef de guerre voudra effacer cette ville. Il l'assiégera, semblera perdre, et l'on criera de joie sur les remparts.
+Alors un dirigeable passera, et ne lâchera qu'une seule chose.
+Un mage aux cheveux roux l'attirera dans une tour, pour la retenir aussi longtemps qu'il pourra. Il poussera une femme à travers une porte de lumière, et pensera à ses fils.
+Il y aura un grand éclair violet, puis plus aucun bruit.
+La femme reviendra chercher ses amis. Ses cheveux seront devenus blancs, et il ne restera que de la poussière, très jolie.
+C'était elle qui voulait toujours la paix. Souvenez-vous-en, quand on vous dira qu'elle est dure.
+]],
+})
+
+ns:AddStory(LANG, "runespear", {
+	title = "La Lance brisée",
+	text = [[
+Les esprits de Mulgore ont montré une chose aux anciens des taurens, et ils ne la disent pas à Cairne. Moi non plus, je ne la dirais pas.
+Un nouveau chef de guerre viendra, jeune, fier et bruyant. Et Cairne Sabot-de-Sang sera le seul à oser lui dire qu'il a tort.
+Ils régleront cela dans l'arène, selon l'ancienne loi. Cairne portera la lance de ses pères, couverte de runes. Il sera vieux, mais il gagnera.
+Puis une hache l'égratignera à peine, et ses bras deviendront lourds. Celle qui aura béni la hache y aura mis du poison au lieu de l'huile.
+Le jeune n'en saura rien. Il apprendra la vérité trop tard, et n'en sera jamais lavé.
+La lance sera brisée, et le fils en gardera les morceaux.
+Si vous croisez Cairne, mes amis, ne dites rien. Restez seulement le temps de finir la pipe.
+]],
+})
+
+ns:AddStory(LANG, "magni", {
+	title = "Le Roi qui écouta la pierre",
+	text = [[
+Le roi Magni de Forgefer a perdu un frère dans le nord, et une fille dans les feux de Rochenoire. Il rit fort, et reste tard à la forge.
+On raconte une histoire sur sa fin, et les prêtres nous prient de ne pas la répandre.
+Un jour, le monde souffrira, et le sol tremblera sous la ville. On lui apportera une vieille tablette, et un rituel pour ne faire qu'un avec la montagne.
+On croira que c'est une façon de parler.
+Le roi boira la potion, au plus profond de la vieille ville, et dira les mots. Et la pierre le prendra au mot.
+Il deviendra diamant, là où il se tient, avant que quiconque ait pu crier.
+Certains disent qu'il ne fera que dormir. Que le monde avait besoin de quelqu'un pour l'écouter. Et cet homme-là, trouvez-vous, n'est-il pas seul depuis trop longtemps ?
+]],
+})
+
+ns:AddStory(LANG, "greymane", {
+	title = "Le Royaume derrière le mur",
+	text = [[
+Après la Deuxième Guerre, le roi Genn Grisetête en eut assez de payer pour les malheurs des autres. Il bâtit un mur en travers de son royaume, et ferma la porte.
+Quand vint la peste, des gens y frappèrent. La porte resta close. Gilnéas se débrouillerait seule.
+Vous pouvez aller à ce mur, dans la forêt des Pins-Argentés, et y coller l'oreille. Des voyageurs disent avoir entendu hurler.
+Voici ce que disent les voyants. Ce mur devait garder un monstre dehors, et un jour, ils verront qu'il est du mauvais côté.
+La malédiction ira de maison en maison, et n'épargnera pas le roi. Puis le mur tombera, et ceux qui en sortiront ne seront plus tout à fait des hommes.
+Il leur faudra frapper à la porte des autres. Et c'est une elfe, venue du bout du monde, qui ouvrira.
+Elle ne parlera même pas du mur.
+]],
+})
+
+ns:AddStory(LANG, "longsleep", {
+	title = "Le Long Sommeil",
+	text = [[
+L'archidruide Malfurion dort depuis des années, et nul ne peut l'éveiller. À Darnassus, on vous dira qu'il voyage dans le Rêve.
+Mais dans les refuges des druides, quand les lampes baissent, on murmure autre chose.
+Il y serait prisonnier. Son plus vieil ennemi l'aurait changé en arbre, et il se tordrait un peu plus chaque jour.
+Une nuit, le sommeil se répandra. Dans chaque ville, des gens se coucheront et ne se lèveront plus, et les autres n'oseront plus fermer les yeux.
+Et l'aide viendra d'une orque que personne n'attend. Elle aura une vieille hache de bois, faite jadis pour son oncle.
+On lui dira d'abattre un arbre. Elle sera tout près de se tromper d'arbre.
+Puis il s'éveillera, et verra d'abord Tyrande. Elle l'attend depuis dix mille ans. Elle a deux ou trois choses à lui dire.
+]],
+})
+
+ns:AddStory(LANG, "earthwarder", {
+	title = "L'orc qui réveilla les dragons",
+	text = [[
+Vous croyez que les grands dragons savent tout. Ceux de bronze savent bien que non, car ils ont vu la fin.
+Un jour, les Aspects auront perdu tout espoir. La reine rouge s'assiéra seule parmi les pierres mortes de Désolace, et demandera qu'on l'y laisse.
+Et un orc viendra s'asseoir près d'elle. Ce sera un chaman, et personne ne lui aura dit comment on parle à une déesse.
+Alors il lui parlera de ses propres morts. Il lui montrera un gland. Il y a une forêt là-dedans, dira-t-il, et elle ne le sait pas encore.
+Elle se lèvera. Et à la fin des temps, il leur manquera un cinquième, à la place de celui qui les a trahis. Ce sera ce même orc.
+Ils gagneront, et les dragons y perdront tous leurs pouvoirs.
+Ne soyez pas tristes. Ils gardaient seulement le monde en attendant que nous soyons assez grands. J'espère qu'ils ont raison.
+]],
+})
+
+ns:AddStory(LANG, "sunwellgirl", {
+	title = "La Fille qui était un puits",
+	text = [[
+Le Puits de soleil des hauts-elfes est mort. Tout le monde vous le dira. Arthas l'a corrompu, et le prince des elfes a détruit ce qui restait.
+Mais peut-on vraiment détruire tant de lumière ? Un très vieux dragon vous dira que non. Il ne vous dira pas ce qu'il en a fait.
+On raconte qu'il y a une fille, quelque part au sud de Lordaeron. Elle est blonde, elle aime rire, et se rappelle des parents très doux.
+Elle ne s'est jamais demandé pourquoi les fleurs se tournent vers elle.
+Un jour, un jeune dragon bleu tombera du ciel, près de sa porte, et elle le soignera. Il l'aimera avant de savoir ce qu'elle est.
+Puis ils viendront tous la chercher, les morts, les elfes et les démons.
+Il lui faudra choisir entre être une fille et être une lumière. Ceux qui disent savoir ce qu'elle fera n'ont jamais l'air heureux.
+]],
+})

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Fifty-three new legends, in English and French, inspired by the Warcraft novels (160 in all), eight of them prophecies
+- A window to choose a legend, by category or by searching for a word, and to read it before telling it. It replaces the long menus. Also opens with /sawl library
+
 ## 1.2.0
 
 - Each legend now ends with an emote picked at random, in English and French: gazing into the fire, stirring the embers, closing the old book...

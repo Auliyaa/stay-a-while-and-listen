@@ -1626,3 +1626,744 @@ Nobody knows why. Some say it is waiting for spring.
 I say someone loved someone very much, friends, and has not finished saying so.
 ]],
 })
+
+ns:AddStory(LANG, "boar", {
+	category = "ancient",
+	title = "The Boar Who Broke the Line",
+	text = [[
+When the Legion first came, the mortals held for as long as they could. Then the old gods of the wild walked out of the trees.
+In front of them all ran Agamaggan, a boar as tall as a tower, with a coat of thorns.
+He did not slow down for the demons. He went through them, and he carried some of them away on his back.
+For a while it looked as if he might run all the way to the queen's palace.
+But there were always more. They climbed on him like dogs, a hundred at a time, until his legs gave way.
+Where his blood fell, they say, great thorns grew out of the ground, and his children, the quilboar, live among them to this day.
+You have seen them in the Barrens, those vines as thick as houses. Do not cut one for your fire.
+]],
+})
+
+ns:AddStory(LANG, "goldrinn", {
+	category = "ancient",
+	title = "The White Wolf",
+	text = [[
+Goldrinn was the greatest of wolves, white as the moon, and he bowed to nobody. The moon herself had asked him twice.
+But when the demons came, he answered without being called, and every wolf in the world ran behind him.
+They pulled down monsters ten times their size. And the monsters kept coming.
+At last a demon climbed onto the white wolf's back, and struck him in the spine.
+The elves tell of a little brown wolf who jumped higher than any wolf can jump, to pull that demon off. He was too late, and he did it anyway.
+Goldrinn fell. But anger like that does not lie down with the body.
+Some druids tried to borrow it once, and they forgot how to give it back. So when a wolf looks at you a little too long, be polite.
+]],
+})
+
+ns:AddStory(LANG, "aviana", {
+	category = "ancient",
+	title = "The Seed of the Mother Tree",
+	text = [[
+There was once a tree so tall that nobody had ever seen its foot. It was called G'Hanir, and every bird in the world had been hatched there.
+Its lady was Aviana, who had wings herself, and knew each of her birds by name.
+When the demons came, she flew at them with all her children around her. Eagles went, and owls, and even the sparrows.
+Aviana was killed in that battle. And far away, on its mountain, the great tree died in the same hour.
+But a tree like that does not leave without a word. It left one seed.
+When the war was over, a dragon planted that seed on Mount Hyjal, beside a new lake.
+You know what grew from it. It was the World Tree. So the elves lived ten thousand years in the shade of a bird's nest.
+]],
+})
+
+ns:AddStory(LANG, "shandris", {
+	category = "ancient",
+	title = "The Girl from Ara-Hinam",
+	text = [[
+During the first war against the Legion, a young priestess was tending the refugees, and she found a girl sitting alone.
+The girl's name was Shandris Feathermoon, and she came from a village called Ara-Hinam.
+She had been with a friend when the demons came. She wanted to run home, and someone caught her arm, and made her run the other way.
+I should have gone back, she kept saying. I should have gone back.
+The priestess knew what had happened to Ara-Hinam. She did not say it. She only asked the girl if anyone was looking after her, and nobody was.
+So the priestess did. Her name was Tyrande Whisperwind.
+That girl is the general of the Sentinels now, and she has not lost a child to the demons since. She runs toward the village, every time.
+]],
+})
+
+ns:AddStory(LANG, "blueeggs", {
+	category = "ancient",
+	title = "The Eggs in the Cold Cave",
+	text = [[
+When Neltharion betrayed the dragons, he killed nearly all of the blue ones in a single moment.
+They had left their eggs behind, in a cave full of pale light. There were hundreds. And there was nobody left to keep them warm.
+Some days later a stranger in a grey hood walked in, alone. He laid his hand on the first egg, and it was dead. So was the second.
+He could have stopped there. He went on, one egg after another, through the whole cave.
+And here and there, very faintly, something moved under his palm. He marked each of those with a little golden light.
+There were not many. When he had finished, he stood and looked at them for a long time.
+Nobody knows for certain where he took them. But there are still blue dragons in the sky, friends. Someone counted to the end.
+]],
+})
+
+ns:AddStory(LANG, "meklo", {
+	category = "ancient",
+	title = "The Goblin Who Dressed a Dragon",
+	text = [[
+You have heard that Deathwing's skin is held together with metal plates. Have you ever wondered who put them on?
+Deep in his mountain, the black dragon kept goblins, with furnaces as big as houses. Their foreman was called Meklo.
+The power in the dragon was tearing him open, so he told Meklo to bolt him shut.
+Meklo looked at the wounds, and clicked his tongue, like a tailor with a difficult customer.
+He told the dragon that the first plates had cracked, and that he had warned him about that. The dragon told him to hurry, or be eaten.
+So they heated the metal until it was white, and they hammered it into the hide of the most terrible creature alive.
+History does not say if Meklo was ever paid. But those plates have held for ten thousand years. That is what I call good work.
+]],
+})
+
+ns:AddStory(LANG, "twofriends", {
+	category = "ancient",
+	title = "Two Friends",
+	text = [[
+Before the dragons were dragons, when they were only hungry beasts in the north, there was a clever blue one called Malygos.
+One day three others fell on him from above, and he was losing.
+Then something grey came out of the sky like a rock, laughing, and hit the biggest of them in the side.
+You want to fight? it said. Fight me! It was Neltharion. He had not been asked, and he did not know why the others were fighting. He just liked the odds.
+They were friends from that day. Together they brought down Galakrond, and together they were made into Aspects.
+You know what Neltharion became. And you know whose family he burned first.
+Malygos did not speak for ages after that. People say that he was mourning his children. I think that he was also mourning the one who laughed.
+]],
+})
+
+ns:AddStory(LANG, "talonixa", {
+	category = "ancient",
+	title = "The Charge of Talonixa",
+	text = [[
+You know that five young beasts killed Galakrond. Few remember that someone had tried before them, with an army.
+Her name was Talonixa. She was golden, and huge, and she breathed lightning, and she had never lost a fight.
+She gathered every hunter in the north. A small blue one named Malygos told her to fly high, and to wait. She told him that he was afraid.
+They were ambushed on the way, by the dead, and three out of four were lost. She called it a victory.
+Then Galakrond stood up. She flew straight at his face, and struck him with all of her lightning. He blinked.
+He closed his mouth on her, and he did not even trouble to chew.
+Those who had listened to the small blue one were still alive. The next time, they went without an army, and they took a plan.
+]],
+})
+
+ns:AddStory(LANG, "amber", {
+	category = "ancient",
+	title = "The Eyes of Amber",
+	text = [[
+All the night elves used to have silver eyes. Once in a great while, a child was born with eyes of amber, and it meant that he was promised to great things.
+There were twin brothers in Suramar, and only one of them had those eyes. His name was Illidan.
+Everyone he met told him that he had a destiny. Nobody ever said what it was.
+So he went to learn from the forest god, Cenarius, along with his brother Malfurion.
+Malfurion sat in the grass, and he listened, and the grass answered him. Illidan sat beside him, and it was only grass.
+He tried hard, friends. People forget that part. The god told his brother kindly that this was not his road.
+And Illidan walked away to look for a road big enough for his eyes. If you have a child, be careful what you promise him.
+]],
+})
+
+ns:AddStory(LANG, "huln", {
+	category = "ancient",
+	title = "The Spear That Told Its Own Story",
+	text = [[
+When the night elves were losing the war against the demons, a tauren came to their camp, and the lords held their noses.
+His name was Huln Highmountain, and he spoke for all the tribes. In his beard were many braids, one for every enemy he had beaten.
+He carried a spear with a point like an eagle's beak, and its shaft was wrapped in hide, from one end to the other, and covered in writing.
+It was the story of the spear. Who had made it, and who had carried it, and what each of them had done.
+An elven lord told him that the tauren were not needed. Huln did not get angry. He stood there, like a hill, until they needed him.
+It did not take long.
+There is a lesson in that spear. Every one of us gets a little piece of the hide. Try to write something that the next one will like to read.
+]],
+})
+
+ns:AddStory(LANG, "caged", {
+	category = "ancient",
+	title = "Soup for a Monster",
+	text = [[
+In the city of Suramar, ten thousand years ago, there was a cage in the main square, and in it was a green monster that nobody could name.
+The crowd came to stare. A rich man poked it with his golden stick.
+A young novice from the temple saw two empty bowls on the ground, and she asked the guard why nobody had filled them. He had no orders, he said.
+She told him that you do not need orders for that. She went and bought soup, and meat, and a jug of water.
+The guard said that it would tear her arm off. She knelt down, and held out the bowl.
+The monster took it from her fingers very gently. When he had drunk, he wiped his mouth, and he said one word. Good.
+She was Tyrande. He was Broxigar, and before the end he would leap at a god for people like her. It started with soup.
+]],
+})
+
+ns:AddStory(LANG, "ninepaces", {
+	category = "ancient",
+	title = "Nine Paces",
+	text = [[
+How big is ten thousand years? I can tell you. It is nine paces long.
+That was the cell of Illidan, deep under Hyjal. Nine steps, and a wall. Then nine steps back.
+He could see nothing, and he did not need to. He knew each stone by the sound of his foot on it.
+Only his jailers ever spoke to him, and Maiev more than the others, and never kindly. He passed the centuries planning what he would do to all of them.
+Then one night there was a step outside, and someone said his name. It was Tyrande, whom he had loved when they were young.
+And all of those beautiful plans went out of his head at once. He was ashamed of it afterwards.
+She had come because she needed a weapon. But I have always thought that he heard something else, for as long as it takes to walk nine paces.
+]],
+})
+
+ns:AddStory(LANG, "tyranastrasz", {
+	category = "wars",
+	title = "The Oldest Dragon",
+	text = [[
+When the orcs held the red dragons in Grim Batol, the queen had one old consort left. The jailers called him Tyran, because his whole name took too long.
+He was centuries older than she was, and he was dying of it. Every morning they came to see if he was still breathing.
+At last the orcs moved their prisoners out onto the road. And Deathwing came down from the clouds, to steal the queen's eggs.
+Nobody could stop him. He took one wagon, and he turned back for the next one.
+Then he saw something red, climbing toward him, very slowly.
+Are you not dead yet? asked Deathwing. Give back the eggs, said Tyran.
+He could not win. He was not even fast enough to try. But it cost the black dragon time, and that day time was everything. And his name was Tyranastrasz, friends. We can take the time to say it.
+]],
+})
+
+ns:AddStory(LANG, "lifebinder", {
+	category = "wars",
+	title = "The Queen Under the Mountain",
+	text = [[
+For years, the Horde rode red dragons into battle. Those dragons were born slaves, and their mother was a prisoner in Grim Batol.
+Her name was Alexstrasza, and every living thing is a little bit her child.
+A one-legged orc named Nekros guarded her with a golden disc that could bring any dragon to its knees. He did not know who had made it.
+Once, she refused to eat, so that there would be no more eggs. He broke one in front of her. She ate.
+Then a human mage named Rhonin got into the mountain, with an elf and a dwarf. They took the disc, and no axe could scratch it.
+But Rhonin had a black scale, from the dragon who had forged it. It went through the gold like butter.
+Every dragon in the world felt it. Nekros felt it too, for a moment. The queen was looking at him.
+]],
+})
+
+ns:AddStory(LANG, "blackarmor", {
+	category = "wars",
+	title = "The Black Armour",
+	text = [[
+Orgrim Doomhammer had lost his war, his Horde, and his freedom. He escaped, and he lived alone for years, and wore his black armour every day.
+Then he heard of a young orc, raised by humans, who wanted to free the camps. He went to look at him, without giving his name, and he insulted him until they fought.
+The young one won. So Orgrim got up, and laughed, and told him who he was.
+They broke open the camps together, one after another. At the last of them, a knight put a lance through his back.
+He told the young orc to take the armour. Thrall said that he was not worthy of it, and that he was afraid. Good, or something like it, said the old warrior.
+There was a hole in the back of the breastplate. Thrall wore it as it was.
+He wears it still. Everyone sees the armour. The ones who follow him have seen the hole.
+]],
+})
+
+ns:AddStory(LANG, "child", {
+	category = "wars",
+	title = "The Boy in the Sack",
+	text = [[
+When Thrall was only a runaway slave, he went to find Grom Hellscream, and Grom's warriors decided to test him.
+They made him fight three of them, one after the other, and he won. Then they threw a sack on the ground, and there was a human boy tied up in it.
+He will grow up to kill orcs, they said. Kill him first.
+Thrall had every reason to hate humans. He still had the scars. He looked at the boy, and he put down his axe.
+If he comes at me one day with a weapon, he said, I will meet him then. I do not kill children. And he waited to die for it.
+Then there was a terrible scream, and Grom himself walked out of the dark. He asked just one question. Where did you learn mercy?
+They took the boy home to the edge of his woods. I wonder what became of him. I wonder what he tells his children about orcs.
+]],
+})
+
+ns:AddStory(LANG, "thirdfleet", {
+	category = "wars",
+	title = "The Third Fleet",
+	text = [[
+In the Second War, the ships of Kul Tiras had never been beaten, and Admiral Proudmoore's eldest son sailed with the third fleet.
+His name was Derek. One day the lookout, an old friend of his, stopped answering. So Derek climbed up the mast to see if he was ill.
+The man was not ill. He was too frightened to speak. He could only point at the north.
+There were some dots coming out of the clouds. Derek had good eyes. He was the first sailor in the world to see a red dragon with an orc on its back.
+There were six ships in the third fleet, and six dragons. They only needed to pass over once.
+The admiral saw it through his spyglass, from far away. He gave his next order in a steady voice.
+People say that he became a hard man. They should say on what day.
+]],
+})
+
+ns:AddStory(LANG, "urn", {
+	category = "wars",
+	title = "The King's Ashes",
+	text = [[
+After Arthas murdered his father, a few paladins gathered up the old king's ashes, and they put them in an urn. Uther the Lightbringer stood guard over it.
+Then Arthas came for it, with an army of the dead.
+Uther thought that the boy had come to insult his father's memory one last time. It was worse than that. He had no interest in the ashes at all.
+He only needed the pot. His master wanted a good strong jar to carry the bones of a necromancer.
+Uther had taught him to hold a hammer, and he had loved him like a son. They fought, and the Light burned bright around the old man, and for a moment he was winning.
+Then it was over, and Arthas emptied his father out on the ground.
+They built a fine tomb for Uther, up near Andorhal. People of both sides leave flowers there. He would have been surprised by some of them.
+]],
+})
+
+ns:AddStory(LANG, "darkhan", {
+	category = "wars",
+	title = "The Key of Three Moons",
+	text = [[
+The gate of Quel'Thalas could not be broken. It could only be opened, with a key made of three crystal moons, and each was hidden in a different temple.
+Nobody outside the kingdom knew that. So when Arthas went straight to the first temple, the elves understood that one of them had talked.
+His name was Dar'Khan Drathir. He was a clever mage, and he thought that his people had never noticed it enough.
+The Scourge had promised him the power of the Sunwell. For that he sold the moons, and the gate, and everyone behind it.
+He was standing by the well, smiling, when Arthas got there. He had very clean hands.
+Then he tried to cheat Arthas as well, and he died on the same sword as all the others.
+So nine elves out of ten were killed, because one of them wanted to be admired. When a clever friend goes quiet, ask him how he is.
+]],
+})
+
+ns:AddStory(LANG, "anasterian", {
+	category = "wars",
+	title = "The Old King on the Ice",
+	text = [[
+Anasterian Sunstrider had been king of the high elves for nearly three thousand years, and his white hair reached down to his feet.
+When Arthas froze the sea to reach the Sunwell, the old king walked out alone to meet him on the ice.
+He carried Felo'melorn, the sword of his fathers. He knew that he was too old. He burned the ice bridge anyway.
+Arthas charged him. The king knelt, faster than anyone could see, and cut the legs from under that dead horse.
+And the prince, who had murdered his own father without a tear, cried out in pain. For a horse.
+That was all the king could do. The old sword broke on Frostmourne, and he fell with it.
+But he had learned something that all the armies of the living did not know. There was still something in there that could be hurt.
+]],
+})
+
+ns:AddStory(LANG, "firstpaladins", {
+	category = "wars",
+	title = "The First Five",
+	text = [[
+At the start of the Second War, an old archbishop presented four young men in shining armour, and he was as proud as a father. A fifth joined them soon after.
+They were the first paladins, the Knights of the Silver Hand. Let me tell you what became of them.
+Uther taught a prince to hold the Light, and the prince killed him.
+Gavinrad met that same prince on the road, and he told him what he thought of him, and it was the last thing that he said.
+Turalyon led an army through the Dark Portal, and he never came back.
+Saidan Dathrohan lives in Stratholme. At least, something there has his face.
+And the fifth was thrown out in disgrace, for keeping his word to an orc. He is an old man now, and he fishes by a river in the plaguelands. He is Tirion Fordring. Watch the river, friends. There is still one left.
+]],
+})
+
+ns:AddStory(LANG, "gorefiend", {
+	category = "wars",
+	title = "Dead Men's Armour",
+	text = [[
+After Stormwind fell, Orgrim Doomhammer killed the warlocks who had poisoned his people. Then he found that he had no magic left to win a war with.
+Gul'dan bowed very low, and he promised him new warriors.
+He went out to the battlefield and gathered the fallen knights of Stormwind, still in their armour. Then he called back the dead warlocks, and he put them inside.
+The first to stand up was Teron Gorefiend. I killed you with my own hands, said Doomhammer. Yes, said Gorefiend, and we can all be useful to the Horde.
+They rode in front of the army, wrapped in cloth, so that nobody would ask whose faces those were.
+But some widow in the lines of the Alliance must have known a walk, or a shield, or a way of sitting on a horse.
+Those were the first death knights. The Lich King only stole the idea.
+]],
+})
+
+ns:AddStory(LANG, "thoras", {
+	category = "wars",
+	title = "The Man Who Closed the Pass",
+	text = [[
+You know that the king of Alterac sold his mountains to the Horde. You may not know who took them back.
+Thoras Trollbane was king of Stromgarde, next door. He had a big voice and a bad temper, and he had never liked his neighbour.
+A messenger told him that the orcs were pouring down on Lordaeron. He thought about it for a minute. Then he understood, and he chopped his own table in half.
+He did not write to the other kings, and he did not wait to be asked. He took his men up into the snow, on foot, the way that goats go.
+They fell on the orcs in the high passes, and they shut them, one by one, with half the Horde still on the wrong side.
+The city was saved by a wall, and by some heroes. And it was saved by an angry man who knew the paths.
+Be good to your neighbours. But do learn where their gates are.
+]],
+})
+
+ns:AddStory(LANG, "refugee", {
+	category = "wars",
+	title = "The Prince Without a City",
+	text = [[
+When Stormwind burned, its little prince was put on a boat with the others. His father had been murdered, and nobody had time to explain.
+He rode for days beside Lord Lothar, and he did not say a word. The people whom they passed bowed to him, and he did not seem to know why.
+In Lordaeron there was another prince, a few years younger, with yellow hair. He heard the news, and he cried for a boy he had never met.
+He showed the stranger where the training swords were kept, and they hit each other until it hurt less.
+One day the elder one went home, and he rebuilt his city. The younger one waved, and he promised that they would always be friends.
+The first was Varian Wrynn. The second was Arthas Menethil.
+One of those boys had lost everything, and the other had everything still to lose. If you had been there, would you have known which one to watch?
+]],
+})
+
+ns:AddStory(LANG, "lirath", {
+	category = "wars",
+	title = "Lirath's Dance",
+	text = [[
+Everyone knows the three Windrunner sisters, Alleria, Sylvanas and Vereesa. They had a little brother, and his name was Lirath.
+He wanted to be a ranger, like them. But what Alleria remembered was a day in the woods, when somebody was playing the flute, and he was dancing under the golden leaves.
+Then the Horde burned its way through that forest. Lirath died there, and so did aunts, and uncles, and cousins, too many to name.
+After the war, Alleria went on hunting orcs. When there were no more orcs in the plains, she went to look for them in the mountains.
+A man loved her, and she pushed him away. It took him two years to find the right question. Would Lirath have wanted this?
+She sat down in the grass, and at last she wept.
+So here is my advice, if you carry somebody with you. Carry the dancing.
+]],
+})
+
+ns:AddStory(LANG, "lastgryphon", {
+	category = "wars",
+	title = "The Last Gryphon Through",
+	text = [[
+In Stormwind, at the city gate, there are five great statues. Children climb on them. They are people who went through the Dark Portal, and did not come home.
+They had gone to stop the orcs from opening more doors. And they were too late, and that whole world began to tear itself apart.
+If the portal stayed open, ours would be torn apart with it. It could be closed from our side, or from theirs. There was no time to come back.
+So Khadgar the mage closed it from theirs, and Turalyon, Alleria, and the rest of them held the steps for him.
+At the very last moment, they put a satchel in the hands of a young dwarf, and told him to fly.
+His gryphon came out through the arch while it was falling. Then there was nothing behind him but a hill.
+Nobody saw them die, friends. I just thought that I would mention it.
+]],
+})
+
+ns:AddStory(LANG, "skyree", {
+	category = "wars",
+	title = "The Gryphon Who Wept",
+	text = [[
+Kurdran Wildhammer went through the Dark Portal on the back of Sky'ree, the finest gryphon that ever flew.
+In a battle over there, he was struck out of the saddle, and he fell among the orcs. By nightfall his friends had given him up for dead.
+But Sky'ree came back to the camp alone, and she had his hammer. She had gone down for it, through the arrows.
+That night the soldiers heard someone crying, and they went to see. It was the gryphon.
+A stranger asked what was wrong with the animal. A dwarf told him, very roughly, that she was not an animal, and that she had a name.
+They found Kurdran in the end, down in the tunnels where the orcs had chained him. He was hurt, and he was in a filthy temper.
+The first thing that he asked for was his hammer. But they say it was not the hammer that he talked to, all that evening.
+]],
+})
+
+ns:AddStory(LANG, "kilrogg", {
+	category = "wars",
+	title = "The Eye That Saw the End",
+	text = [[
+The orcs of the Bleeding Hollow have a strange custom. A warrior who wants to be chief must give up one of his eyes.
+In return, that eye shows him his own death. After that, he never needs to be afraid of any other.
+Kilrogg Deadeye gave his when he was young, and he told nobody what he had seen. He fought in two wars, and he never hurried.
+He was an old man when his last battle came. He was told to hold a door, in a tomb, while the others got away.
+A human captain was in front of him, a good one. Kilrogg told him his name, very politely, and then they began.
+When the sword finally reached him, he fell on his knees, and he smiled. The captain thought about that smile for a long time, and then he saluted him.
+I would not want to know my own end. But I would like to meet it as he did, like someone who is right on time.
+]],
+})
+
+ns:AddStory(LANG, "danath", {
+	category = "wars",
+	title = "Danath's Lads",
+	text = [[
+When the Dark Portal opened for the second time, a captain named Danath rode out ahead of the army, with the youngest soldiers of Stormwind.
+They were half trained, and very cheerful. He called them his lads.
+The orcs were waiting for them in the valley. In a few minutes it was plain that nobody was going to win anything there.
+Somebody had to warn the fortress, and only one of them had a horse that was fast enough. So the lads closed up behind him, and they told their captain to go.
+He went. He heard it all the way up the road.
+Because of him the gates were shut in time. Everybody told him that he had done the right thing, and he had.
+Later he passed through a place where the dead walk, and they came and touched him on the forehead. He said that he was sorry. They say it was the only time that he ever saw them smile.
+]],
+})
+
+ns:AddStory(LANG, "unwanted", {
+	category = "wars",
+	title = "The Prophet Nobody Wanted",
+	text = [[
+Shortly before the plague, a ragged man in a cloak of feathers went to see the king of Lordaeron. Take your people and sail west, he told him. The king had him shown out.
+So he went to Dalaran, where the wisest men in the world live. The archmage Antonidas told him that he was very busy.
+The stranger sighed, and said that he had wasted his time. Then he turned into a raven, and he flew off.
+But he had not wasted it. There was a girl there, an apprentice, and she was not supposed to be listening. She had made herself invisible behind a tree.
+When he found her again, she packed a bag. She took everyone who would follow her, and they sailed west.
+The king is dead, and so is the archmage, and their cities are gone. The girl was Jaina Proudmoore.
+Important people have a great deal to do. If you ever have a message for the world, make sure that somebody's apprentice is behind the tree.
+]],
+})
+
+ns:AddStory(LANG, "oldman", {
+	category = "wars",
+	title = "The Old Man Under the Red Sky",
+	text = [[
+On his first night in the tower of Karazhan, young Khadgar opened a wrong door, and he walked into a battle.
+The sky was red. There were soldiers all around him, very few, and green creatures were coming over the hill. In that tower, you see, the past and the future leak through the walls.
+At the head of the soldiers stood an old mage with a white beard, and he looked straight at the boy, as if he could see him.
+What frightened Khadgar was not the monsters. It was that the old man had his eyes.
+Before a year had passed, he had fought his own master, and a spell had stolen his youth. He was seventeen, and he had a white beard.
+He knew then what was coming. He knew the hill, and the colour of the sky.
+And when the day came to walk through the Dark Portal, he could have stayed at home. He looked up at that red sky, and he went to stand in his place.
+]],
+})
+
+ns:AddStory(LANG, "crescent", {
+	category = "tales",
+	title = "The Silver Crescent",
+	text = [[
+In the fortress of Durnholde, a servant's daughter used to hide letters inside the books that were sent to a young gladiator. He was an orc, and his name was Thrall.
+She was called Taretha. They were friends for years before they ever spoke.
+On the night that she helped him to escape, she gave him her necklace, a small silver moon. There is an old tree, she told him, that was split by lightning. If you ever need me, leave this in the trunk, and I will come.
+Long after that he came back, with an army behind him, and he put the silver moon in the tree. And she came.
+He begged her to leave with him. She said that if she did, her master would punish her family. So she walked back.
+Her master had her followed. She did not live until morning.
+The castle is a ruin now. But I have heard that the tree is still there, and sometimes there are flowers in it.
+]],
+})
+
+ns:AddStory(LANG, "blanket", {
+	category = "tales",
+	title = "What the Blanket Remembered",
+	text = [[
+For many years, the Frostwolves did not know what had become of their chief. Durotan had gone out into the snow with his wife and his baby, and they had not returned.
+Then the wolves found a young stranger, half frozen in a storm, and they brought him in. The only thing he had from his childhood was a scrap of blue cloth, with a white wolf on it.
+The shaman of the clan was old Drek'Thar, and he was blind. He took the cloth in his hands, and he was silent for a while.
+You see, it was woven from the wool of mountain goats. It had been alive once, and what has been alive remembers.
+It remembered blood. It remembered being lifted, by hands that were not green.
+Drek'Thar could not see the boy's face. He did not need to. You are the son of Durotan, he said.
+Keep the old things that your people leave you, friends. They may know who you are before you do.
+]],
+})
+
+ns:AddStory(LANG, "byrok", {
+	category = "tales",
+	title = "The Orc Who Went Fishing",
+	text = [[
+There is an orc named Byrok who has fought demons, and lost an eye to them. When the war was over, he asked Thrall for a favour. He wanted to go fishing.
+It is not a glorious thing. There is no enemy, unless you count the fish. But he had been a slave, and nobody had ever let him sit still.
+One morning he found six men at his fishing hole. They wore the sign of a burning blade, and they were talking about killing the warchief.
+He could have crept away. But it was his fishing hole.
+There were too many of them, and he had to run for it, with a knife in his leg. He ran until he fell down, and then he crawled.
+Rexxar found him, and the bear Misha carried him all the way to Orgrimmar. He gave his warning before he let them look at the leg.
+They tell me that he is healed now. And he would like everyone to know that it is still his fishing hole.
+]],
+})
+
+ns:AddStory(LANG, "magna", {
+	category = "tales",
+	title = "The Woman at the Well",
+	text = [[
+High in the mountains of Durotar, where the clouds stop, there was a small house with a vegetable garden. An old woman lived there, very tall, and always barefoot.
+Lady Jaina found her by chance, and hid behind a spell to watch her. The old woman went on drawing her water. They teach young mages nothing nowadays, she said.
+It was Aegwynn, the last great Guardian, and the mother of Medivh. She had fought demons for eight hundred years. Everybody believed that she was dead.
+She had seen in the water of her well how her son was killed. She spent years gathering her last strength, and she used all of it to bring him back.
+He went out and saved the world. And she went back to her cabbages.
+She did not think that it made up for the rest. But if you take that road, and somebody there finds fault with your magic, say thank you. She has earned it.
+]],
+})
+
+ns:AddStory(LANG, "jortas", {
+	category = "tales",
+	title = "The School at Jortas",
+	text = [[
+Long before the wars, a young woman was named Guardian of the world. Her masters were not pleased about it. She was only the best, and they had hoped for a man.
+One day she smelled demon magic in a village called Jortas. A creature named Zmodlor had taken hold of the school, and there were children inside.
+The rule was clear. She should have watched, taken notes, and asked for advice. She kicked the door in.
+Every child went home that night. And the council called her in to scold her.
+You could have questioned that demon, they said. We might have learned a good deal. It was only a risk to a few children.
+Her name was Aegwynn. She made terrible mistakes, later on, and the whole world paid for them.
+But somewhere there are families who only exist because, just once, she did not take notes. I think that both things should be written down.
+]],
+})
+
+ns:AddStory(LANG, "invincible", {
+	category = "tales",
+	title = "The Colt Born in Winter",
+	text = [[
+On a snowy day, a boy ran away from his lessons to see a foal being born on a farm in Tirisfal. It was grey and wet, and all legs. He thought that it was beautiful.
+They gave it to him, and he named it Invincible. They were always together.
+Years later, he took the horse out in a snowstorm, for no good reason. There was a wall that they had jumped a hundred times, and that day there was ice on it.
+The horse broke both of its front legs. The boy held its head, and did the only thing that was left to do. He never forgave himself.
+They buried Invincible at that farm, and the boy grew up. His name was Arthas.
+And when he had sold his soul, and he could call up any dead thing that he wished, he went to that little grave first.
+That is what makes me shiver about him, friends. It was not hatred that he began with.
+]],
+})
+
+ns:AddStory(LANG, "wicker", {
+	category = "tales",
+	title = "The Last Good Autumn",
+	text = [[
+Every autumn, the people of Lordaeron used to build a giant out of wicker. They gave him all of their troubles from the past year, and they set him on fire.
+One year the prince was asked to light him. He stood up in front of the crowd, and he smiled, and he said that he knew somebody better.
+He held out his hand to a young woman with yellow hair, who was learning magic, and who had not been warned.
+Give them a show, he whispered. So she closed her eyes, and she did. The whole field shouted for joy, and people cheered the two names together.
+Those were Arthas and Jaina. By midwinter he had told her that he was not ready.
+Everyone who was in that field is dead now, or worse, except for one.
+The Forsaken still burn the wicker man each year, in the same place. They say that it is about breaking free. But a few of them stand a little apart, and they look as if they were trying to remember a tune.
+]],
+})
+
+ns:AddStory(LANG, "moroes", {
+	category = "tales",
+	title = "The Servant with Blinkers",
+	text = [[
+The steward of Karazhan was a very old man named Moroes, and he wore blinkers, like a carthorse. He used to offer a pair to every guest.
+The tower was full of visions, you see. You turned a corner, and you might meet a king who was not born yet. Most visitors left after a few days. One elf did not even finish the stairs.
+Do the visions come true? a boy asked him once.
+Moroes thought about it. One day, he said, the cook saw me break a crystal dish. So she hid them all away.
+Months later, the master asked for one. She took it out of its hiding place, and I had broken it in two minutes. It was quite by accident.
+And he went to lay the table.
+So he looked straight ahead for the rest of his life, and he did his work. If you go to that tower now, he will still show you to your seat. I would not stay for dinner.
+]],
+})
+
+ns:AddStory(LANG, "dice", {
+	category = "tales",
+	title = "The Game of Dice",
+	text = [[
+When the orcs took Grim Batol, not all of the dwarves left. A few of them stayed in the tunnels underneath, for years, without any sun.
+They ate mushrooms, and when they ran out of tobacco, they smoked the mushrooms as well. Their leader was called Rom.
+One day some strangers needed a guide into the heart of the mountain. It meant trolls, and orcs, and most likely death.
+Rom said that he would go alone. All of his dwarves said that they were coming too. He argued with them, but you cannot argue with a dwarf, and he was one himself.
+So he asked who had the dice.
+There was an elf with them, and she did not understand it. They rolled, and they shouted, and the losers cursed their luck.
+It took her a moment to see that the losers were the ones who had to go home, and be safe.
+]],
+})
+
+ns:AddStory(LANG, "eranikus", {
+	category = "tales",
+	title = "The Dragon Who Was Ashamed",
+	text = [[
+The green dragon Ysera had a companion whom she loved, and his name was Eranikus. When she sank the temple of the blood god into the swamp, she asked him to watch over it.
+It was a bad place to sit for a thousand years. Something came up out of the dark, and it got into his dreams.
+Those who went down there met a cruel thing with his shape, and they fought it. They did not know that it was only his nightmare, walking about without him.
+Now they say that he will wake in Moonglade one night, raving. A priestess will stand in front of him, and she will not strike.
+She will call him by his name, over and over again, until he hears it.
+And he will be himself again, and that will be the hard part, because he will remember.
+It is easy to forgive a dragon, friends. The trouble is to make the dragon believe it.
+]],
+})
+
+ns:AddStory(LANG, "skardyn", {
+	category = "tales",
+	title = "The Dwarves with Scales",
+	text = [[
+You know that the Dark Irons once attacked Grim Batol, and that a curse was left behind when their queen fell. The Wildhammers walked away from the place.
+But some of the Dark Irons did not get out. The doors were shut behind them, and the lamps burned down.
+They were tough, and they were stubborn, so they lived. That was their misfortune.
+Year after year, that mountain worked on them. Their beards fell out, and scales grew there instead. Their teeth became long, and they forgot how to stand up straight.
+The dwarves who still spy on that mountain call them the skardyn. They carry axes from the War of the Three Hammers, and they keep them sharp.
+Somebody caught one once. It hissed at him, and it snapped its jaws. And then he saw that it was holding its axe in the old way, just as his grandfather had taught him.
+He never told that story when he was sober.
+]],
+})
+
+ns:AddStory(LANG, "stranger", {
+	category = "tales",
+	title = "The Man Who Bought One Drink",
+	text = [[
+There is an inn in Theramore called the Demonsbane, with the skull of a demon over the bar. It is a good place, and people used to laugh there.
+One night a stranger came in. He bought one whisky, and he said that he was a fisherman, and that the fishing was bad.
+That is because the orcs are taking all the good waters, he said. He sighed. He did not raise his voice.
+A merchant had heard something of the sort. A soldier disagreed. Somebody banged on the counter.
+In an hour the whole room was shouting about orcs, and nobody noticed that the stranger had gone. He had not even left a tip.
+He was not much of a fisherman, as it happens. He was working for a demon, and it had cost the demon one whisky.
+So by all means have a drink with a stranger. But when you are suddenly very angry, take a look, and see who has just left.
+]],
+})
+
+ns:AddStory(LANG, "lostforest", {
+	category = "tales",
+	title = "The Forest That Left in the Night",
+	text = [[
+There is a ridge in Durotar where the thunder lizards live, and a thick forest used to keep them there.
+One morning a farmer named Tulk heard a stampede. He and his sons turned the beasts away from the crops, and then they went up to look at the forest. There was no forest.
+There were only stumps, as far as you could see, all cut to the same height. There was no sawdust, and not one track of a cart.
+The orcs said that it was the humans, for they had wanted that wood for their ships. In Theramore, they said that the orcs were looking for a war.
+Lady Jaina and Thrall came very close to it. Then she went up there herself, and she could smell the magic.
+A demon had stolen all those trees. It did not want any wood. It only wanted each side to look at the stumps, and then at the other.
+Peace is like a forest, friends. You do not see what it was holding back until it is gone.
+]],
+})
+
+ns:AddStory(LANG, "silverleaf", {
+	category = "tales",
+	title = "The Silver Leaf",
+	text = [[
+If you travel in Ashenvale, you may meet a night elf who does not sleep. He has two daggers, and a little silver leaf on a chain. His name is Vandel.
+He gave that leaf to his son, for the boy's third birthday. There was not a fourth.
+The Legion came through his village while he was away from the house. A felhound had got there first. He found the leaf.
+He has been to the priests, and to the druids, and they have told him that the pain will pass. He does not want it to pass. He wants to be taught.
+So he is looking for the only one who ever turned the fire of the demons against them. He is looking for the Betrayer.
+Some people have tried to talk him out of it. I met him once, and I did not try. I asked him about the boy.
+He sat down, and he talked until the fire was out. I hope that he remembers that, wherever he is.
+]],
+})
+
+ns:AddStory(LANG, "seerdream", {
+	category = "prophecies",
+	title = "The Blind Seer's Dream",
+	text = [[
+Old Drek'Thar, of the Frostwolves, lost his eyes a long time ago. But he still sees when he sleeps, and he does not like it.
+They say that a dream will come to him, near the end of his life. He will be alone on a mountain, and the sun will be too close, and as red as a wound.
+He will wake up screaming. The land will weep, and the world will break!
+And the young orc who looks after him will tuck in his blanket, and tell him that it was only a nightmare. Old people have them, you know.
+He will say it again, and again, and they will smile at him kindly.
+Then the sea will rise. The Barrens will be torn in two, and a black dragon with metal jaws will come up through the ground.
+Nobody will have been cruel to the old man, friends. They will only have been gentle, and that will be enough. When your elders shout, get up and look outside.
+]],
+})
+
+ns:AddStory(LANG, "theramore", {
+	category = "prophecies",
+	title = "The Violet Light",
+	text = [[
+The bronze dragons do not like to be asked about Theramore. If you insist, they look away, and they tell you to visit it soon.
+The day will come, they say, when a warchief wants that city gone. He will besiege it, and he will seem to lose, and the people will cheer on the walls.
+Then one airship will pass over, and it will drop one single thing.
+A mage with red hair will drag it into a tower, to hold it back with his own body for as long as he can. He will push a woman through a door of light, and he will think of his sons.
+There will be a great flash of violet, and then no sound at all.
+The woman will come back to look for her friends. Her hair will have turned white, and there will not be any bodies to bury. There will be only dust, and it will be very pretty.
+She was the one who always wanted peace. Remember that, when you hear people call her hard.
+]],
+})
+
+ns:AddStory(LANG, "runespear", {
+	category = "prophecies",
+	title = "The Broken Spear",
+	text = [[
+The spirits of Mulgore have shown the tauren elders something, and they do not tell it to Cairne. I would not either.
+A new warchief will come, young, and proud, and loud. And Cairne Bloodhoof will be the only one who dares to tell him that he is wrong.
+They will settle it in the ring, by the old law. The bull will bring the spear of his fathers, covered in runes. He is old, but he will be winning.
+Then an axe will only scratch him, and his arms will grow heavy. Somebody will have blessed that axe for the young orc. She will have used poison instead of oil.
+The young one will not know it. He will think that he has won, and he will learn the truth too late, and he will never be clean of it.
+The spear will be broken, and the son will keep the pieces.
+So if you meet Cairne on the bluffs, friends, do not say anything. Just stay for the whole pipe.
+]],
+})
+
+ns:AddStory(LANG, "magni", {
+	category = "prophecies",
+	title = "The King Who Listened to the Stone",
+	text = [[
+King Magni of Ironforge has lost a brother in the north, and a daughter to the fires of Blackrock. He laughs loudly, and he works late at the forge.
+There is a story about his end, and the priests ask us not to spread it.
+One day the world will be in pain, and the ground will shake under the city. And explorers will bring him an old tablet, with a ritual on it, to become one with the mountain.
+They will think that it is a way of speaking.
+The king will drink the potion, down in the oldest part of the city, and he will say the words. And the stone will take him at his word.
+He will turn to diamond where he stands, with his arms open and his head thrown back, and it will be done before anybody can cry out.
+Some people say that he will only be asleep. That the world will have needed someone to listen. Now, does that sound to you like a man who has been alone too much?
+]],
+})
+
+ns:AddStory(LANG, "greymane", {
+	category = "prophecies",
+	title = "The Kingdom Behind the Wall",
+	text = [[
+After the Second War, King Genn Greymane was tired of paying for other people's troubles. So he built a wall across his kingdom, and he shut the gate.
+When the plague came, there were people outside knocking on it. The gate stayed shut. Gilneas would look after itself.
+You can walk up to that wall today, in Silverpine, and put your ear against it. Travellers say that they have heard howling.
+The seers say this. The wall was built to keep a monster out, and one day they will find that they have built it on the wrong side.
+The curse will go from house to house, and the king himself will not escape it. Then the wall will fall down, and those who come out of it will not be quite men.
+They will have to go and knock on the doors of others. And the one who opens will be an elf, from the other end of the world.
+I have always liked that part. She will not even ask him about the wall.
+]],
+})
+
+ns:AddStory(LANG, "longsleep", {
+	category = "prophecies",
+	title = "The Long Sleep",
+	text = [[
+The archdruid Malfurion has been asleep for years, and no one can wake him. In Darnassus they tell you that he is only travelling in the Dream.
+But they whisper another story, in the barrow dens, when the lamps are low.
+He is a prisoner there, they say. His oldest enemy has turned him into a tree, and he grows a little more twisted every day.
+One night the sleep will spread. In every city, people will lie down and not get up again, and the rest will be afraid to close their eyes.
+And help will come from an orc, a woman whom nobody expects. She will have an old wooden axe, that a night elf's god once made for her uncle.
+She will be told that she must cut down a tree. She will come very near to cutting the wrong one.
+Then he will wake, and the first face that he sees will be Tyrande's. She has been waiting for ten thousand years. She has a few things to say to him.
+]],
+})
+
+ns:AddStory(LANG, "earthwarder", {
+	category = "prophecies",
+	title = "The Orc Who Woke the Dragons",
+	text = [[
+You think that the great dragons know everything. The bronze ones know better than that, because they have seen how it ends.
+A day will come when the Aspects have lost all hope. The red queen will sit alone among the dead stones of Desolace, and she will ask to be left there.
+And an orc will come and sit beside her. He will be a shaman, and nobody will have told him what to say to a goddess.
+So he will tell her about his own dead. He will show her an acorn. There is a whole forest in here, he will say, and it does not know about it yet.
+She will get up. And at the end of time they will need a fifth to stand with them, in the place of the one who betrayed them, and it will be the same orc.
+They will win, and it will cost the dragons all of their power.
+Do not be sad about it. They were only ever keeping the world until we were old enough. Look around you, friends. I hope that they are right.
+]],
+})
+
+ns:AddStory(LANG, "sunwellgirl", {
+	category = "prophecies",
+	title = "The Girl Who Was a Well",
+	text = [[
+The Sunwell of the high elves is dead. Everybody will tell you so. Arthas poisoned it, and the prince of the elves destroyed what was left.
+But can you really destroy so much light? A very old dragon will tell you that you cannot. He will not tell you what he did with it.
+They say that there is a girl, somewhere in the south of Lordaeron. She has yellow hair, and she loves to laugh, and she remembers a mother and father who were kind to her.
+She has never wondered why the flowers turn toward her.
+One day a young blue dragon will fall out of the sky, near her door, and she will take care of him. And he will love her before he knows what she is.
+Then they will come for her, all of them, the dead, and the elves, and the demons.
+She will have to choose between being a girl and being a light. I have met people who are certain that they know what she will do. I have never met one who was happy about it.
+]],
+})

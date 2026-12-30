@@ -42,6 +42,7 @@ function commands.minimap()
 	ns.Options:SetMinimapShown(not ns.db.showMinimap)
 end
 
+function commands.library() ns.Library:Toggle() end
 function commands.write() ns.Options:Open("editor") end
 function commands.reset() ns.Button:ResetPosition() end
 function commands.auras() ns.Campfire:PrintAuras() end
@@ -56,6 +57,7 @@ function commands.help()
 		{ "preview [id]", L["the same, but only you can see it"] },
 		{ "stop", L["stop the legend"] },
 		{ "list", L["list the legends and their ids"] },
+		{ "library", L["browse and search the legends"] },
 		{ "write", L["write your own legends"] },
 		{ "minimap", L["show or remove the minimap button"] },
 		{ "button", L["show the button everywhere, or only near campfires"] },

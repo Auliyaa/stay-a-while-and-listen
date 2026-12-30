@@ -24,6 +24,7 @@ Core\Narrator.lua
 Core\Campfire.lua
 Core\Custom.lua
 Core\Editor.lua
+Core\Library.lua
 Core\Button.lua
 Core\Minimap.lua
 Core\Options.lua
